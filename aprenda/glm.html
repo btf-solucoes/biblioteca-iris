@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>O que é GLM? – Iris</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../identidade/iris.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1b1715c21ecbac3fbf1629f0480fdf1b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../identidade/styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo light-content">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Iris</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../materiais/pacotes-r.html"> 
+<span class="menu-text">Pacotes R</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">O que é GLM?</h1></header>
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<header class="learn-header"><nav aria-label="Localização"><a href="../index.html">Início</a> / <a href="../aprenda.html">Comece a aprender</a></nav><div class="learn-kicker">ANÁLISES ESTATÍSTICAS</div><h1>O que é GLM?</h1><p>Manual do Cientista · 4 min de leitura</p></header>
+<div class="learn-article">
+<p>Os modelos lineares generalizados, conhecidos como GLM (<em>Generalized Linear Models</em>), constituem uma classe de modelos estatísticos utilizada para investigar relações entre uma variável resposta e uma ou mais variáveis explicativas.</p>
+<p>Os GLMs ampliam as possibilidades dos modelos lineares tradicionais, permitindo analisar respostas com diferentes distribuições de probabilidade (<a href="../biblioteca.html?ref=OBRAS_EDUCACIONAIS%3A%3A000023">Thulin, 2024</a>, §8.3.1).</p>
+<section id="como-funciona-um-glm" class="level2">
+<h2 class="anchored" data-anchor-id="como-funciona-um-glm">Como funciona um GLM?</h2>
+<p>Um modelo linear generalizado é constituído por três componentes fundamentais.</p>
+<section class="learn-diagram"><h3 class="anchored">Componentes do GLM</h3><div class="learn-flow " style="--n:3"><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Distribuição de probabilidade</strong><p>Descreve a distribuição da resposta para os valores dados das variáveis explicativas.</p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Preditor linear</strong><p>Combinação das variáveis explicativas e seus coeficientes.</p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Função de ligação</strong><p>Relaciona o valor esperado da resposta ao preditor linear.</p></div></div></section>
+<p><span class="math display">\[g(\mu)=\beta_0+\beta_1X_1+\cdots+\beta_pX_p\]</span></p>
+<p>Aqui, μ é a média esperada da resposta para os valores dados das variáveis explicativas. A ligação g transforma essa média para a escala do preditor linear.</p>
+</section>
+<section id="quais-distribuições-podemos-utilizar" class="level2">
+<h2 class="anchored" data-anchor-id="quais-distribuições-podemos-utilizar">Quais distribuições podemos utilizar?</h2>
+<p>A escolha da distribuição depende da natureza da variável resposta e do processo que gerou os dados.</p>
+<section class="learn-diagram"><h3 class="anchored">Distribuições ilustrativas</h3><div class="learn-flow " style="--n:4"><div class="learn-step"><svg viewbox="0 0 220 105" style="width:100%;height:auto" role="img" aria-label="Distribuição ilustrativa"><path d="M8 90H212" stroke="#526F91"></path><polyline points="10,88.52232404824302 12,88.27840992071934 14,88.00041494508147 16,87.68468759924224 18,87.32736963396249 20,86.92441464636148 22,86.47161266460725 24,85.96462118207165 26,85.39900299684287 28,84.77027110831028 30,84.0739407964229 32,83.3055888617223 34,82.46091983669776 36,81.53583879357991 38,80.52653017343711 40,79.42954185031437 42,78.24187342697265 44,76.96106754116093 46,75.58530274960609 48,74.11348635791285 50,72.54534538558927 52,70.8815137038755 54,69.1236132673005 56,67.27432728491551 58,65.33746315031522 60,63.31800297629053 62,61.22213966449688 64,59.05729658562734 66,56.83212915232452 68,54.55650683463296 70,52.24147449336614 72,49.89919228544547 74,47.54285382011566 76,45.186582707034475 78,42.845308125869124 80,40.53462054995986 82,38.270609260378386 84,36.069683777043686 86,33.94838179582344 88,31.923166640230107 90,30.010217599530478 92,28.22521681907832 94,26.58313662233433 96,25.098031268313562 98,23.782837176526428 100,22.649185580057946 102,21.70723139546078 104,20.965501827925863 106,20.430767867149115 108,20.107941381832916 110,20 112,20.107941381832916 114,20.430767867149115 116,20.965501827925863 118,21.70723139546078 120,22.649185580057946 122,23.782837176526428 124,25.098031268313562 126,26.58313662233433 128,28.22521681907832 130,30.010217599530478 132,31.923166640230107 134,33.94838179582344 136,36.069683777043686 138,38.270609260378386 140,40.53462054995986 142,42.845308125869124 144,45.186582707034475 146,47.54285382011566 148,49.89919228544547 150,52.24147449336614 152,54.55650683463296 154,56.83212915232452 156,59.05729658562734 158,61.22213966449688 160,63.31800297629053 162,65.33746315031522 164,67.27432728491551 166,69.1236132673005 168,70.8815137038755 170,72.54534538558927 172,74.11348635791285 174,75.58530274960609 176,76.96106754116093 178,78.24187342697265 180,79.42954185031437 182,80.52653017343711 184,81.53583879357991 186,82.46091983669776 188,83.3055888617223 190,84.0739407964229 192,84.77027110831028 194,85.39900299684287 196,85.96462118207165 198,86.47161266460725 200,86.92441464636148 202,87.32736963396249 204,87.68468759924224 206,88.00041494508147 208,88.27840992071934 210,88.52232404824302" fill="none" stroke="#526F91" stroke-width="2"></polyline></svg><strong>Gaussiana (normal)</strong><p>Dados contínuos: comprimento, altura, massa. Ligação usual: identidade.</p></div><div class="learn-step"><svg viewbox="0 0 220 105" style="width:100%;height:auto" role="img" aria-label="Distribuição ilustrativa"><path d="M8 90H212" stroke="#526F91"></path><rect x="12" y="72" width="15" height="18" fill="#7894B7"></rect><rect x="34" y="37" width="15" height="53" fill="#7894B7"></rect><rect x="56" y="10" width="15" height="80" fill="#7894B7"></rect><rect x="78" y="10" width="15" height="80" fill="#7894B7"></rect><rect x="100" y="30" width="15" height="60" fill="#7894B7"></rect><rect x="122" y="54" width="15" height="36" fill="#7894B7"></rect><rect x="144" y="72" width="15" height="18" fill="#7894B7"></rect><rect x="166" y="82" width="15" height="8" fill="#7894B7"></rect><rect x="188" y="87" width="15" height="3" fill="#7894B7"></rect></svg><strong>Poisson</strong><p>Contagens: indivíduos, flores, sementes. Ligação usual: log.</p></div><div class="learn-step"><svg viewbox="0 0 220 105" style="width:100%;height:auto" role="img" aria-label="Distribuição ilustrativa"><path d="M8 90H212" stroke="#526F91"></path><rect x="55" y="48" width="35" height="42" fill="#7894B7"></rect><rect x="140" y="18" width="35" height="72" fill="#7894B7"></rect></svg><strong>Binomial</strong><p>Resultados binários ou número de sucessos em um total de ensaios: presença, sobrevivência, germinação. Ligação usual: logit.</p></div><div class="learn-step"><svg viewbox="0 0 220 105" style="width:100%;height:auto" role="img" aria-label="Distribuição ilustrativa"><path d="M8 90H212" stroke="#526F91"></path><polyline points="10,90 12,75.41118325363759 14,63.15528127291704 16,52.95249970927819 18,44.5528723753909 20,37.73328008504046 22,32.29475552549551 24,28.060047480814617 26,24.87142016264916 28,22.588665623893576 30,21.08730924950399 32,20.25699015572114 34,20 36,20.229965223942983 38,20.870659133933188 40,21.854931481252066 42,23.123744346446344 44,24.625304171789338 46,26.314280730173493 48,28.151104677153114 50,30.10133611286426 52,32.135097289225705 54,34.22656324159163 56,36.35350470873298 58,38.496878235998075 60,40.6404588386001 62,42.77051103961934 64,44.87549449452006 66,46.945800774431305 68,48.973518207469425 70,50.95222197402478 72,52.87678692096641 74,54.74322080365512 76,56.548515885789314 78,58.29051702752738 80,59.96780457393389 82,61.57959052031133 84,63.125626579976796 86,64.60612291495423 88,66.02167641217586 90,67.37320749830549 92,68.66190458628529 94,69.88917533714479 96,71.05660400238258 98,72.1659141861476 100,73.21893643323926 102,74.21758010928131 104,75.16380909390975 106,76.0596208569981 108,76.90702853232568 110,77.70804564312772 112,78.4646731700627 114,79.17888868466677 116,79.8526373006733 118,80.48782422196967 120,81.08630868971846 122,81.64989915254091 124,82.18034950287696 126,82.67935623990483 128,83.14855643491333 130,83.58952638894304 132,84.00378088500202 134,84.3927729483583 136,84.75789403844277 138,85.10047460487537 140,85.42178494816045 142,85.72303633277672 144,86.00538230679865 146,86.2699201879069 148,86.51769268074395 150,86.74968959511153 152,86.96684963854466 154,87.1700622603841 156,87.36016952765263 158,87.53796801586014 160,87.70421070035815 162,87.85960883606806 164,88.00483381535118 166,88.14051899549885 168,88.26726148882375 170,88.38562390964978 172,88.49613607364918 174,88.59929664597863 176,88.69557473553837 178,88.78541143343348 180,88.86922129436806 182,88.94739376026274 184,89.02029452586444 186,89.08826684652301 188,89.1516327886533 190,89.21069442368677 192,89.26573496655587 194,89.31701985994764 196,89.36479780572078 198,89.4093017450038 200,89.45074978858669 202,89.48934609928948 204,89.52528172803888 206,89.55873540541494 208,89.58987429044343 210,89.6188546784107" fill="none" stroke="#526F91" stroke-width="2"></polyline></svg><strong>Gamma</strong><p>Dados contínuos positivos e assimétricos: tempo, biomassa. Uma ligação frequente: log.</p></div></div></section>
+<p>A escolha deve considerar a relação entre média e variância e a adequação do modelo. Proporções binomiais precisam indicar o número de sucessos e o total de ensaios. Para contagens com exposições diferentes, como tempos de observação distintos, o modelo deve levar essa diferença em conta (<a href="../biblioteca.html?ref=IRIS_CONS_000618">Holmes e Huber, 2019</a>, cap. 8; <a href="https://stat.ethz.ch/R-manual/R-devel/library/stats/html/family.html">famílias de GLM no R</a>).</p>
+<p>Considerando o banco <code>iris</code>, podemos investigar a seguinte pergunta científica:</p>
+<p><strong>Existe uma relação entre o comprimento e a largura das pétalas?</strong></p>
+<p>Nesse caso, podemos considerar a largura das pétalas como variável resposta e o comprimento como variável explicativa.</p>
+<section class="learn-diagram"><h3 class="anchored">Estrutura do modelo</h3><div class="learn-flow with-arrows" style="--n:2"><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Comprimento da pétala</strong><p>Variável explicativa (X)</p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Largura da pétala</strong><p>Variável resposta (Y)</p></div></div></section>
+<p>GLM com distribuição gaussiana e função de ligação identidade:</p>
+<p><span class="math display">\[E(Y\mid X)=\beta_0+\beta_1X\]</span></p>
+<p>Nesse exemplo, o GLM gaussiano com ligação identidade coincide com o modelo linear para a mesma especificação, observações e pesos. O ajuste agregado descreve uma associação entre medidas e pode diferir da associação dentro de cada espécie.</p>
+<p>Podemos incluir a espécie e sua interação com o comprimento para estimar uma inclinação por espécie. Diferenças entre as inclinações estimadas na amostra, por si só, não demonstram interação na população (<a href="../biblioteca.html?ref=OBRAS_EDUCACIONAIS%3A%3A000023">Thulin, 2024</a>, §8.1.3).</p>
+</section>
+<section id="quais-são-os-pressupostos" class="level2">
+<h2 class="anchored" data-anchor-id="quais-são-os-pressupostos">Quais são os pressupostos?</h2>
+<p>Diferentemente dos modelos lineares gaussianos, os GLMs não apresentam uma exigência universal de normalidade dos resíduos.</p>
+<p>Os pressupostos dependem da família, da ligação e do desenho. Nas contagens, verifique se a dispersão observada é compatível com a família escolhida. Medidas relacionadas exigem uma análise que represente essa dependência (<a href="../biblioteca.html?ref=IRIS_CONS_000618">Holmes e Huber, 2019</a>, cap. 8; <a href="../biblioteca.html?ref=OBRAS_EDUCACIONAIS%3A%3A000023">Thulin, 2024</a>, §8.8).</p>
+<section class="learn-diagram"><h3 class="anchored">Pressupostos e diagnósticos</h3><div class="learn-flow " style="--n:4"><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Independência</strong><p>Considerar a estrutura de dependência das observações.</p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Distribuição</strong><p>Selecionar uma distribuição adequada à resposta.</p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Função de ligação</strong><p>Representar adequadamente a relação entre a média e o preditor.</p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Especificação do modelo</strong><p>Avaliar a estrutura, os diagnósticos e a adequação do ajuste.</p></div></div></section>
+</section>
+<section id="como-interpretar-os-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="como-interpretar-os-resultados">Como interpretar os resultados?</h2>
+<p>Os GLMs permitem estimar a relação entre as variáveis explicativas e a resposta, considerando a distribuição e a função de ligação utilizadas.</p>
+<section class="learn-diagram"><h3 class="anchored">Informações para interpretação</h3><div class="learn-flow " style="--n:4"><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Coeficientes</strong><p></p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Intervalos de confiança</strong><p></p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Valor de p</strong><p></p></div><div class="learn-step"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18M7 17v-5m5 5V7m5 10V4"></path></svg><strong>Predições</strong><p></p></div></div></section>
+<p>A interpretação depende da ligação. Exponenciar um coeficiente na ligação logit dá uma razão de chances; na ligação log, dá uma razão de médias ou, quando se ajusta a exposição, de taxas. Para comunicar diferenças na unidade original, compare predições na escala da resposta (<a href="../biblioteca.html?ref=OBRAS_EDUCACIONAIS%3A%3A000023">Thulin, 2024</a>, cap. 8).</p>
+<p><strong>A escolha do modelo deve refletir a natureza dos dados e a pergunta científica que desejamos responder.</strong></p>
+</section>
+<section id="quer-saber-mais" class="level2">
+<h2 class="anchored" data-anchor-id="quer-saber-mais">Quer saber mais?</h2>
+<p>Thulin, M. (2024). <a href="../biblioteca.html?ref=OBRAS_EDUCACIONAIS%3A%3A000023">Modern Statistics with R</a>. 2ª edição.</p>
+<p>Holmes, S.; Huber, W. (2019). <a href="../biblioteca.html?ref=IRIS_CONS_000618">Modern Statistics for Modern Biology</a>.</p>
+<nav class="learn-next"><a href="teste-t-anova-glm.html">Continue aprendendo: Qual a diferença entre teste t, ANOVA e GLM? →</a></nav><section class="learn-footer"><img src="../identidade/logo_iris.svg" width="58" alt="Iris"><p class="learn-kicker" style="color:#526f91">EM BREVE · PLATAFORMA IRIS</p><h2 class="anchored">Quer estar entre os primeiros a conhecer a Iris?</h2><p>Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.</p><p>Participe do lançamento. Cadastro gratuito e sem compromisso.</p><a class="iris-button" href="https://forms.gle/2bnByKqguGA25pFb9" target="_blank" rel="noopener noreferrer">Quero participar do lançamento →</a></section>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/btf-solucoes\.github\.io\/biblioteca-iris\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Produzido por Manual do Cientista · Rigor científico · Aprendizagem · Autonomia</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

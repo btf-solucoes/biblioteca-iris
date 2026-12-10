@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='446.40pt' height='295.20pt' viewBox='0 0 446.40 295.20'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw0NDYuNDB8MC4wMHwyOTUuMjA='>
+    <rect x='0.00' y='0.00' width='446.40' height='295.20' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw0NDYuNDB8MC4wMHwyOTUuMjA=)'>
+<rect x='-0.000000000000032' y='0.00' width='446.40' height='295.20' style='stroke-width: 1.45; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMzguNTF8NDM4LjkzfDcuNDd8MjUwLjQw'>
+    <rect x='38.51' y='7.47' width='400.42' height='242.92' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMzguNTF8NDM4LjkzfDcuNDd8MjUwLjQw)'>
+<rect x='38.51' y='7.47' width='400.42' height='242.92' style='stroke-width: 1.45; stroke: none; fill: #FFFFFF;' />
+<circle cx='113.59' cy='235.61' r='2.49' style='stroke-width: 0.71; stroke: #222222; fill: #222222;' />
+<circle cx='113.59' cy='239.35' r='2.49' style='stroke-width: 0.71; stroke: #222222; fill: #222222;' />
+<circle cx='113.59' cy='205.67' r='2.49' style='stroke-width: 0.71; stroke: #222222; fill: #222222;' />
+<circle cx='113.59' cy='205.67' r='2.49' style='stroke-width: 0.71; stroke: #222222; fill: #222222;' />
+<line x1='113.59' y1='217.83' x2='113.59' y2='213.15' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt;' />
+<line x1='113.59' y1='224.38' x2='113.59' y2='231.87' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt;' />
+<polygon points='79.18,217.83 79.18,224.38 148.00,224.38 148.00,217.83 79.18,217.83 ' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt; stroke-linejoin: miter; fill: #7355B2;' />
+<line x1='79.18' y1='220.64' x2='148.00' y2='220.64' style='stroke-width: 2.91; stroke: #222222; stroke-linecap: butt; stroke-linejoin: miter;' />
+<circle cx='238.72' cy='164.49' r='2.49' style='stroke-width: 0.71; stroke: #222222; fill: #222222;' />
+<line x1='238.72' y1='104.60' x2='238.72' y2='85.89' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt;' />
+<line x1='238.72' y1='127.06' x2='238.72' y2='153.26' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt;' />
+<polygon points='204.31,104.60 204.31,127.06 273.13,127.06 273.13,104.60 204.31,104.60 ' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt; stroke-linejoin: miter; fill: #699480;' />
+<line x1='204.31' y1='113.96' x2='273.13' y2='113.96' style='stroke-width: 2.91; stroke: #222222; stroke-linecap: butt; stroke-linejoin: miter;' />
+<line x1='363.85' y1='56.88' x2='363.85' y2='18.51' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt;' />
+<line x1='363.85' y1='85.89' x2='363.85' y2='108.35' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt;' />
+<polygon points='329.44,56.88 329.44,85.89 398.26,85.89 398.26,56.88 329.44,56.88 ' style='stroke-width: 1.45; stroke: #222222; stroke-linecap: butt; stroke-linejoin: miter; fill: #6279B3;' />
+<line x1='329.44' y1='69.05' x2='398.26' y2='69.05' style='stroke-width: 2.91; stroke: #222222; stroke-linecap: butt; stroke-linejoin: miter;' />
+</g>
+<g clip-path='url(#cpMC4wMHw0NDYuNDB8MC4wMHwyOTUuMjA=)'>
+<polyline points='38.51,250.40 38.51,7.47 ' style='stroke-width: 1.45; stroke-linecap: square;' />
+<text x='31.78' y='206.22' text-anchor='end' style='font-size: 12.00px; font-family: "Arial";' textLength='6.67px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='31.78' y='131.36' text-anchor='end' style='font-size: 12.00px; font-family: "Arial";' textLength='6.67px' lengthAdjust='spacingAndGlyphs'>4</text>
+<text x='31.78' y='56.50' text-anchor='end' style='font-size: 12.00px; font-family: "Arial";' textLength='6.67px' lengthAdjust='spacingAndGlyphs'>6</text>
+<polyline points='34.77,201.92 38.51,201.92 ' style='stroke-width: 1.45; stroke-linecap: butt;' />
+<polyline points='34.77,127.06 38.51,127.06 ' style='stroke-width: 1.45; stroke-linecap: butt;' />
+<polyline points='34.77,52.20 38.51,52.20 ' style='stroke-width: 1.45; stroke-linecap: butt;' />
+<polyline points='38.51,250.40 438.93,250.40 ' style='stroke-width: 1.45; stroke-linecap: square;' />
+<polyline points='113.59,254.13 113.59,250.40 ' style='stroke-width: 1.45; stroke-linecap: butt;' />
+<polyline points='238.72,254.13 238.72,250.40 ' style='stroke-width: 1.45; stroke-linecap: butt;' />
+<polyline points='363.85,254.13 363.85,250.40 ' style='stroke-width: 1.45; stroke-linecap: butt;' />
+<text x='113.59' y='267.14' text-anchor='middle' style='font-size: 14.00px; font-style: italic;fill: #222222; font-family: "Arial";' textLength='63.78px' lengthAdjust='spacingAndGlyphs'>Iris setosa</text>
+<text x='238.72' y='267.14' text-anchor='middle' style='font-size: 14.00px; font-style: italic;fill: #222222; font-family: "Arial";' textLength='82.42px' lengthAdjust='spacingAndGlyphs'>Iris versicolor</text>
+<text x='363.85' y='267.14' text-anchor='middle' style='font-size: 14.00px; font-style: italic;fill: #222222; font-family: "Arial";' textLength='73.88px' lengthAdjust='spacingAndGlyphs'>Iris virginica</text>
+<text x='238.72' y='284.57' text-anchor='middle' style='font-size: 15.00px; font-family: "Arial";' textLength='60.86px' lengthAdjust='spacingAndGlyphs'>Espécies</text>
+<text transform='translate(18.21,128.93) rotate(-90)' text-anchor='middle' style='font-size: 15.00px; font-family: "Arial";' textLength='190.12px' lengthAdjust='spacingAndGlyphs'>Comprimento da pétala (cm)</text>
+</g>
+</g>
+</svg>
