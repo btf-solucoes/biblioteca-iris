@@ -1,22 +1,36 @@
 [
   {
-    "objectID": "sobre.html",
-    "href": "sobre.html",
-    "title": "Sobre a biblioteca",
+    "objectID": "conheca-iris.html",
+    "href": "conheca-iris.html",
+    "title": "Iris | Análise estatística sem programação",
     "section": "",
-    "text": "A Iris é uma assistente científica que apoia a aprendizagem e a autonomia na pesquisa. Esta biblioteca reúne referências e materiais de apoio de acesso gratuito à consulta.\nProduzido por Manual do Cientista.\nCritérios editoriais"
+    "text": "EM BREVE | SUA ASSISTENTE CIENTÍFICA\nMais do que analisar dados, aprenda a pensar como um pesquisador.\nFaça ciência sem precisar programar.\nUma plataforma de análise estatística desenvolvida para estudantes e pesquisadores. Da pergunta científica à interpretação dos resultados, com aprendizagem integrada, rigor científico e reprodutibilidade.\nQuero participar do lançamento →\n\n\nUm ecossistema para sua pesquisaDa teoria à prática, em uma única plataforma.\n\n◎Método científicoHipóteses e planejamento\n▤Gestão de dadosImportação e organização\n▥ExploraçãoEstatística descritiva\n∿Análises estatísticasTestes, modelos e multivariadas\n▧VisualizaçãoGráficos científicos\n▤ResultadosRelatórios e scripts em R\nIrisSua assistente científica\nAprenda também com as referências da Biblioteca Científica gratuita.\n\n\nVocê clica. A Iris gera o código.Experimente uma demonstração de ANOVA com o comprimento das pétalas de 150 flores do banco de dados iris.\n1. Importe seus dadosBanco: iris · 150 observações · 3 espécies2. Configure a análiseANOVA · Petal.Length ~ Species\n↓\nIris executa a análiseExecutar análise\n↓\n\nSeus resultados\n\n\nBanco de dados iris · 150 observações, 50 por espécie.\n\n\nResultado da ANOVA\nF(2, 147) = 1.180,16\np = 2,86 × 10−91\nA ANOVA indica que pelo menos uma espécie tem comprimento médio de pétala diferente de outra. A identificação dos pares exige comparações múltiplas.\n\nCódigo gerado# Análise de variância\niris &lt;- datasets::iris\nmodelo_iris &lt;- lm(Petal.Length ~ Species, data = iris)\nprint(anova(modelo_iris))\n\n# Visualização dos dados\nlibrary(ggplot2)\n\ngrafico_iris &lt;- ggplot(iris, aes(x = Species, y = Petal.Length, fill = Species)) +\n  geom_boxplot(width = 0.55, outlier.size = 2, colour = \"#222222\") +\n  scale_fill_manual(values = c(\n    setosa = \"#7355B2\", versicolor = \"#699480\", virginica = \"#6279B3\"\n  )) +\n  scale_x_discrete(labels = c(\n    setosa = \"Iris setosa\", versicolor = \"Iris versicolor\", virginica = \"Iris virginica\"\n  )) +\n  labs(x = \"Espécies\", y = \"Comprimento da pétala (cm)\") +\n  theme_classic(base_size = 15) +\n  theme(axis.text.x = element_text(face = \"italic\", size = 14, colour = \"#222222\"),\n        legend.position = \"none\")\n\nggsave(\"iris-comprimento-petala.svg\", plot = grafico_iris,\n       device = svglite::svglite, width = 6.2, height = 4.1, units = \"in\",\n       bg = \"white\")\n\nCopiar script\nDemonstração com resultados previamente calculados no R.\nPara estudantes de graduação, pós-graduação, pesquisadores e professores.\n\nQuer estar entre os primeiros a conhecer a Iris?Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
-    "objectID": "materiais/documentacao.html",
-    "href": "materiais/documentacao.html",
-    "title": "Documentação",
+    "objectID": "criterios-editoriais.html",
+    "href": "criterios-editoriais.html",
+    "title": "Critérios editoriais",
+    "section": "",
+    "text": "Cada referência deve ser conferida quanto à autoria, título, fonte, pertinência científica, DOI ou endereço oficial, situação editorial e condições de acesso. Links para texto integral devem apontar para fontes autorizadas. A inclusão no catálogo depende de revisão individual. Não são publicados scripts exclusivos da plataforma.\nO acesso gratuito é prioritário. Excepcionalmente, referências metodológicas clássicas podem ser incluídas com acesso restrito ou fonte externa candidata, com indicação explícita da condição de acesso. Links candidatos não equivalem a autorização de distribuição; nenhum PDF é hospedado pela biblioteca."
+  },
+  {
+    "objectID": "aprenda.html",
+    "href": "aprenda.html",
+    "title": "Comece a aprender",
+    "section": "",
+    "text": "BIBLIOTECA CIENTÍFICA IRISComece a aprenderCompreenda a ciência por trás das suas análises.Explore conceitos, exemplos e aplicações fundamentados na literatura científica. Aprenda no seu ritmo e desenvolva sua autonomia como pesquisador.Explore os conteúdos▤Conheça o banco de dados irisConectando teoria e prática.Ler conteúdo →?O que é uma pergunta científica?O ponto de partida de uma investigação.Ler conteúdo →◇O que é uma hipótese científica?Construindo possíveis explicações.Ler conteúdo →◎O que é uma predição científica?Conectando hipóteses aos dados.Ler conteúdo →→Pergunta, hipótese e prediçãoCompreenda como esses conceitos se relacionam.Ler conteúdo →◇O que é independência amostral?Compreenda as unidades amostrais.Ler conteúdo →pO que é o valor de p?Interprete evidências estatísticas.Ler conteúdo →tO que é o teste t?Compare médias populacionais.Ler conteúdo →FO que é ANOVA?Compreenda as fontes de variação.Ler conteúdo →↗O que é GLM?Conheça os modelos lineares generalizados.Ler conteúdo →⇄Qual a diferença entre teste t, ANOVA e GLM?Compreenda as relações entre os métodos.Ler conteúdo →⋮O que é análise multivariada?Investigue múltiplas características simultaneamente.Ler conteúdo →x̄Média, mediana e modaEntenda as medidas de tendência central.Ler conteúdo →▥Como interpretar um boxplot?Compreenda cada elemento do gráfico.Ler conteúdo →✓Como escolher o teste estatístico?Conheça os métodos e seus pressupostos.Ler conteúdo →↔O que é um intervalo de confiança?Compreenda a precisão das estimativas.Ler conteúdo →▥Tipos de gráficosExplore a galeria de gráficos científicos.Ler conteúdo →↗Correlação de Pearson e SpearmanCompreenda as diferenças entre os métodos.Ler conteúdo →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "materiais/videoaulas-r.html",
+    "href": "materiais/videoaulas-r.html",
+    "title": "Videoaulas de R",
     "section": "",
     "text": "Voltar à biblioteca"
   },
   {
-    "objectID": "materiais/aulas.html",
-    "href": "materiais/aulas.html",
-    "title": "Aulas",
+    "objectID": "materiais/repositorios.html",
+    "href": "materiais/repositorios.html",
+    "title": "Repositórios",
     "section": "",
     "text": "Voltar à biblioteca"
   },
@@ -35,81 +49,32 @@
     "text": "Voltar à biblioteca"
   },
   {
-    "objectID": "materiais/pacotes-r.html",
-    "href": "materiais/pacotes-r.html",
-    "title": "Pacotes R",
+    "objectID": "sobre.html",
+    "href": "sobre.html",
+    "title": "Sobre a biblioteca",
     "section": "",
-    "text": "Consulte todos os pacotes R da biblioteca em ordem alfabética, independentemente da área do conhecimento. Pesquise pelo nome ou finalidade e use os filtros opcionais para explorar temas e ecossistemas.\nExplore as extensões do ggplot2: Galeria de extensões · Assistir à videoaula do Manual do Cientista.\nVoltar à biblioteca"
+    "text": "A Iris é uma assistente científica que apoia a aprendizagem e a autonomia na pesquisa. Esta biblioteca reúne referências e materiais de apoio de acesso gratuito à consulta.\nProduzido por Manual do Cientista.\nCritérios editoriais"
   },
   {
-    "objectID": "aprenda.html",
-    "href": "aprenda.html",
-    "title": "Comece a aprender",
+    "objectID": "temas/metodo-cientifico.html",
+    "href": "temas/metodo-cientifico.html",
+    "title": "Método científico",
     "section": "",
-    "text": "BIBLIOTECA CIENTÍFICA IRISComece a aprenderCompreenda a ciência por trás das suas análises.Explore conceitos, exemplos e aplicações fundamentados na literatura científica. Aprenda no seu ritmo e desenvolva sua autonomia como pesquisador.Explore os conteúdos▤Conheça o banco de dados irisConectando teoria e prática.Ler conteúdo →?O que é uma pergunta científica?O ponto de partida de uma investigação.Ler conteúdo →◇O que é uma hipótese científica?Construindo possíveis explicações.Ler conteúdo →◎O que é uma predição científica?Conectando hipóteses aos dados.Ler conteúdo →→Pergunta, hipótese e prediçãoCompreenda como esses conceitos se relacionam.Ler conteúdo →◇O que é independência amostral?Compreenda as unidades amostrais.Ler conteúdo →pO que é o valor de p?Interprete evidências estatísticas.Ler conteúdo →tO que é o teste t?Compare médias populacionais.Ler conteúdo →FO que é ANOVA?Compreenda as fontes de variação.Ler conteúdo →↗O que é GLM?Conheça os modelos lineares generalizados.Ler conteúdo →⇄Qual a diferença entre teste t, ANOVA e GLM?Compreenda as relações entre os métodos.Ler conteúdo →⋮O que é análise multivariada?Investigue múltiplas características simultaneamente.Ler conteúdo →x̄Média, mediana e modaEntenda as medidas de tendência central.Ler conteúdo →▥Como interpretar um boxplot?Compreenda cada elemento do gráfico.Ler conteúdo →✓Como escolher o teste estatístico?Conheça os métodos e seus pressupostos.Ler conteúdo →↔O que é um intervalo de confiança?Compreenda a precisão das estimativas.Ler conteúdo →▥Tipos de gráficosExplore a galeria de gráficos científicos.Ler conteúdo →↗Correlação de Pearson e SpearmanCompreenda as diferenças entre os métodos.Ler conteúdo →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+    "text": "Perguntas, hipóteses e predições.\nVoltar à biblioteca"
   },
   {
-    "objectID": "criterios-editoriais.html",
-    "href": "criterios-editoriais.html",
-    "title": "Critérios editoriais",
+    "objectID": "temas/multivariadas.html",
+    "href": "temas/multivariadas.html",
+    "title": "Análises multivariadas",
     "section": "",
-    "text": "Cada referência deve ser conferida quanto à autoria, título, fonte, pertinência científica, DOI ou endereço oficial, situação editorial e condições de acesso. Links para texto integral devem apontar para fontes autorizadas. A inclusão no catálogo depende de revisão individual. Não são publicados scripts exclusivos da plataforma.\nO acesso gratuito é prioritário. Excepcionalmente, referências metodológicas clássicas podem ser incluídas com acesso restrito ou fonte externa candidata, com indicação explícita da condição de acesso. Links candidatos não equivalem a autorização de distribuição; nenhum PDF é hospedado pela biblioteca."
+    "text": "Ordenação e classificação.\nVoltar à biblioteca"
   },
   {
-    "objectID": "temas/gestao-dados.html",
-    "href": "temas/gestao-dados.html",
-    "title": "Gestão de dados",
-    "section": "",
-    "text": "Organização e preparação.\nVoltar à biblioteca"
-  },
-  {
-    "objectID": "temas/ciencia-aberta.html",
-    "href": "temas/ciencia-aberta.html",
-    "title": "Ciência aberta",
+    "objectID": "temas/programacao-r.html",
+    "href": "temas/programacao-r.html",
+    "title": "Programação em R",
     "section": "",
     "text": "Voltar à biblioteca"
-  },
-  {
-    "objectID": "temas/analises-estatisticas.html",
-    "href": "temas/analises-estatisticas.html",
-    "title": "Análises estatísticas",
-    "section": "",
-    "text": "Explore fundamentos, análise exploratória, testes estatísticos, modelos, diagnósticos e análises multivariadas. Selecione um desses assuntos no filtro Área do conhecimento para refinar os resultados.\nVoltar à biblioteca"
-  },
-  {
-    "objectID": "temas/analise-exploratoria.html",
-    "href": "temas/analise-exploratoria.html",
-    "title": "Análise exploratória",
-    "section": "",
-    "text": "Exploração e descrição dos dados.\nVoltar à biblioteca"
-  },
-  {
-    "objectID": "temas/metodologia-cientifica.html",
-    "href": "temas/metodologia-cientifica.html",
-    "title": "Metodologia científica",
-    "section": "",
-    "text": "Da formulação de perguntas e hipóteses ao delineamento de pesquisas e ao planejamento amostral. Use o filtro Área do conhecimento para explorar cada assunto.\nVoltar à biblioteca"
-  },
-  {
-    "objectID": "temas/planejamento-amostral.html",
-    "href": "temas/planejamento-amostral.html",
-    "title": "Planejamento amostral",
-    "section": "",
-    "text": "Delineamento e amostragem.\nVoltar à biblioteca"
-  },
-  {
-    "objectID": "temas/escrita-cientifica.html",
-    "href": "temas/escrita-cientifica.html",
-    "title": "Escrita científica",
-    "section": "",
-    "text": "Referências e orientações para a construção de artigos científicos.\nOrientações geraisEstrutura e princípios da escritaTítulo, palavras-chave e resumoApresentação da pesquisaIntroduçãoContextualização e objetivosMetodologiaDescrição dos procedimentosResultadosApresentação dos resultadosDiscussãoInterpretação dos resultadosReferênciasCitações e referências bibliográficas"
-  },
-  {
-    "objectID": "temas/escrita-cientifica.html#escrita-de-um-artigo",
-    "href": "temas/escrita-cientifica.html#escrita-de-um-artigo",
-    "title": "Escrita científica",
-    "section": "",
-    "text": "Referências e orientações para a construção de artigos científicos.\nOrientações geraisEstrutura e princípios da escritaTítulo, palavras-chave e resumoApresentação da pesquisaIntroduçãoContextualização e objetivosMetodologiaDescrição dos procedimentosResultadosApresentação dos resultadosDiscussãoInterpretação dos resultadosReferênciasCitações e referências bibliográficas"
   },
   {
     "objectID": "temas/fundamentos-estatistica.html",
@@ -119,18 +84,200 @@
     "text": "Conceitos e princípios.\nVoltar à biblioteca"
   },
   {
-    "objectID": "aprenda/predicao-cientifica.html#o-que-são-variáveis-operacionais",
-    "href": "aprenda/predicao-cientifica.html#o-que-são-variáveis-operacionais",
-    "title": "O que é uma predição científica?",
-    "section": "O que são variáveis operacionais?",
-    "text": "O que são variáveis operacionais?\nPara avaliar uma predição, precisamos definir variáveis operacionais, ou seja, estabelecer como as características de interesse serão observadas, mensuradas, quantificadas ou classificadas.\nNo banco iris, quatro medidas em centímetros representam aspectos da morfologia floral (documentação de datasets::iris, Format). A tabela registra as unidades. O protocolo de coleta exigiria documentação adicional.\nOperacionalização das variáveis — morfologia floralComprimento da sépalaCentímetros (cm)Largura da sépalaCentímetros (cm)Comprimento da pétalaCentímetros (cm)Largura da pétalaCentímetros (cm)\nA espécie é uma categoria. Nesta comparação, ela é a variável explicativa e o comprimento da pétala, em centímetros, é a resposta. Esses papéis descrevem a relação investigada, sem estabelecer causalidade (Çetinkaya-Rundel e Hardin, 2024, §1.2.4 e cap. 2).\nHipótese comparativa: pelo menos duas das três espécies apresentam comprimentos médios de pétala diferentes.\nPredição científica: em amostras comparáveis dessas espécies, espera-se observar diferenças entre as médias amostrais compatíveis com a diferença populacional proposta. Mesmo sob médias populacionais iguais, as médias amostrais podem variar. O banco já foi observado e serve para ilustrar esse raciocínio; avaliar a predição de forma confirmatória exigiria dados independentes (Kass et al., 2016, regras 4 e 9).\nDa hipótese à avaliação da prediçãoHipótesePossível explicação para o fenômeno.PrediçãoDiferenças esperadas no comprimento das pétalas.MensuraçãoComprimento da pétala e identificação da espécie.AvaliaçãoConfrontar a predição com os dados observados.\nPara avaliar se a diferença observada é compatível com a variação amostral esperada sob igualdade das médias, formulamos as hipóteses da ANOVA de um fator (Illowsky e Dean, 2023, §13.1):\nHipóteses estatísticasH₀: μ₁ = μ₂ = μ₃Todas as médias populacionais são iguais.H₁: existe μᵢ ≠ μⱼPelo menos duas médias populacionais são diferentes.\nA predição científica estabelece, portanto, uma conexão entre a hipótese científica, as variáveis operacionais e a análise estatística.\nA análise deve ser orientada pela questão investigada e pelo planejamento do estudo (Kass et al., 2016)."
+    "objectID": "temas/analises-estatisticas.html",
+    "href": "temas/analises-estatisticas.html",
+    "title": "Análises estatísticas",
+    "section": "",
+    "text": "Explore fundamentos, análise exploratória, testes estatísticos, modelos, diagnósticos e análises multivariadas. Selecione um desses assuntos no filtro Área do conhecimento para refinar os resultados.\nVoltar à biblioteca"
   },
   {
-    "objectID": "aprenda/predicao-cientifica.html#quer-saber-mais",
-    "href": "aprenda/predicao-cientifica.html#quer-saber-mais",
-    "title": "O que é uma predição científica?",
+    "objectID": "temas/ciencia-aberta.html",
+    "href": "temas/ciencia-aberta.html",
+    "title": "Ciência aberta",
+    "section": "",
+    "text": "Voltar à biblioteca"
+  },
+  {
+    "objectID": "temas/metodologia-cientifica.html",
+    "href": "temas/metodologia-cientifica.html",
+    "title": "Metodologia científica",
+    "section": "",
+    "text": "Da formulação de perguntas e hipóteses ao delineamento de pesquisas e ao planejamento amostral. Use o filtro Área do conhecimento para explorar cada assunto.\nVoltar à biblioteca"
+  },
+  {
+    "objectID": "temas/modelos-estatisticos.html",
+    "href": "temas/modelos-estatisticos.html",
+    "title": "Modelos estatísticos",
+    "section": "",
+    "text": "Regressões e modelos.\nVoltar à biblioteca"
+  },
+  {
+    "objectID": "aprenda/tipos-de-graficos.html#galeria-de-gráficos-científicos",
+    "href": "aprenda/tipos-de-graficos.html#galeria-de-gráficos-científicos",
+    "title": "Tipos de gráficos: qual utilizar para representar seus dados?",
+    "section": "Galeria de gráficos científicos",
+    "text": "Galeria de gráficos científicos\nGráfico de barrasComparar frequências ou valores resumidos entre categorias.HistogramaVisualizar a distribuição de uma variável quantitativa.BoxplotComparar medianas, dispersão e possíveis valores atípicos.Gráfico de violinoVisualizar a distribuição e a densidade estimada dos dados.Gráfico de dispersãoExplorar relações entre duas variáveis quantitativas.Gráfico de linhasRepresentar mudanças em uma sequência ordenada.Gráfico de densidadeVisualizar uma estimativa da distribuição.Gráfico de pontos e intervalosApresentar estimativas e sua incerteza.Gráfico de pontos individuaisMostrar observações e variabilidade entre grupos.Mapa de calorRepresentar valores em uma matriz utilizando cores.Representações esquemáticas, sem dados reais.\nNo banco iris, podemos utilizar um histograma para explorar a distribuição do comprimento das pétalas, um boxplot para comparar espécies ou um gráfico de dispersão para investigar a relação entre comprimento e largura das pétalas."
+  },
+  {
+    "objectID": "aprenda/tipos-de-graficos.html#o-que-devemos-evitar",
+    "href": "aprenda/tipos-de-graficos.html#o-que-devemos-evitar",
+    "title": "Tipos de gráficos: qual utilizar para representar seus dados?",
+    "section": "O que devemos evitar?",
+    "text": "O que devemos evitar?\nO guia Friends Don’t Let Friends Make Bad Graphs, de Chenxin Li, apresenta exemplos de escolhas gráficas inadequadas. Evite ocultar a distribuição dos dados em barras de médias, interpretar densidades de amostras muito pequenas sem cautela, truncar eixos de barras e utilizar cores que dificultem a leitura. Boxplots podem ocultar multimodalidade; sempre que possível, complemente-os com observações individuais (Weissgerber et al., 2015).\nUm bom gráfico comunica a informação científica com clareza."
+  },
+  {
+    "objectID": "aprenda/tipos-de-graficos.html#quer-saber-mais",
+    "href": "aprenda/tipos-de-graficos.html#quer-saber-mais",
+    "title": "Tipos de gráficos: qual utilizar para representar seus dados?",
     "section": "Quer saber mais?",
-    "text": "Quer saber mais?\n\nMateriais didáticos\nAnálises Ecológicas no R — Capítulo 2, seção 2.2.1. Acessar capítulo completo em português.\nBiology 2e — Clark, M. A.; Douglas, M.; Choi, J. (2018). OpenStax. Seção 1.1 — The Science of Biology.\nIntroduction to Modern Statistics (2e) — Çetinkaya-Rundel, M.; Hardin, J. (2024). Seção 1.2.4 — Explanatory and response variables.\n\n\nArtigos científicos\nTen simple rules for writing a Registered Report — Henderson e Chambers (2022). Regra 5.\nNot Just a Theory—The Utility of Mathematical Models in Evolutionary Biology — Servedio et al. (2014). PLOS Biology, 12(12), e1002017. Figura 1.\nStrong Inference for Systems Biology — Beard e Kushmerick (2009). PLOS Computational Biology, 5(8), e1000459. Seção Philosophical Framework.\nTen Simple Rules for Effective Statistical Practice — Kass, R. E. et al. (2016). PLOS Computational Biology, 12(6), e1004961.\nContinue aprendendo: Qual a diferença entre pergunta, hipótese e predição? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+    "text": "Quer saber mais?\nLi, C. Friends Don’t Let Friends Make Bad Graphs.\nWilke, C. O. (2019). Fundamentals of Data Visualization.\nWeissgerber, T. L. et al. (2015). Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\nR Graph Gallery e ggplot2.\nVídeo do Manual do Cientista: Mais de 140 tipos de gráficos.\nContinue aprendendo: Correlação de Pearson e Spearman →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/banco-iris.html#quais-espécies-estão-representadas",
+    "href": "aprenda/banco-iris.html#quais-espécies-estão-representadas",
+    "title": "Conheça o banco de dados iris",
+    "section": "Quais espécies estão representadas?",
+    "text": "Quais espécies estão representadas?\nEspéciesIris setosa50 observaçõesIris versicolor50 observaçõesIris virginica50 observações\nSão 150 observações, sendo 50 de cada espécie."
+  },
+  {
+    "objectID": "aprenda/banco-iris.html#quais-informações-estão-disponíveis",
+    "href": "aprenda/banco-iris.html#quais-informações-estão-disponíveis",
+    "title": "Conheça o banco de dados iris",
+    "section": "Quais informações estão disponíveis?",
+    "text": "Quais informações estão disponíveis?\nEstrutura do banco de dadosVariáveis quantitativasComprimento e largura das sépalas e pétalas (cm).Variável categóricaIdentificação da espécie: setosa, versicolor e virginica.\n\n\n\nVariável\nDescrição\nUnidade\n\n\n\n\nSepal.Length\nComprimento da sépala\ncm\n\n\nSepal.Width\nLargura da sépala\ncm\n\n\nPetal.Length\nComprimento da pétala\ncm\n\n\nPetal.Width\nLargura da pétala\ncm\n\n\nSpecies\nEspécie (categoria nominal)\nSem unidade\n\n\n\nAs quatro variáveis morfológicas são mensuradas em centímetros."
+  },
+  {
+    "objectID": "aprenda/banco-iris.html#como-os-dados-estão-organizados",
+    "href": "aprenda/banco-iris.html#como-os-dados-estão-organizados",
+    "title": "Conheça o banco de dados iris",
+    "section": "Como os dados estão organizados?",
+    "text": "Como os dados estão organizados?\nPrimeiras cinco observações do banco iris.\n\n\n\nSepal.Length\nSepal.Width\nPetal.Length\nPetal.Width\nSpecies\n\n\n\n\n5.1\n3.5\n1.4\n0.2\nsetosa\n\n\n4.9\n3.0\n1.4\n0.2\nsetosa\n\n\n4.7\n3.2\n1.3\n0.2\nsetosa\n\n\n4.6\n3.1\n1.5\n0.2\nsetosa\n\n\n5.0\n3.6\n1.4\n0.2\nsetosa\n\n\n\nFonte: banco iris, pacote datasets do R."
+  },
+  {
+    "objectID": "aprenda/banco-iris.html#o-que-podemos-investigar",
+    "href": "aprenda/banco-iris.html#o-que-podemos-investigar",
+    "title": "Conheça o banco de dados iris",
+    "section": "O que podemos investigar?",
+    "text": "O que podemos investigar?\nA partir dessas informações, podemos formular diferentes perguntas científicas.\nAs medidas permitem comparar as flores registradas. Sem informações adicionais sobre a coleta, não sabemos se todas as flores são observações independentes nem até onde os resultados podem ser generalizados.\nPossibilidades de investigaçãoComparaçãoO comprimento das pétalas difere entre as espécies?RelaçãoExiste uma relação entre o comprimento e a largura das pétalas?Padrões multivariadosAs espécies podem ser diferenciadas a partir de suas características morfológicas?\nUtilizaremos esse banco ao longo dos nossos conteúdos para conectar os fundamentos do método científico à prática da análise de dados."
+  },
+  {
+    "objectID": "aprenda/banco-iris.html#quer-saber-mais",
+    "href": "aprenda/banco-iris.html#quer-saber-mais",
+    "title": "Conheça o banco de dados iris",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nR Core Team. Edgar Anderson’s Iris Data — documentação oficial do pacote datasets.\nFisher, R. A. (1936). The Use of Multiple Measurements in Taxonomic Problems, seção II e tabela I.\nContinue aprendendo: O que é uma pergunta científica? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/teste-t-anova-glm.html#o-que-diferencia-esses-métodos",
+    "href": "aprenda/teste-t-anova-glm.html#o-que-diferencia-esses-métodos",
+    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
+    "section": "O que diferencia esses métodos?",
+    "text": "O que diferencia esses métodos?\nOs testes t e F podem avaliar a mesma comparação dentro de um modelo linear. Um GLM é uma classe de modelos que inclui o modelo linear gaussiano. Os cartões mostram usos comuns (Illowsky e Dean, 2023, §§10.1 e 13.1; Thulin, 2024, §8.3.1).\nTrês abordagensTeste tAvalia hipóteses relacionadas a uma média ou à diferença entre duas médias.ANOVAAvalia diferenças entre médias associadas a um ou mais fatores.GLMModela relações entre variáveis considerando diferentes distribuições e funções de ligação."
+  },
+  {
+    "objectID": "aprenda/teste-t-anova-glm.html#como-esses-métodos-estão-relacionados",
+    "href": "aprenda/teste-t-anova-glm.html#como-esses-métodos-estão-relacionados",
+    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
+    "section": "Como esses métodos estão relacionados?",
+    "text": "Como esses métodos estão relacionados?\nO teste t de Student para duas amostras independentes, considerando variâncias iguais, e a ANOVA clássica podem ser representados por modelos lineares.\nOs modelos lineares, por sua vez, podem ser representados por GLMs com distribuição gaussiana e função de ligação identidade.\nPara exemplos de modelos lineares e generalizados em ecologia, consulte Da Silva et al. (2022), cap. 7 e cap. 8.\nRelação entre os modelos estatísticosModelos lineares generalizados (GLM)Diferentes distribuições e funções de ligaçãoModelos lineares (LM)Distribuição gaussiana e ligação identidadeANOVA clássicaComparação entre gruposTeste t de Student* — caso de dois gruposRegressão linearPreditores quantitativos e/ou categóricos*Equivalência para dois grupos independentes com variâncias iguais e teste bilateral.\nPara dois grupos independentes, sob essas condições, a relação entre as estatísticas dos testes é:\n\\[F=t^2\\]\nCom as mesmas observações e a variância combinada, o valor de p da cauda superior de F é igual ao valor de p bilateral de t (Faraway, 2002, §§3.1 e 16.1). A equivalência vale para a mesma comparação sob o mesmo modelo."
+  },
+  {
+    "objectID": "aprenda/teste-t-anova-glm.html#como-escolher-a-análise",
+    "href": "aprenda/teste-t-anova-glm.html#como-escolher-a-análise",
+    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
+    "section": "Como escolher a análise?",
+    "text": "Como escolher a análise?\nConsiderando o banco iris, podemos formular diferentes perguntas científicas utilizando as mesmas informações.\nPerguntas e métodosTeste tO comprimento médio das pétalas difere entre duas espécies?ANOVAO comprimento médio das pétalas difere entre as três espécies representadas?Modelo linear ou GLM gaussianoA largura das pétalas está relacionada ao comprimento e à espécie?"
+  },
+  {
+    "objectID": "aprenda/teste-t-anova-glm.html#comparação-entre-os-métodos",
+    "href": "aprenda/teste-t-anova-glm.html#comparação-entre-os-métodos",
+    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
+    "section": "Comparação entre os métodos",
+    "text": "Comparação entre os métodos\n\n\n\n\n\n\n\n\n\nCaracterística\nTeste t\nANOVA clássica\nGLM\n\n\n\n\nObjetivo\nAvaliar médias\nComparar médias entre grupos\nModelar relações\n\n\nVariável resposta\nQuantitativa\nQuantitativa\nDepende da distribuição\n\n\nVariáveis explicativas\nEstrutura simples de comparação\nUm ou mais fatores\nCategóricas e quantitativas\n\n\nDistribuição\nNormalidade dentro dos grupos, ou das diferenças no teste pareado\nErros gaussianos\nFamília escolhida para a resposta condicional\n\n\nInterações\nNão é sua estrutura usual\nSim\nSim\n\n\n\nEsses métodos não são necessariamente alternativas excludentes. Uma mesma pergunta científica pode ser respondida por diferentes abordagens estatisticamente equivalentes."
+  },
+  {
+    "objectID": "aprenda/teste-t-anova-glm.html#o-que-devemos-considerar-antes-de-escolher",
+    "href": "aprenda/teste-t-anova-glm.html#o-que-devemos-considerar-antes-de-escolher",
+    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
+    "section": "O que devemos considerar antes de escolher?",
+    "text": "O que devemos considerar antes de escolher?\nEscolha da análisePergunta científicaO que desejamos investigar?Estrutura dos dadosQuais variáveis estão disponíveis?Natureza da respostaQual distribuição representa adequadamente os dados?\nDelineamento e adequaçãoDelineamento amostralComo as observações foram obtidas?PressupostosO método é adequado às condições da pesquisa?Escolha da análiseSelecionar o método adequado.\nA escolha de um método estatístico deve ser fundamentada na pergunta científica, no delineamento da pesquisa e nas características dos dados, e não apenas na disponibilidade de determinada técnica (Kass et al., 2016).\nMais importante do que memorizar qual teste utilizar é compreender a lógica que fundamenta sua escolha."
+  },
+  {
+    "objectID": "aprenda/teste-t-anova-glm.html#quer-saber-mais",
+    "href": "aprenda/teste-t-anova-glm.html#quer-saber-mais",
+    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 7 e cap. 8.\nFaraway, J. J. (2002). Practical Regression and ANOVA using R.\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice. PLOS Computational Biology, 12(6), e1004961.\nContinue aprendendo: O que é análise multivariada? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/media-mediana-moda.html#quando-utilizar-cada-medida",
+    "href": "aprenda/media-mediana-moda.html#quando-utilizar-cada-medida",
+    "title": "Média, mediana e moda: qual a diferença e quando utilizar?",
+    "section": "Quando utilizar cada medida?",
+    "text": "Quando utilizar cada medida?\nA média considera todos os valores e é sensível a observações extremas. A mediana é mais resistente a esses valores e pode ser útil em distribuições assimétricas. A moda identifica os valores ou categorias mais frequentes, inclusive em variáveis qualitativas (Illowsky e Dean, 2023, seção 2.5).\nSe substituirmos 10 por 30 no exemplo, a média passa a 8,4, enquanto a mediana e a moda permanecem iguais.\nNo banco de dados iris, podemos utilizar a média ou a mediana para representar o comprimento das pétalas de cada espécie. Já a moda identifica o comprimento mais frequentemente registrado.\nNenhuma dessas medidas descreve completamente a distribuição. É importante complementá-las com medidas de dispersão e gráficos.\nMais do que calcular, o pesquisador precisa compreender o que essas medidas representam e como contribuem para responder à pergunta científica."
+  },
+  {
+    "objectID": "aprenda/media-mediana-moda.html#quer-saber-mais",
+    "href": "aprenda/media-mediana-moda.html#quer-saber-mais",
+    "title": "Média, mediana e moda: qual a diferença e quando utilizar?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e. OpenStax. Seção 2.5 — Measures of the Center of the Data.\nContinue aprendendo: Como interpretar um boxplot? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/hipotese-cientifica.html#hipótese-científica-e-hipótese-estatística-são-iguais",
+    "href": "aprenda/hipotese-cientifica.html#hipótese-científica-e-hipótese-estatística-são-iguais",
+    "title": "O que é uma hipótese científica?",
+    "section": "Hipótese científica e hipótese estatística são iguais?",
+    "text": "Hipótese científica e hipótese estatística são iguais?\nNão. A hipótese científica está relacionada à explicação do fenômeno investigado, enquanto a hipótese estatística expressa uma proposição formal sobre parâmetros ou distribuições populacionais.\nEm testes estatísticos, geralmente consideramos duas hipóteses (Illowsky e Dean, 2023):\nHipóteses estatísticasH₀ — Hipótese nulaProposição de referência que será avaliada, frequentemente representando ausência de diferença ou associação.H₁ — Hipótese alternativaProposição que representa uma alternativa à hipótese nula.\nA hipótese estatística formaliza uma consequência mensurável da predição. Mais de uma explicação científica pode gerar o mesmo padrão nos dados (Wasserstein e Lazar, 2016, princípios 1–3).\nRejeitar uma hipótese estatística nula não significa comprovar definitivamente uma hipótese científica."
+  },
+  {
+    "objectID": "aprenda/hipotese-cientifica.html#quer-saber-mais",
+    "href": "aprenda/hipotese-cientifica.html#quer-saber-mais",
+    "title": "O que é uma hipótese científica?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\n\nMateriais didáticos\nAnálises Ecológicas no R — Capítulo 2, seção 2.2.1. Acessar capítulo completo em português.\nBiology 2e — Clark, M. A.; Douglas, M.; Choi, J. (2018). OpenStax. Seção 1.1 — The Science of Biology (Proposing a Hypothesis; Testing a Hypothesis).\nIntroductory Statistics 2e — Illowsky, B.; Dean, S. (2023). OpenStax. Seção 9.1 — Null and Alternative Hypotheses.\n\n\nArtigos científicos\nTen Simple Rules for Developing a Successful Research Proposal in Brazil — Oliveira et al. (2017). Leitura recomendada: regra 2 — Formulate Falsifiable Hypotheses and Include Preliminary Data.\nTen simple rules for writing a Registered Report — Henderson e Chambers (2022). Leitura recomendada: regra 5 — Map from research question through to interpretation.\nThe ASA’s Statement on p-Values: Context, Process, and Purpose — Wasserstein e Lazar (2016). Leitura complementar: princípios 1–3, sobre interpretação da evidência estatística.\nContinue aprendendo: O que é uma predição científica? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/valor-p.html#como-compreender-o-valor-de-p",
+    "href": "aprenda/valor-p.html#como-compreender-o-valor-de-p",
+    "title": "O que é o valor de p?",
+    "section": "Como compreender o valor de p?",
+    "text": "Como compreender o valor de p?\nDistribuição da estatística sob H₀-4-3-2-101234Estatística de teste (z)Estatística observada |z|: 1,96Valor de p bilateral: 0,049996Exemplo ilustrativo com a distribuição normal padrão. As caudas sombreadas terminam nos limites do gráfico, mas o cálculo aproximado inclui as caudas inteiras. O número é arredondado para seis casas e não representa um teste do banco iris."
+  },
+  {
+    "objectID": "aprenda/valor-p.html#como-interpretar-o-valor-de-p",
+    "href": "aprenda/valor-p.html#como-interpretar-o-valor-de-p",
+    "title": "O que é o valor de p?",
+    "section": "Como interpretar o valor de p?",
+    "text": "Como interpretar o valor de p?\nO nível de significância de 5% (α = 0,05) é uma convenção usada neste exemplo. O limiar escolhido deve refletir o objetivo da análise e as consequências da decisão (Wasserstein e Lazar, 2016, princípio 3).\nComparação com o nível de significânciap &lt; 0,05 — Rejeitar H₀Resultado estatisticamente significativo.p ≥ 0,05 — Não rejeitar H₀Evidência insuficiente para rejeitar H₀.\nDefina o limiar antes da análise e compare com o valor de p sem arredondamento. Neste quadro, a igualdade exata com α pertence ao caso de não rejeição. Quando os dados não permitem rejeitar H₀, a hipótese continua em aberto."
+  },
+  {
+    "objectID": "aprenda/valor-p.html#o-que-o-valor-de-p-não-representa",
+    "href": "aprenda/valor-p.html#o-que-o-valor-de-p-não-representa",
+    "title": "O que é o valor de p?",
+    "section": "O que o valor de p não representa?",
+    "text": "O que o valor de p não representa?\n\nA probabilidade de a hipótese nula ser verdadeira.\nA probabilidade de a hipótese científica estar correta.\nA magnitude do efeito observado.\nA importância biológica ou científica do resultado.\n\nA interpretação científica deve considerar a direção e a magnitude da estimativa na unidade original, o intervalo de confiança, a qualidade dos dados, o delineamento e o conhecimento existente (Kass et al., 2016, regras 1, 3, 4 e 7; Greenland et al., 2016, seção sobre interpretações do valor de p).\nA significância estatística é apenas uma parte da interpretação científica."
+  },
+  {
+    "objectID": "aprenda/valor-p.html#quer-saber-mais",
+    "href": "aprenda/valor-p.html#quer-saber-mais",
+    "title": "O que é o valor de p?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nWasserstein, R. L.; Lazar, N. A. (2016). The ASA’s Statement on p-Values.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice.\nContinue aprendendo: O que é o teste t? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/pergunta-cientifica.html#como-formular-uma-pergunta-científica",
+    "href": "aprenda/pergunta-cientifica.html#como-formular-uma-pergunta-científica",
+    "title": "O que é uma pergunta científica?",
+    "section": "Como formular uma pergunta científica?",
+    "text": "Como formular uma pergunta científica?\nImagine que, ao observar flores de diferentes espécies do gênero Iris, você percebe diferenças em suas características morfológicas.\nEssa observação pode despertar uma curiosidade que será transformada em uma pergunta científica:\nPor que as espécies do gênero Iris apresentam diferenças na morfologia floral?\nEssa pergunta sobre mecanismos exigiria dados adicionais. Com as medidas disponíveis no banco iris, podemos investigar uma pergunta comparativa:\nO comprimento médio das pétalas difere entre as três espécies representadas no banco?\nConstrução da pergunta científicaObservaçãoDiferenças na morfologia das flores do gênero Iris.CuriosidadePor que essas diferenças existem?Pergunta científicaPor que as espécies do gênero Iris apresentam diferenças na morfologia floral?PlanejarDefinir como obter evidências para responder à pergunta investigável.\nCaracterísticas de uma boa pergunta científicaClaraDelimitadaInvestigávelRelevante\nUma boa pergunta científica deve ser clara, delimitada, investigável e relevante para o conhecimento científico. Sua formulação pode ser refinada a partir da literatura, da discussão com outros pesquisadores e da avaliação da viabilidade da investigação (Schwab et al., 2022, regra 1). Em estudos confirmatórios, definir a pergunta antes da coleta ajuda a identificar as variáveis necessárias e a planejar a investigação (Zitomer et al., 2022, regra 1).\nA pergunta precisa ser viável com os dados e recursos disponíveis. Objetivos, delineamento e dados devem ser coerentes entre si (Covvey et al., 2024, critérios FINER).\nAntes de escolher uma análise estatística, precisamos compreender exatamente o que desejamos investigar."
+  },
+  {
+    "objectID": "aprenda/pergunta-cientifica.html#quer-saber-mais",
+    "href": "aprenda/pergunta-cientifica.html#quer-saber-mais",
+    "title": "O que é uma pergunta científica?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\n\nMateriais didáticos\nAnálises Ecológicas no R — Capítulo 2: Voltando ao básico: como dominar a arte de fazer perguntas cientificamente relevantes. Leitura recomendada: seções 2.1 e 2.2. Acessar capítulo completo em português.\nIntroduction to Modern Statistics (2e) — Çetinkaya-Rundel, M.; Hardin, J. (2024). Capítulos 1 e 2.\n\n\nArtigos científicos\nTen simple rules for good research practice — Schwab et al. (2022). PLOS Computational Biology, 18(6), e1010139. Leitura recomendada: regra 1 — Specify your research question.\nTen simple rules for getting started with statistics in graduate school — Zitomer et al. (2022). PLOS Computational Biology, 18(4), e1010033. Leitura recomendada: regra 1 — Start with a research question before data collection.\nBack to the basics: guidance for formulating good research questions — Covvey, J. R.; McClendon, C.; Gionfriddo, M. R. (2024). Research in Social and Administrative Pharmacy, 20(1), 66–69.\nContinue aprendendo: O que é uma hipótese científica? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
     "objectID": "aprenda/teste-t.html#quando-utilizar-o-teste-t",
@@ -196,377 +343,6 @@
     "text": "Quer saber mais?\nDa Silva, F. R. et al. (2022). Análises Ecológicas no R.\nThulin, M. (2024). Modern Statistics with R.\nUCLA. Choosing the Correct Statistical Test in SAS, Stata, SPSS and R.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice.\nContinue aprendendo: O que é um intervalo de confiança? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
-    "objectID": "aprenda/teste-t-anova-glm.html#o-que-diferencia-esses-métodos",
-    "href": "aprenda/teste-t-anova-glm.html#o-que-diferencia-esses-métodos",
-    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
-    "section": "O que diferencia esses métodos?",
-    "text": "O que diferencia esses métodos?\nOs testes t e F podem avaliar a mesma comparação dentro de um modelo linear. Um GLM é uma classe de modelos que inclui o modelo linear gaussiano. Os cartões mostram usos comuns (Illowsky e Dean, 2023, §§10.1 e 13.1; Thulin, 2024, §8.3.1).\nTrês abordagensTeste tAvalia hipóteses relacionadas a uma média ou à diferença entre duas médias.ANOVAAvalia diferenças entre médias associadas a um ou mais fatores.GLMModela relações entre variáveis considerando diferentes distribuições e funções de ligação."
-  },
-  {
-    "objectID": "aprenda/teste-t-anova-glm.html#como-esses-métodos-estão-relacionados",
-    "href": "aprenda/teste-t-anova-glm.html#como-esses-métodos-estão-relacionados",
-    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
-    "section": "Como esses métodos estão relacionados?",
-    "text": "Como esses métodos estão relacionados?\nO teste t de Student para duas amostras independentes, considerando variâncias iguais, e a ANOVA clássica podem ser representados por modelos lineares.\nOs modelos lineares, por sua vez, podem ser representados por GLMs com distribuição gaussiana e função de ligação identidade.\nPara exemplos de modelos lineares e generalizados em ecologia, consulte Da Silva et al. (2022), cap. 7 e cap. 8.\nRelação entre os modelos estatísticosModelos lineares generalizados (GLM)Diferentes distribuições e funções de ligaçãoModelos lineares (LM)Distribuição gaussiana e ligação identidadeANOVA clássicaComparação entre gruposTeste t de Student* — caso de dois gruposRegressão linearPreditores quantitativos e/ou categóricos*Equivalência para dois grupos independentes com variâncias iguais e teste bilateral.\nPara dois grupos independentes, sob essas condições, a relação entre as estatísticas dos testes é:\n\\[F=t^2\\]\nCom as mesmas observações e a variância combinada, o valor de p da cauda superior de F é igual ao valor de p bilateral de t (Faraway, 2002, §§3.1 e 16.1). A equivalência vale para a mesma comparação sob o mesmo modelo."
-  },
-  {
-    "objectID": "aprenda/teste-t-anova-glm.html#como-escolher-a-análise",
-    "href": "aprenda/teste-t-anova-glm.html#como-escolher-a-análise",
-    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
-    "section": "Como escolher a análise?",
-    "text": "Como escolher a análise?\nConsiderando o banco iris, podemos formular diferentes perguntas científicas utilizando as mesmas informações.\nPerguntas e métodosTeste tO comprimento médio das pétalas difere entre duas espécies?ANOVAO comprimento médio das pétalas difere entre as três espécies representadas?Modelo linear ou GLM gaussianoA largura das pétalas está relacionada ao comprimento e à espécie?"
-  },
-  {
-    "objectID": "aprenda/teste-t-anova-glm.html#comparação-entre-os-métodos",
-    "href": "aprenda/teste-t-anova-glm.html#comparação-entre-os-métodos",
-    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
-    "section": "Comparação entre os métodos",
-    "text": "Comparação entre os métodos\n\n\n\n\n\n\n\n\n\nCaracterística\nTeste t\nANOVA clássica\nGLM\n\n\n\n\nObjetivo\nAvaliar médias\nComparar médias entre grupos\nModelar relações\n\n\nVariável resposta\nQuantitativa\nQuantitativa\nDepende da distribuição\n\n\nVariáveis explicativas\nEstrutura simples de comparação\nUm ou mais fatores\nCategóricas e quantitativas\n\n\nDistribuição\nNormalidade dentro dos grupos, ou das diferenças no teste pareado\nErros gaussianos\nFamília escolhida para a resposta condicional\n\n\nInterações\nNão é sua estrutura usual\nSim\nSim\n\n\n\nEsses métodos não são necessariamente alternativas excludentes. Uma mesma pergunta científica pode ser respondida por diferentes abordagens estatisticamente equivalentes."
-  },
-  {
-    "objectID": "aprenda/teste-t-anova-glm.html#o-que-devemos-considerar-antes-de-escolher",
-    "href": "aprenda/teste-t-anova-glm.html#o-que-devemos-considerar-antes-de-escolher",
-    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
-    "section": "O que devemos considerar antes de escolher?",
-    "text": "O que devemos considerar antes de escolher?\nEscolha da análisePergunta científicaO que desejamos investigar?Estrutura dos dadosQuais variáveis estão disponíveis?Natureza da respostaQual distribuição representa adequadamente os dados?\nDelineamento e adequaçãoDelineamento amostralComo as observações foram obtidas?PressupostosO método é adequado às condições da pesquisa?Escolha da análiseSelecionar o método adequado.\nA escolha de um método estatístico deve ser fundamentada na pergunta científica, no delineamento da pesquisa e nas características dos dados, e não apenas na disponibilidade de determinada técnica (Kass et al., 2016).\nMais importante do que memorizar qual teste utilizar é compreender a lógica que fundamenta sua escolha."
-  },
-  {
-    "objectID": "aprenda/teste-t-anova-glm.html#quer-saber-mais",
-    "href": "aprenda/teste-t-anova-glm.html#quer-saber-mais",
-    "title": "Qual a diferença entre teste t, ANOVA e GLM?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 7 e cap. 8.\nFaraway, J. J. (2002). Practical Regression and ANOVA using R.\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice. PLOS Computational Biology, 12(6), e1004961.\nContinue aprendendo: O que é análise multivariada? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/correlacao-pearson-spearman.html#como-interpretar-o-coeficiente",
-    "href": "aprenda/correlacao-pearson-spearman.html#como-interpretar-o-coeficiente",
-    "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
-    "section": "Como interpretar o coeficiente?",
-    "text": "Como interpretar o coeficiente?\nOs coeficientes variam de −1 a +1. O sinal indica a direção e a magnitude indica a intensidade da associação avaliada.\nNegativaPróxima de zeroPositivaRepresentações esquemáticas.\nUm coeficiente próximo de zero não exclui outros padrões de associação."
-  },
-  {
-    "objectID": "aprenda/correlacao-pearson-spearman.html#qual-a-diferença-entre-pearson-e-spearman",
-    "href": "aprenda/correlacao-pearson-spearman.html#qual-a-diferença-entre-pearson-e-spearman",
-    "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
-    "section": "Qual a diferença entre Pearson e Spearman?",
-    "text": "Qual a diferença entre Pearson e Spearman?\nPearson avalia a associação linear. Spearman utiliza os postos das observações para avaliar a associação monotônica, que pode ser linear ou não.\nRelação linearRelação monotônica não linearRepresentações esquemáticas.\n\n\n\n\n\n\n\n\nCaracterística\nPearson\nSpearman\n\n\n\n\nAssociação\nLinear\nMonotônica\n\n\nCálculo\nValores originais\nPostos\n\n\nVariáveis\nQuantitativas\nQuantitativas ou ordinais\n\n\nValores extremos\nMais sensível\nGeralmente menos sensível\n\n\nNormalidade bivariada\nPressuposta para inferência clássica\nNão exigida\n\n\nIndependência\nNecessária para inferência convencional\nNecessária para inferência convencional\n\n\n\nA escolha não deve depender exclusivamente de um teste de normalidade."
-  },
-  {
-    "objectID": "aprenda/correlacao-pearson-spearman.html#como-interpretar-na-prática",
-    "href": "aprenda/correlacao-pearson-spearman.html#como-interpretar-na-prática",
-    "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
-    "section": "Como interpretar na prática?",
-    "text": "Como interpretar na prática?\nNo banco iris, a correlação de Pearson entre comprimento e largura das pétalas, reunindo as três espécies, é aproximadamente 0,96. Esse valor indica forte associação linear positiva no conjunto observado. Parte da associação pode refletir diferenças entre espécies; explore também os dados por espécie.\nCorrelação não implica causalidade."
-  },
-  {
-    "objectID": "aprenda/correlacao-pearson-spearman.html#quer-saber-mais",
-    "href": "aprenda/correlacao-pearson-spearman.html#quer-saber-mais",
-    "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nMakowski, D.; Ben-Shachar, M. S.; Patil, I.; Lüdecke, D. (2020). Methods and Algorithms for Correlation Analysis in R. Journal of Open Source Software, 5(51), 2306.\nDa Silva, F. R. et al. (2022). Análises Ecológicas no R.\nPacote correlation — documentação oficial.\nVídeo do Manual do Cientista: Como fazer correlações no R.\nContinue aprendendo: Como escolher o teste estatístico? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/glm.html#como-funciona-um-glm",
-    "href": "aprenda/glm.html#como-funciona-um-glm",
-    "title": "O que é GLM?",
-    "section": "Como funciona um GLM?",
-    "text": "Como funciona um GLM?\nUm modelo linear generalizado é constituído por três componentes fundamentais.\nComponentes do GLMDistribuição de probabilidadeDescreve a distribuição da resposta para os valores dados das variáveis explicativas.Preditor linearCombinação das variáveis explicativas e seus coeficientes.Função de ligaçãoRelaciona o valor esperado da resposta ao preditor linear.\n\\[g(\\mu)=\\beta_0+\\beta_1X_1+\\cdots+\\beta_pX_p\\]\nAqui, μ é a média esperada da resposta para os valores dados das variáveis explicativas. A ligação g transforma essa média para a escala do preditor linear."
-  },
-  {
-    "objectID": "aprenda/glm.html#quais-distribuições-podemos-utilizar",
-    "href": "aprenda/glm.html#quais-distribuições-podemos-utilizar",
-    "title": "O que é GLM?",
-    "section": "Quais distribuições podemos utilizar?",
-    "text": "Quais distribuições podemos utilizar?\nA escolha da distribuição depende da natureza da variável resposta e do processo que gerou os dados.\nDistribuições ilustrativasGaussiana (normal)Dados contínuos: comprimento, altura, massa. Ligação usual: identidade.PoissonContagens: indivíduos, flores, sementes. Ligação usual: log.BinomialResultados binários ou número de sucessos em um total de ensaios: presença, sobrevivência, germinação. Ligação usual: logit.GammaDados contínuos positivos e assimétricos: tempo, biomassa. Uma ligação frequente: log.\nA escolha deve considerar a relação entre média e variância e a adequação do modelo. Proporções binomiais precisam indicar o número de sucessos e o total de ensaios. Para contagens com exposições diferentes, como tempos de observação distintos, o modelo deve levar essa diferença em conta (Holmes e Huber, 2019, cap. 8; famílias de GLM no R).\nConsiderando o banco iris, podemos investigar a seguinte pergunta científica:\nExiste uma relação entre o comprimento e a largura das pétalas?\nNesse caso, podemos considerar a largura das pétalas como variável resposta e o comprimento como variável explicativa.\nEstrutura do modeloComprimento da pétalaVariável explicativa (X)Largura da pétalaVariável resposta (Y)\nGLM com distribuição gaussiana e função de ligação identidade:\n\\[E(Y\\mid X)=\\beta_0+\\beta_1X\\]\nNesse exemplo, o GLM gaussiano com ligação identidade coincide com o modelo linear para a mesma especificação, observações e pesos. O ajuste agregado descreve uma associação entre medidas e pode diferir da associação dentro de cada espécie.\nPodemos incluir a espécie e sua interação com o comprimento para estimar uma inclinação por espécie. Diferenças entre as inclinações estimadas na amostra, por si só, não demonstram interação na população (Thulin, 2024, §8.1.3)."
-  },
-  {
-    "objectID": "aprenda/glm.html#quais-são-os-pressupostos",
-    "href": "aprenda/glm.html#quais-são-os-pressupostos",
-    "title": "O que é GLM?",
-    "section": "Quais são os pressupostos?",
-    "text": "Quais são os pressupostos?\nDiferentemente dos modelos lineares gaussianos, os GLMs não apresentam uma exigência universal de normalidade dos resíduos.\nOs pressupostos dependem da família, da ligação e do desenho. Nas contagens, verifique se a dispersão observada é compatível com a família escolhida. Medidas relacionadas exigem uma análise que represente essa dependência (Holmes e Huber, 2019, cap. 8; Thulin, 2024, §8.8).\nPressupostos e diagnósticosIndependênciaConsiderar a estrutura de dependência das observações.DistribuiçãoSelecionar uma distribuição adequada à resposta.Função de ligaçãoRepresentar adequadamente a relação entre a média e o preditor.Especificação do modeloAvaliar a estrutura, os diagnósticos e a adequação do ajuste."
-  },
-  {
-    "objectID": "aprenda/glm.html#como-interpretar-os-resultados",
-    "href": "aprenda/glm.html#como-interpretar-os-resultados",
-    "title": "O que é GLM?",
-    "section": "Como interpretar os resultados?",
-    "text": "Como interpretar os resultados?\nOs GLMs permitem estimar a relação entre as variáveis explicativas e a resposta, considerando a distribuição e a função de ligação utilizadas.\nInformações para interpretaçãoCoeficientesIntervalos de confiançaValor de pPredições\nA interpretação depende da ligação. Exponenciar um coeficiente na ligação logit dá uma razão de chances; na ligação log, dá uma razão de médias ou, quando se ajusta a exposição, de taxas. Para comunicar diferenças na unidade original, compare predições na escala da resposta (Thulin, 2024, cap. 8).\nA escolha do modelo deve refletir a natureza dos dados e a pergunta científica que desejamos responder."
-  },
-  {
-    "objectID": "aprenda/glm.html#quer-saber-mais",
-    "href": "aprenda/glm.html#quer-saber-mais",
-    "title": "O que é GLM?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 8.\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nHolmes, S.; Huber, W. (2019). Modern Statistics for Modern Biology.\nContinue aprendendo: Qual a diferença entre teste t, ANOVA e GLM? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/anova.html#quando-utilizar-a-anova",
-    "href": "aprenda/anova.html#quando-utilizar-a-anova",
-    "title": "O que é ANOVA?",
-    "section": "Quando utilizar a ANOVA?",
-    "text": "Quando utilizar a ANOVA?\nAs características do delineamento podem coexistir. Por exemplo, um estudo fatorial pode medir a mesma unidade em vários momentos (Oehlert, 2000, cap. 8; Faraway, 2002, §16.3).\nCaracterísticas de diferentes delineamentosANOVA de um fatorAvalia diferenças associadas a um fator explicativo.ANOVA fatorialAvalia dois ou mais fatores e suas possíveis interações.ANOVA de medidas repetidasConsidera observações relacionadas em diferentes condições ou momentos.\nUtilizando o banco iris, podemos investigar a seguinte pergunta científica:\nO comprimento médio das pétalas difere entre as três espécies representadas no banco iris?\nNesse caso, temos uma variável resposta quantitativa, o comprimento das pétalas, e um fator explicativo, a espécie.\n\n\n\nComprimento das pétalas entre espécies. Fonte: banco iris, gráfico gerado no R com ggplot2.\n\n\nOs pontos além dos bigodes são observações que ficam a mais de 1,5 intervalo interquartil do quartil correspondente. Dois pontos de I. setosa coincidem em 1,9 cm."
-  },
-  {
-    "objectID": "aprenda/anova.html#como-funciona-a-anova",
-    "href": "aprenda/anova.html#como-funciona-a-anova",
-    "title": "O que é ANOVA?",
-    "section": "Como funciona a ANOVA?",
-    "text": "Como funciona a ANOVA?\nFontes de variaçãoVariação entre gruposDiferenças entre as médias dos grupos.Variação dentro dos gruposDiferenças entre observações de um mesmo grupo.\n\\[F=\\frac{QM_{\\text{entre grupos}}}{QM_{\\text{dentro dos grupos}}}\\]\nCada quadrado médio é a soma de quadrados dividida por seus graus de liberdade. Quanto maior o quadrado médio entre grupos em relação ao quadrado médio dentro dos grupos, maior é F (Faraway, 2002, §16.1)."
-  },
-  {
-    "objectID": "aprenda/anova.html#quais-são-as-hipóteses-estatísticas",
-    "href": "aprenda/anova.html#quais-são-as-hipóteses-estatísticas",
-    "title": "O que é ANOVA?",
-    "section": "Quais são as hipóteses estatísticas?",
-    "text": "Quais são as hipóteses estatísticas?\nHipóteses estatísticasH₀: μ₁ = μ₂ = μ₃Todas as médias populacionais são iguais.H₁: existe μᵢ ≠ μⱼPelo menos duas médias populacionais são diferentes."
-  },
-  {
-    "objectID": "aprenda/anova.html#quais-são-os-pressupostos",
-    "href": "aprenda/anova.html#quais-são-os-pressupostos",
-    "title": "O que é ANOVA?",
-    "section": "Quais são os pressupostos?",
-    "text": "Quais são os pressupostos?\nPara a ANOVA clássica de um fator com grupos independentes:\nPressupostosIndependênciaObservações independentes.NormalidadeErros aproximadamente normais.HomogeneidadeVariâncias iguais entre os grupos.\nA avaliação dos pressupostos deve considerar o delineamento da pesquisa, a estrutura dos dados e os diagnósticos do modelo (Faraway, 2002).\nNo banco iris, os desvios-padrão do comprimento das pétalas são 0,174, 0,470 e 0,552 cm para I. setosa, I. versicolor e I. virginica, respectivamente. Essa diferença na dispersão põe em dúvida a suposição de variância comum. A ANOVA clássica retorna F(2, 147) = 1.180,16 e p ≈ 2,86 × 10⁻⁹¹. Em uma análise de sensibilidade, a ANOVA de Welch, que admite variâncias diferentes, também aponta evidência de diferença global (p ≈ 2,69 × 10⁻⁶⁶). As duas análises pressupõem independência, que o banco por si só não confirma."
-  },
-  {
-    "objectID": "aprenda/anova.html#como-interpretar-os-resultados",
-    "href": "aprenda/anova.html#como-interpretar-os-resultados",
-    "title": "O que é ANOVA?",
-    "section": "Como interpretar os resultados?",
-    "text": "Como interpretar os resultados?\nUm resultado significativo na ANOVA indica evidências de que nem todas as médias populacionais são iguais.\nEntretanto, a ANOVA não identifica diretamente quais grupos apresentam diferenças.\nDa análise à interpretaçãoANOVAAvaliar diferenças globais entre as médias.Comparações específicasAvaliar contrastes planejados ou comparações múltiplas, conforme a pergunta.Magnitude do efeitoEstimar diferenças e sua incerteza.InterpretaçãoRelacionar resultados à pergunta científica.\nComparações planejadas podem avaliar diferenças específicas previstas na pergunta. Para examinar todos os pares, escolha um procedimento que considere a multiplicidade e seja adequado ao modelo. Tukey é um exemplo para o modelo de variância comum (Oehlert, 2000, cap. 5; Faraway, 2002, §16.1.5).\nA interpretação deve considerar a magnitude das diferenças, a incerteza das estimativas e o contexto científico.\nA ANOVA permite investigar diferenças entre grupos, mas compreender essas diferenças exige conhecimento sobre o fenômeno estudado."
-  },
-  {
-    "objectID": "aprenda/anova.html#quer-saber-mais",
-    "href": "aprenda/anova.html#quer-saber-mais",
-    "title": "O que é ANOVA?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 7.\nOehlert, G. W. (2000). A First Course in Design and Analysis of Experiments.\nFaraway, J. J. (2002). Practical Regression and ANOVA using R.\nContinue aprendendo: O que é GLM? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/hipotese-cientifica.html#hipótese-científica-e-hipótese-estatística-são-iguais",
-    "href": "aprenda/hipotese-cientifica.html#hipótese-científica-e-hipótese-estatística-são-iguais",
-    "title": "O que é uma hipótese científica?",
-    "section": "Hipótese científica e hipótese estatística são iguais?",
-    "text": "Hipótese científica e hipótese estatística são iguais?\nNão. A hipótese científica está relacionada à explicação do fenômeno investigado, enquanto a hipótese estatística expressa uma proposição formal sobre parâmetros ou distribuições populacionais.\nEm testes estatísticos, geralmente consideramos duas hipóteses (Illowsky e Dean, 2023):\nHipóteses estatísticasH₀ — Hipótese nulaProposição de referência que será avaliada, frequentemente representando ausência de diferença ou associação.H₁ — Hipótese alternativaProposição que representa uma alternativa à hipótese nula.\nA hipótese estatística formaliza uma consequência mensurável da predição. Mais de uma explicação científica pode gerar o mesmo padrão nos dados (Wasserstein e Lazar, 2016, princípios 1–3).\nRejeitar uma hipótese estatística nula não significa comprovar definitivamente uma hipótese científica."
-  },
-  {
-    "objectID": "aprenda/hipotese-cientifica.html#quer-saber-mais",
-    "href": "aprenda/hipotese-cientifica.html#quer-saber-mais",
-    "title": "O que é uma hipótese científica?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\n\nMateriais didáticos\nAnálises Ecológicas no R — Capítulo 2, seção 2.2.1. Acessar capítulo completo em português.\nBiology 2e — Clark, M. A.; Douglas, M.; Choi, J. (2018). OpenStax. Seção 1.1 — The Science of Biology (Proposing a Hypothesis; Testing a Hypothesis).\nIntroductory Statistics 2e — Illowsky, B.; Dean, S. (2023). OpenStax. Seção 9.1 — Null and Alternative Hypotheses.\n\n\nArtigos científicos\nTen Simple Rules for Developing a Successful Research Proposal in Brazil — Oliveira et al. (2017). Leitura recomendada: regra 2 — Formulate Falsifiable Hypotheses and Include Preliminary Data.\nTen simple rules for writing a Registered Report — Henderson e Chambers (2022). Leitura recomendada: regra 5 — Map from research question through to interpretation.\nThe ASA’s Statement on p-Values: Context, Process, and Purpose — Wasserstein e Lazar (2016). Leitura complementar: princípios 1–3, sobre interpretação da evidência estatística.\nContinue aprendendo: O que é uma predição científica? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/intervalo-confianca.html#o-que-significa-um-intervalo-de-confiança-de-95",
-    "href": "aprenda/intervalo-confianca.html#o-que-significa-um-intervalo-de-confiança-de-95",
-    "title": "O que é um intervalo de confiança e como interpretá-lo?",
-    "section": "O que significa um intervalo de confiança de 95%?",
-    "text": "O que significa um intervalo de confiança de 95%?\nPor convenção, utiliza-se geralmente 95%. Se a amostragem fosse repetida muitas vezes nas mesmas condições, aproximadamente 95% dos intervalos construídos por um método com cobertura de 95% conteriam o verdadeiro parâmetro, considerando válidos os pressupostos.\nIntervalos em diferentes amostragensVerdadeiro valor do parâmetroAzul: contém o parâmetro. Vermelho: não contém.Exemplo esquemático: 19 de 20 intervalos contêm o parâmetro; essa proporção não é garantida em cada conjunto de 20 amostras.\nIsso não significa que exista uma probabilidade de 95% de o parâmetro fixo estar dentro de um intervalo específico já calculado (Greenland et al., 2016)."
-  },
-  {
-    "objectID": "aprenda/intervalo-confianca.html#como-interpretar-um-intervalo-de-confiança",
-    "href": "aprenda/intervalo-confianca.html#como-interpretar-um-intervalo-de-confiança",
-    "title": "O que é um intervalo de confiança e como interpretá-lo?",
-    "section": "Como interpretar um intervalo de confiança?",
-    "text": "Como interpretar um intervalo de confiança?\nNo banco iris, o comprimento médio das pétalas de Iris setosa é aproximadamente 1,46 cm. O intervalo t de 95% é aproximadamente 1,41 a 1,51 cm, como ilustração condicionada à independência e aos demais pressupostos do método; o delineamento original não permite confirmar aqui essas condições.\nIntervalo de confiança de 95%1,411,461,51Comprimento da pétala (cm)\nIntervalos mais estreitos indicam maior precisão da estimativa, mantidas as demais condições.\nTamanho amostralAmostras maiores tendem a reduzir a amplitude.VariabilidadeMaior variabilidade tende a aumentar a amplitude.Nível de confiançaMaior confiança tende a ampliar o intervalo.\nO intervalo de confiança complementa a interpretação do valor de p, permitindo avaliar a magnitude e a precisão das estimativas.\nCompreender a incerteza de uma estimativa é tão importante quanto conhecer seu valor."
-  },
-  {
-    "objectID": "aprenda/intervalo-confianca.html#quer-saber-mais",
-    "href": "aprenda/intervalo-confianca.html#quer-saber-mais",
-    "title": "O que é um intervalo de confiança e como interpretá-lo?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nGreenland, S. et al. (2016). Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e. Capítulo 8 — Confidence Intervals.\nContinue aprendendo: O que é o valor de p? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/pergunta-hipotese-predicao.html#como-esses-elementos-se-relacionam",
-    "href": "aprenda/pergunta-hipotese-predicao.html#como-esses-elementos-se-relacionam",
-    "title": "Qual a diferença entre pergunta, hipótese e predição?",
-    "section": "Como esses elementos se relacionam?",
-    "text": "Como esses elementos se relacionam?\nA pergunta orienta o delineamento do estudo e a escolha das variáveis (Çetinkaya-Rundel e Hardin, 2024, §1.2.4 e cap. 2). O banco iris permite ilustrar a comparação de medidas florais. Investigar o porquê das diferenças exigiria dados adicionais.\nConstrução da investigaçãoPergunta científicaO comprimento médio das pétalas difere entre as três espécies representadas no banco iris?Hipótese científicaPelo menos duas espécies têm comprimentos médios de pétala diferentes.Predição científicaEm amostras comparáveis, esperamos encontrar um padrão de diferenças entre as médias amostrais compatível com a hipótese.\n↓\nPlanejamento analíticoVariáveis operacionaisComprimento da pétala, mensurado em centímetros, e identificação da espécie.Hipóteses estatísticasH₀: todas as médias populacionais são iguais. H₁: pelo menos duas médias populacionais são diferentes.Análise estatísticaANOVA de um fator, se o delineamento e os pressupostos forem adequados.\n↓\nConstrução do conhecimentoResultadosEstimar diferenças, avaliar a incerteza e examinar as evidências.Interpretação científicaAvaliar se os resultados são compatíveis com a predição e discutir suas limitações e possíveis explicações alternativas.\nAs hipóteses estatísticas formalizam a comparação entre as médias populacionais na ANOVA de um fator (Illowsky e Dean, 2023, §13.1). Neste exemplo, a análise é ilustrativa e depende dos pressupostos e do delineamento.\nNesse exemplo, identificar diferenças morfológicas entre as espécies não demonstra diretamente os mecanismos evolutivos responsáveis por elas. Seriam necessárias informações adicionais para investigar esses mecanismos.\nA coerência entre a pergunta investigada, os métodos utilizados, os resultados e a argumentação é fundamental para a construção do conhecimento científico (Kass et al., 2016).\nEm estudos confirmatórios, explicitar previamente a relação entre pergunta, predições, análise e interpretação ajuda a manter a coerência da investigação (Henderson e Chambers, 2022, regra 5).\nA análise estatística é uma ferramenta dentro do processo científico, e não o seu ponto de partida.\nAntes de perguntar qual análise utilizar, precisamos compreender o que desejamos investigar."
-  },
-  {
-    "objectID": "aprenda/pergunta-hipotese-predicao.html#quer-saber-mais",
-    "href": "aprenda/pergunta-hipotese-predicao.html#quer-saber-mais",
-    "title": "Qual a diferença entre pergunta, hipótese e predição?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\n\nMateriais didáticos\nAnálises Ecológicas no R — Capítulo 2, seção 2.2.1 e Figura 2.1. Acessar capítulo completo em português.\nIntroduction to Modern Statistics (2e) — Çetinkaya-Rundel, M.; Hardin, J. (2024). Capítulos 1 e 2.\nBiology 2e — Clark, M. A.; Douglas, M.; Choi, J. (2018). OpenStax. Seção 1.1 — The Science of Biology.\nIntroductory Statistics 2e — Illowsky, B.; Dean, S. (2023). OpenStax. Seção 9.1 — Null and Alternative Hypotheses.\n\n\nArtigos científicos\nTen simple rules for good research practice — Schwab et al. (2022). Regra 1 — formulação da pergunta científica.\nTen simple rules for getting started with statistics in graduate school — Zitomer et al. (2022). Regra 1 — pergunta antes da coleta.\nTen Simple Rules for Developing a Successful Research Proposal in Brazil — Oliveira et al. (2017). Regra 2 — hipóteses refutáveis.\nTen simple rules for writing a Registered Report — Henderson e Chambers (2022). Regra 5 — relação entre pergunta, predições e interpretação.\nNot Just a Theory—The Utility of Mathematical Models in Evolutionary Biology — Servedio et al. (2014). Figura 1 — hipóteses, predições e evidências.\nStrong Inference for Systems Biology — Beard e Kushmerick (2009). Hipóteses alternativas e avaliação experimental.\nBack to the basics: guidance for formulating good research questions — Covvey, J. R.; McClendon, C.; Gionfriddo, M. R. (2024). Research in Social and Administrative Pharmacy.\nTen Simple Rules for Effective Statistical Practice — Kass, R. E. et al. (2016). PLOS Computational Biology, 12(6), e1004961.\nContinue aprendendo: O que é independência amostral? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/independencia-amostral.html#o-que-pode-gerar-dependência-entre-as-observações",
-    "href": "aprenda/independencia-amostral.html#o-que-pode-gerar-dependência-entre-as-observações",
-    "title": "O que é independência amostral?",
-    "section": "O que pode gerar dependência entre as observações?",
-    "text": "O que pode gerar dependência entre as observações?\nFontes de dependênciaMedidas repetidasMesmo indivíduo.SubamostrasMesma unidade amostral.Condições compartilhadasObservações da mesma unidade experimental.Dependência espacialObservações próximas podem se parecer.Dependência temporalObservações sucessivas podem se parecer.\nA existência de dependência não significa que os dados estejam incorretos, mas que a análise estatística precisa considerar essa estrutura."
-  },
-  {
-    "objectID": "aprenda/independencia-amostral.html#o-que-é-pseudorreplicação",
-    "href": "aprenda/independencia-amostral.html#o-que-é-pseudorreplicação",
-    "title": "O que é independência amostral?",
-    "section": "O que é pseudorreplicação?",
-    "text": "O que é pseudorreplicação?\nA pseudorreplicação ocorre quando observações que não são independentes são tratadas como réplicas independentes na análise estatística (Lazic, 2010).\nEssa situação pode levar à subestimação da incerteza e aumentar a probabilidade de identificar diferenças ou associações que não existem na população."
-  },
-  {
-    "objectID": "aprenda/independencia-amostral.html#como-avaliar-a-independência-amostral",
-    "href": "aprenda/independencia-amostral.html#como-avaliar-a-independência-amostral",
-    "title": "O que é independência amostral?",
-    "section": "Como avaliar a independência amostral?",
-    "text": "Como avaliar a independência amostral?\n\nQual é a unidade amostral?\nComo as unidades foram selecionadas?\nExistem medidas repetidas?\nAs observações compartilham características espaciais, temporais ou experimentais?\n\nDiagnósticos podem sinalizar dependência. Para avaliar a independência, é fundamental conhecer o delineamento e como as unidades foram escolhidas ou tratadas (Kass et al., 2016, regras 3 e 6–8)."
-  },
-  {
-    "objectID": "aprenda/independencia-amostral.html#o-que-fazer-quando-as-observações-não-são-independentes",
-    "href": "aprenda/independencia-amostral.html#o-que-fazer-quando-as-observações-não-são-independentes",
-    "title": "O que é independência amostral?",
-    "section": "O que fazer quando as observações não são independentes?",
-    "text": "O que fazer quando as observações não são independentes?\nPara pares, podemos analisar as diferenças entre as duas medidas de cada par (Illowsky e Dean, 2023, §10.4). Para medidas repetidas ou agrupadas, modelos mistos podem representar a dependência entre observações da mesma unidade (Thulin, 2024, §8.8).\nTambém podemos resumir subamostras por unidade quando o resumo responde à pergunta. Isso não cria novas unidades independentes (NC3Rs, exemplo de médias por animal).\nUma boa análise estatística começa antes da coleta dos dados, durante o planejamento da pesquisa (Kass et al., 2016)."
-  },
-  {
-    "objectID": "aprenda/independencia-amostral.html#quer-saber-mais",
-    "href": "aprenda/independencia-amostral.html#quer-saber-mais",
-    "title": "O que é independência amostral?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nOehlert, G. W. (2000). A First Course in Design and Analysis of Experiments.\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e.\nNC3Rs. Nested measurements.\nLazic, S. E. (2010). The problem of pseudoreplication.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice.\nContinue aprendendo: O que é o valor de p? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/tipos-de-graficos.html#galeria-de-gráficos-científicos",
-    "href": "aprenda/tipos-de-graficos.html#galeria-de-gráficos-científicos",
-    "title": "Tipos de gráficos: qual utilizar para representar seus dados?",
-    "section": "Galeria de gráficos científicos",
-    "text": "Galeria de gráficos científicos\nGráfico de barrasComparar frequências ou valores resumidos entre categorias.HistogramaVisualizar a distribuição de uma variável quantitativa.BoxplotComparar medianas, dispersão e possíveis valores atípicos.Gráfico de violinoVisualizar a distribuição e a densidade estimada dos dados.Gráfico de dispersãoExplorar relações entre duas variáveis quantitativas.Gráfico de linhasRepresentar mudanças em uma sequência ordenada.Gráfico de densidadeVisualizar uma estimativa da distribuição.Gráfico de pontos e intervalosApresentar estimativas e sua incerteza.Gráfico de pontos individuaisMostrar observações e variabilidade entre grupos.Mapa de calorRepresentar valores em uma matriz utilizando cores.Representações esquemáticas, sem dados reais.\nNo banco iris, podemos utilizar um histograma para explorar a distribuição do comprimento das pétalas, um boxplot para comparar espécies ou um gráfico de dispersão para investigar a relação entre comprimento e largura das pétalas."
-  },
-  {
-    "objectID": "aprenda/tipos-de-graficos.html#o-que-devemos-evitar",
-    "href": "aprenda/tipos-de-graficos.html#o-que-devemos-evitar",
-    "title": "Tipos de gráficos: qual utilizar para representar seus dados?",
-    "section": "O que devemos evitar?",
-    "text": "O que devemos evitar?\nO guia Friends Don’t Let Friends Make Bad Graphs, de Chenxin Li, apresenta exemplos de escolhas gráficas inadequadas. Evite ocultar a distribuição dos dados em barras de médias, interpretar densidades de amostras muito pequenas sem cautela, truncar eixos de barras e utilizar cores que dificultem a leitura. Boxplots podem ocultar multimodalidade; sempre que possível, complemente-os com observações individuais (Weissgerber et al., 2015).\nUm bom gráfico comunica a informação científica com clareza."
-  },
-  {
-    "objectID": "aprenda/tipos-de-graficos.html#quer-saber-mais",
-    "href": "aprenda/tipos-de-graficos.html#quer-saber-mais",
-    "title": "Tipos de gráficos: qual utilizar para representar seus dados?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nLi, C. Friends Don’t Let Friends Make Bad Graphs.\nWilke, C. O. (2019). Fundamentals of Data Visualization.\nWeissgerber, T. L. et al. (2015). Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\nR Graph Gallery e ggplot2.\nVídeo do Manual do Cientista: Mais de 140 tipos de gráficos.\nContinue aprendendo: Correlação de Pearson e Spearman →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/banco-iris.html#quais-espécies-estão-representadas",
-    "href": "aprenda/banco-iris.html#quais-espécies-estão-representadas",
-    "title": "Conheça o banco de dados iris",
-    "section": "Quais espécies estão representadas?",
-    "text": "Quais espécies estão representadas?\nEspéciesIris setosa50 observaçõesIris versicolor50 observaçõesIris virginica50 observações\nSão 150 observações, sendo 50 de cada espécie."
-  },
-  {
-    "objectID": "aprenda/banco-iris.html#quais-informações-estão-disponíveis",
-    "href": "aprenda/banco-iris.html#quais-informações-estão-disponíveis",
-    "title": "Conheça o banco de dados iris",
-    "section": "Quais informações estão disponíveis?",
-    "text": "Quais informações estão disponíveis?\nEstrutura do banco de dadosVariáveis quantitativasComprimento e largura das sépalas e pétalas (cm).Variável categóricaIdentificação da espécie: setosa, versicolor e virginica.\n\n\n\nVariável\nDescrição\nUnidade\n\n\n\n\nSepal.Length\nComprimento da sépala\ncm\n\n\nSepal.Width\nLargura da sépala\ncm\n\n\nPetal.Length\nComprimento da pétala\ncm\n\n\nPetal.Width\nLargura da pétala\ncm\n\n\nSpecies\nEspécie (categoria nominal)\nSem unidade\n\n\n\nAs quatro variáveis morfológicas são mensuradas em centímetros."
-  },
-  {
-    "objectID": "aprenda/banco-iris.html#como-os-dados-estão-organizados",
-    "href": "aprenda/banco-iris.html#como-os-dados-estão-organizados",
-    "title": "Conheça o banco de dados iris",
-    "section": "Como os dados estão organizados?",
-    "text": "Como os dados estão organizados?\nPrimeiras cinco observações do banco iris.\n\n\n\nSepal.Length\nSepal.Width\nPetal.Length\nPetal.Width\nSpecies\n\n\n\n\n5.1\n3.5\n1.4\n0.2\nsetosa\n\n\n4.9\n3.0\n1.4\n0.2\nsetosa\n\n\n4.7\n3.2\n1.3\n0.2\nsetosa\n\n\n4.6\n3.1\n1.5\n0.2\nsetosa\n\n\n5.0\n3.6\n1.4\n0.2\nsetosa\n\n\n\nFonte: banco iris, pacote datasets do R."
-  },
-  {
-    "objectID": "aprenda/banco-iris.html#o-que-podemos-investigar",
-    "href": "aprenda/banco-iris.html#o-que-podemos-investigar",
-    "title": "Conheça o banco de dados iris",
-    "section": "O que podemos investigar?",
-    "text": "O que podemos investigar?\nA partir dessas informações, podemos formular diferentes perguntas científicas.\nAs medidas permitem comparar as flores registradas. Sem informações adicionais sobre a coleta, não sabemos se todas as flores são observações independentes nem até onde os resultados podem ser generalizados.\nPossibilidades de investigaçãoComparaçãoO comprimento das pétalas difere entre as espécies?RelaçãoExiste uma relação entre o comprimento e a largura das pétalas?Padrões multivariadosAs espécies podem ser diferenciadas a partir de suas características morfológicas?\nUtilizaremos esse banco ao longo dos nossos conteúdos para conectar os fundamentos do método científico à prática da análise de dados."
-  },
-  {
-    "objectID": "aprenda/banco-iris.html#quer-saber-mais",
-    "href": "aprenda/banco-iris.html#quer-saber-mais",
-    "title": "Conheça o banco de dados iris",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nR Core Team. Edgar Anderson’s Iris Data — documentação oficial do pacote datasets.\nFisher, R. A. (1936). The Use of Multiple Measurements in Taxonomic Problems, seção II e tabela I.\nContinue aprendendo: O que é uma pergunta científica? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/media-mediana-moda.html#quando-utilizar-cada-medida",
-    "href": "aprenda/media-mediana-moda.html#quando-utilizar-cada-medida",
-    "title": "Média, mediana e moda: qual a diferença e quando utilizar?",
-    "section": "Quando utilizar cada medida?",
-    "text": "Quando utilizar cada medida?\nA média considera todos os valores e é sensível a observações extremas. A mediana é mais resistente a esses valores e pode ser útil em distribuições assimétricas. A moda identifica os valores ou categorias mais frequentes, inclusive em variáveis qualitativas (Illowsky e Dean, 2023, seção 2.5).\nSe substituirmos 10 por 30 no exemplo, a média passa a 8,4, enquanto a mediana e a moda permanecem iguais.\nNo banco de dados iris, podemos utilizar a média ou a mediana para representar o comprimento das pétalas de cada espécie. Já a moda identifica o comprimento mais frequentemente registrado.\nNenhuma dessas medidas descreve completamente a distribuição. É importante complementá-las com medidas de dispersão e gráficos.\nMais do que calcular, o pesquisador precisa compreender o que essas medidas representam e como contribuem para responder à pergunta científica."
-  },
-  {
-    "objectID": "aprenda/media-mediana-moda.html#quer-saber-mais",
-    "href": "aprenda/media-mediana-moda.html#quer-saber-mais",
-    "title": "Média, mediana e moda: qual a diferença e quando utilizar?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e. OpenStax. Seção 2.5 — Measures of the Center of the Data.\nContinue aprendendo: Como interpretar um boxplot? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/valor-p.html#como-compreender-o-valor-de-p",
-    "href": "aprenda/valor-p.html#como-compreender-o-valor-de-p",
-    "title": "O que é o valor de p?",
-    "section": "Como compreender o valor de p?",
-    "text": "Como compreender o valor de p?\nDistribuição da estatística sob H₀-4-3-2-101234Estatística de teste (z)Estatística observada |z|: 1,96Valor de p bilateral: 0,049996Exemplo ilustrativo com a distribuição normal padrão. As caudas sombreadas terminam nos limites do gráfico, mas o cálculo aproximado inclui as caudas inteiras. O número é arredondado para seis casas e não representa um teste do banco iris."
-  },
-  {
-    "objectID": "aprenda/valor-p.html#como-interpretar-o-valor-de-p",
-    "href": "aprenda/valor-p.html#como-interpretar-o-valor-de-p",
-    "title": "O que é o valor de p?",
-    "section": "Como interpretar o valor de p?",
-    "text": "Como interpretar o valor de p?\nO nível de significância de 5% (α = 0,05) é uma convenção usada neste exemplo. O limiar escolhido deve refletir o objetivo da análise e as consequências da decisão (Wasserstein e Lazar, 2016, princípio 3).\nComparação com o nível de significânciap &lt; 0,05 — Rejeitar H₀Resultado estatisticamente significativo.p ≥ 0,05 — Não rejeitar H₀Evidência insuficiente para rejeitar H₀.\nDefina o limiar antes da análise e compare com o valor de p sem arredondamento. Neste quadro, a igualdade exata com α pertence ao caso de não rejeição. Quando os dados não permitem rejeitar H₀, a hipótese continua em aberto."
-  },
-  {
-    "objectID": "aprenda/valor-p.html#o-que-o-valor-de-p-não-representa",
-    "href": "aprenda/valor-p.html#o-que-o-valor-de-p-não-representa",
-    "title": "O que é o valor de p?",
-    "section": "O que o valor de p não representa?",
-    "text": "O que o valor de p não representa?\n\nA probabilidade de a hipótese nula ser verdadeira.\nA probabilidade de a hipótese científica estar correta.\nA magnitude do efeito observado.\nA importância biológica ou científica do resultado.\n\nA interpretação científica deve considerar a direção e a magnitude da estimativa na unidade original, o intervalo de confiança, a qualidade dos dados, o delineamento e o conhecimento existente (Kass et al., 2016, regras 1, 3, 4 e 7; Greenland et al., 2016, seção sobre interpretações do valor de p).\nA significância estatística é apenas uma parte da interpretação científica."
-  },
-  {
-    "objectID": "aprenda/valor-p.html#quer-saber-mais",
-    "href": "aprenda/valor-p.html#quer-saber-mais",
-    "title": "O que é o valor de p?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nWasserstein, R. L.; Lazar, N. A. (2016). The ASA’s Statement on p-Values.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice.\nContinue aprendendo: O que é o teste t? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/pergunta-cientifica.html#como-formular-uma-pergunta-científica",
-    "href": "aprenda/pergunta-cientifica.html#como-formular-uma-pergunta-científica",
-    "title": "O que é uma pergunta científica?",
-    "section": "Como formular uma pergunta científica?",
-    "text": "Como formular uma pergunta científica?\nImagine que, ao observar flores de diferentes espécies do gênero Iris, você percebe diferenças em suas características morfológicas.\nEssa observação pode despertar uma curiosidade que será transformada em uma pergunta científica:\nPor que as espécies do gênero Iris apresentam diferenças na morfologia floral?\nEssa pergunta sobre mecanismos exigiria dados adicionais. Com as medidas disponíveis no banco iris, podemos investigar uma pergunta comparativa:\nO comprimento médio das pétalas difere entre as três espécies representadas no banco?\nConstrução da pergunta científicaObservaçãoDiferenças na morfologia das flores do gênero Iris.CuriosidadePor que essas diferenças existem?Pergunta científicaPor que as espécies do gênero Iris apresentam diferenças na morfologia floral?PlanejarDefinir como obter evidências para responder à pergunta investigável.\nCaracterísticas de uma boa pergunta científicaClaraDelimitadaInvestigávelRelevante\nUma boa pergunta científica deve ser clara, delimitada, investigável e relevante para o conhecimento científico. Sua formulação pode ser refinada a partir da literatura, da discussão com outros pesquisadores e da avaliação da viabilidade da investigação (Schwab et al., 2022, regra 1). Em estudos confirmatórios, definir a pergunta antes da coleta ajuda a identificar as variáveis necessárias e a planejar a investigação (Zitomer et al., 2022, regra 1).\nA pergunta precisa ser viável com os dados e recursos disponíveis. Objetivos, delineamento e dados devem ser coerentes entre si (Covvey et al., 2024, critérios FINER).\nAntes de escolher uma análise estatística, precisamos compreender exatamente o que desejamos investigar."
-  },
-  {
-    "objectID": "aprenda/pergunta-cientifica.html#quer-saber-mais",
-    "href": "aprenda/pergunta-cientifica.html#quer-saber-mais",
-    "title": "O que é uma pergunta científica?",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\n\nMateriais didáticos\nAnálises Ecológicas no R — Capítulo 2: Voltando ao básico: como dominar a arte de fazer perguntas cientificamente relevantes. Leitura recomendada: seções 2.1 e 2.2. Acessar capítulo completo em português.\nIntroduction to Modern Statistics (2e) — Çetinkaya-Rundel, M.; Hardin, J. (2024). Capítulos 1 e 2.\n\n\nArtigos científicos\nTen simple rules for good research practice — Schwab et al. (2022). PLOS Computational Biology, 18(6), e1010139. Leitura recomendada: regra 1 — Specify your research question.\nTen simple rules for getting started with statistics in graduate school — Zitomer et al. (2022). PLOS Computational Biology, 18(4), e1010033. Leitura recomendada: regra 1 — Start with a research question before data collection.\nBack to the basics: guidance for formulating good research questions — Covvey, J. R.; McClendon, C.; Gionfriddo, M. R. (2024). Research in Social and Administrative Pharmacy, 20(1), 66–69.\nContinue aprendendo: O que é uma hipótese científica? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "aprenda/boxplot.html#o-que-representa-cada-elemento",
-    "href": "aprenda/boxplot.html#o-que-representa-cada-elemento",
-    "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
-    "section": "O que representa cada elemento?",
-    "text": "O que representa cada elemento?\nAnatomia de um boxplotPossível valor atípicoBigode superiorQ3 — terceiro quartilMedianaQ1 — primeiro quartilBigode inferiorAmplitudeinterquartilQ3 − Q1Representação esquemática.\nA caixa é delimitada pelo primeiro (Q1) e terceiro (Q3) quartis, abrangendo aproximadamente os 50% centrais dos dados. A linha interna representa a mediana. A diferença Q3 − Q1 é a amplitude interquartil (AIQ).\nNa convenção de Tukey utilizada pelo ggplot2, os bigodes alcançam os valores observados mais extremos dentro dos limites Q1 − 1,5 × AIQ e Q3 + 1,5 × AIQ. Pontos além desses limites são apresentados individualmente."
-  },
-  {
-    "objectID": "aprenda/boxplot.html#como-comparar-grupos",
-    "href": "aprenda/boxplot.html#como-comparar-grupos",
-    "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
-    "section": "Como comparar grupos?",
-    "text": "Como comparar grupos?\nNo banco de dados iris, podemos comparar o comprimento das pétalas das três espécies.\nComprimento das pétalas por espécie — banco iris.\nA mediana é maior em Iris virginica, seguida por Iris versicolor e Iris setosa. Para interpretar o gráfico, observe:\nTendência centralPosição da mediana.DispersãoTamanho da caixa e extensão dos bigodes.AssimetriaPosição da mediana e comprimento relativo dos bigodes: indícios, não diagnóstico definitivo."
-  },
-  {
-    "objectID": "aprenda/boxplot.html#todo-outlier-representa-um-erro",
-    "href": "aprenda/boxplot.html#todo-outlier-representa-um-erro",
-    "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
-    "section": "Todo outlier representa um erro?",
-    "text": "Todo outlier representa um erro?\nNão. Um valor potencialmente atípico pode representar uma característica real do fenômeno ou um erro de mensuração. Sua exclusão exige justificativa científica.\nDiferenças visuais entre grupos também não demonstram, por si só, significância estatística."
-  },
-  {
-    "objectID": "aprenda/boxplot.html#quer-saber-mais",
-    "href": "aprenda/boxplot.html#quer-saber-mais",
-    "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
-    "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e. OpenStax. Seção 2.4 — Box Plots.\nDocumentação do ggplot2 — A box and whiskers plot.\nContinue aprendendo: Média, mediana e moda →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
     "objectID": "aprenda/analise-multivariada.html#qual-a-diferença-entre-análise-univariada-e-multivariada",
     "href": "aprenda/analise-multivariada.html#qual-a-diferença-entre-análise-univariada-e-multivariada",
     "title": "O que é análise multivariada?",
@@ -616,6 +392,230 @@
     "text": "Quer saber mais?\nAnderson, M. J. (2001). A new method for non-parametric multivariate analysis of variance. Austral Ecology, 26(1), 32–46.\nAnderson, M. J. (2006). Distance-based tests for homogeneity of multivariate dispersions. Biometrics, 62(1), 245–253. Acesso institucional pode ser necessário.\nClarke, K. R. (1993). Non-parametric multivariate analyses of changes in community structure. Australian Journal of Ecology, 18(1), 117–143.\nHolmes, S.; Huber, W. (2019). Modern Statistics for Modern Biology.\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nVoltar aos conteúdos →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
+    "objectID": "aprenda/pergunta-hipotese-predicao.html#como-esses-elementos-se-relacionam",
+    "href": "aprenda/pergunta-hipotese-predicao.html#como-esses-elementos-se-relacionam",
+    "title": "Qual a diferença entre pergunta, hipótese e predição?",
+    "section": "Como esses elementos se relacionam?",
+    "text": "Como esses elementos se relacionam?\nA pergunta orienta o delineamento do estudo e a escolha das variáveis (Çetinkaya-Rundel e Hardin, 2024, §1.2.4 e cap. 2). O banco iris permite ilustrar a comparação de medidas florais. Investigar o porquê das diferenças exigiria dados adicionais.\nConstrução da investigaçãoPergunta científicaO comprimento médio das pétalas difere entre as três espécies representadas no banco iris?Hipótese científicaPelo menos duas espécies têm comprimentos médios de pétala diferentes.Predição científicaEm amostras comparáveis, esperamos encontrar um padrão de diferenças entre as médias amostrais compatível com a hipótese.\n↓\nPlanejamento analíticoVariáveis operacionaisComprimento da pétala, mensurado em centímetros, e identificação da espécie.Hipóteses estatísticasH₀: todas as médias populacionais são iguais. H₁: pelo menos duas médias populacionais são diferentes.Análise estatísticaANOVA de um fator, se o delineamento e os pressupostos forem adequados.\n↓\nConstrução do conhecimentoResultadosEstimar diferenças, avaliar a incerteza e examinar as evidências.Interpretação científicaAvaliar se os resultados são compatíveis com a predição e discutir suas limitações e possíveis explicações alternativas.\nAs hipóteses estatísticas formalizam a comparação entre as médias populacionais na ANOVA de um fator (Illowsky e Dean, 2023, §13.1). Neste exemplo, a análise é ilustrativa e depende dos pressupostos e do delineamento.\nNesse exemplo, identificar diferenças morfológicas entre as espécies não demonstra diretamente os mecanismos evolutivos responsáveis por elas. Seriam necessárias informações adicionais para investigar esses mecanismos.\nA coerência entre a pergunta investigada, os métodos utilizados, os resultados e a argumentação é fundamental para a construção do conhecimento científico (Kass et al., 2016).\nEm estudos confirmatórios, explicitar previamente a relação entre pergunta, predições, análise e interpretação ajuda a manter a coerência da investigação (Henderson e Chambers, 2022, regra 5).\nA análise estatística é uma ferramenta dentro do processo científico, e não o seu ponto de partida.\nAntes de perguntar qual análise utilizar, precisamos compreender o que desejamos investigar."
+  },
+  {
+    "objectID": "aprenda/pergunta-hipotese-predicao.html#quer-saber-mais",
+    "href": "aprenda/pergunta-hipotese-predicao.html#quer-saber-mais",
+    "title": "Qual a diferença entre pergunta, hipótese e predição?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\n\nMateriais didáticos\nAnálises Ecológicas no R — Capítulo 2, seção 2.2.1 e Figura 2.1. Acessar capítulo completo em português.\nIntroduction to Modern Statistics (2e) — Çetinkaya-Rundel, M.; Hardin, J. (2024). Capítulos 1 e 2.\nBiology 2e — Clark, M. A.; Douglas, M.; Choi, J. (2018). OpenStax. Seção 1.1 — The Science of Biology.\nIntroductory Statistics 2e — Illowsky, B.; Dean, S. (2023). OpenStax. Seção 9.1 — Null and Alternative Hypotheses.\n\n\nArtigos científicos\nTen simple rules for good research practice — Schwab et al. (2022). Regra 1 — formulação da pergunta científica.\nTen simple rules for getting started with statistics in graduate school — Zitomer et al. (2022). Regra 1 — pergunta antes da coleta.\nTen Simple Rules for Developing a Successful Research Proposal in Brazil — Oliveira et al. (2017). Regra 2 — hipóteses refutáveis.\nTen simple rules for writing a Registered Report — Henderson e Chambers (2022). Regra 5 — relação entre pergunta, predições e interpretação.\nNot Just a Theory—The Utility of Mathematical Models in Evolutionary Biology — Servedio et al. (2014). Figura 1 — hipóteses, predições e evidências.\nStrong Inference for Systems Biology — Beard e Kushmerick (2009). Hipóteses alternativas e avaliação experimental.\nBack to the basics: guidance for formulating good research questions — Covvey, J. R.; McClendon, C.; Gionfriddo, M. R. (2024). Research in Social and Administrative Pharmacy.\nTen Simple Rules for Effective Statistical Practice — Kass, R. E. et al. (2016). PLOS Computational Biology, 12(6), e1004961.\nContinue aprendendo: O que é independência amostral? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/glm.html#como-funciona-um-glm",
+    "href": "aprenda/glm.html#como-funciona-um-glm",
+    "title": "O que é GLM?",
+    "section": "Como funciona um GLM?",
+    "text": "Como funciona um GLM?\nUm modelo linear generalizado é constituído por três componentes fundamentais.\nComponentes do GLMDistribuição de probabilidadeDescreve a distribuição da resposta para os valores dados das variáveis explicativas.Preditor linearCombinação das variáveis explicativas e seus coeficientes.Função de ligaçãoRelaciona o valor esperado da resposta ao preditor linear.\n\\[g(\\mu)=\\beta_0+\\beta_1X_1+\\cdots+\\beta_pX_p\\]\nAqui, μ é a média esperada da resposta para os valores dados das variáveis explicativas. A ligação g transforma essa média para a escala do preditor linear."
+  },
+  {
+    "objectID": "aprenda/glm.html#quais-distribuições-podemos-utilizar",
+    "href": "aprenda/glm.html#quais-distribuições-podemos-utilizar",
+    "title": "O que é GLM?",
+    "section": "Quais distribuições podemos utilizar?",
+    "text": "Quais distribuições podemos utilizar?\nA escolha da distribuição depende da natureza da variável resposta e do processo que gerou os dados.\nDistribuições ilustrativasGaussiana (normal)Dados contínuos: comprimento, altura, massa. Ligação usual: identidade.PoissonContagens: indivíduos, flores, sementes. Ligação usual: log.BinomialResultados binários ou número de sucessos em um total de ensaios: presença, sobrevivência, germinação. Ligação usual: logit.GammaDados contínuos positivos e assimétricos: tempo, biomassa. Uma ligação frequente: log.\nA escolha deve considerar a relação entre média e variância e a adequação do modelo. Proporções binomiais precisam indicar o número de sucessos e o total de ensaios. Para contagens com exposições diferentes, como tempos de observação distintos, o modelo deve levar essa diferença em conta (Holmes e Huber, 2019, cap. 8; famílias de GLM no R).\nConsiderando o banco iris, podemos investigar a seguinte pergunta científica:\nExiste uma relação entre o comprimento e a largura das pétalas?\nNesse caso, podemos considerar a largura das pétalas como variável resposta e o comprimento como variável explicativa.\nEstrutura do modeloComprimento da pétalaVariável explicativa (X)Largura da pétalaVariável resposta (Y)\nGLM com distribuição gaussiana e função de ligação identidade:\n\\[E(Y\\mid X)=\\beta_0+\\beta_1X\\]\nNesse exemplo, o GLM gaussiano com ligação identidade coincide com o modelo linear para a mesma especificação, observações e pesos. O ajuste agregado descreve uma associação entre medidas e pode diferir da associação dentro de cada espécie.\nPodemos incluir a espécie e sua interação com o comprimento para estimar uma inclinação por espécie. Diferenças entre as inclinações estimadas na amostra, por si só, não demonstram interação na população (Thulin, 2024, §8.1.3)."
+  },
+  {
+    "objectID": "aprenda/glm.html#quais-são-os-pressupostos",
+    "href": "aprenda/glm.html#quais-são-os-pressupostos",
+    "title": "O que é GLM?",
+    "section": "Quais são os pressupostos?",
+    "text": "Quais são os pressupostos?\nDiferentemente dos modelos lineares gaussianos, os GLMs não apresentam uma exigência universal de normalidade dos resíduos.\nOs pressupostos dependem da família, da ligação e do desenho. Nas contagens, verifique se a dispersão observada é compatível com a família escolhida. Medidas relacionadas exigem uma análise que represente essa dependência (Holmes e Huber, 2019, cap. 8; Thulin, 2024, §8.8).\nPressupostos e diagnósticosIndependênciaConsiderar a estrutura de dependência das observações.DistribuiçãoSelecionar uma distribuição adequada à resposta.Função de ligaçãoRepresentar adequadamente a relação entre a média e o preditor.Especificação do modeloAvaliar a estrutura, os diagnósticos e a adequação do ajuste."
+  },
+  {
+    "objectID": "aprenda/glm.html#como-interpretar-os-resultados",
+    "href": "aprenda/glm.html#como-interpretar-os-resultados",
+    "title": "O que é GLM?",
+    "section": "Como interpretar os resultados?",
+    "text": "Como interpretar os resultados?\nOs GLMs permitem estimar a relação entre as variáveis explicativas e a resposta, considerando a distribuição e a função de ligação utilizadas.\nInformações para interpretaçãoCoeficientesIntervalos de confiançaValor de pPredições\nA interpretação depende da ligação. Exponenciar um coeficiente na ligação logit dá uma razão de chances; na ligação log, dá uma razão de médias ou, quando se ajusta a exposição, de taxas. Para comunicar diferenças na unidade original, compare predições na escala da resposta (Thulin, 2024, cap. 8).\nA escolha do modelo deve refletir a natureza dos dados e a pergunta científica que desejamos responder."
+  },
+  {
+    "objectID": "aprenda/glm.html#quer-saber-mais",
+    "href": "aprenda/glm.html#quer-saber-mais",
+    "title": "O que é GLM?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 8.\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nHolmes, S.; Huber, W. (2019). Modern Statistics for Modern Biology.\nContinue aprendendo: Qual a diferença entre teste t, ANOVA e GLM? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/independencia-amostral.html#o-que-pode-gerar-dependência-entre-as-observações",
+    "href": "aprenda/independencia-amostral.html#o-que-pode-gerar-dependência-entre-as-observações",
+    "title": "O que é independência amostral?",
+    "section": "O que pode gerar dependência entre as observações?",
+    "text": "O que pode gerar dependência entre as observações?\nFontes de dependênciaMedidas repetidasMesmo indivíduo.SubamostrasMesma unidade amostral.Condições compartilhadasObservações da mesma unidade experimental.Dependência espacialObservações próximas podem se parecer.Dependência temporalObservações sucessivas podem se parecer.\nA existência de dependência não significa que os dados estejam incorretos, mas que a análise estatística precisa considerar essa estrutura."
+  },
+  {
+    "objectID": "aprenda/independencia-amostral.html#o-que-é-pseudorreplicação",
+    "href": "aprenda/independencia-amostral.html#o-que-é-pseudorreplicação",
+    "title": "O que é independência amostral?",
+    "section": "O que é pseudorreplicação?",
+    "text": "O que é pseudorreplicação?\nA pseudorreplicação ocorre quando observações que não são independentes são tratadas como réplicas independentes na análise estatística (Lazic, 2010).\nEssa situação pode levar à subestimação da incerteza e aumentar a probabilidade de identificar diferenças ou associações que não existem na população."
+  },
+  {
+    "objectID": "aprenda/independencia-amostral.html#como-avaliar-a-independência-amostral",
+    "href": "aprenda/independencia-amostral.html#como-avaliar-a-independência-amostral",
+    "title": "O que é independência amostral?",
+    "section": "Como avaliar a independência amostral?",
+    "text": "Como avaliar a independência amostral?\n\nQual é a unidade amostral?\nComo as unidades foram selecionadas?\nExistem medidas repetidas?\nAs observações compartilham características espaciais, temporais ou experimentais?\n\nDiagnósticos podem sinalizar dependência. Para avaliar a independência, é fundamental conhecer o delineamento e como as unidades foram escolhidas ou tratadas (Kass et al., 2016, regras 3 e 6–8)."
+  },
+  {
+    "objectID": "aprenda/independencia-amostral.html#o-que-fazer-quando-as-observações-não-são-independentes",
+    "href": "aprenda/independencia-amostral.html#o-que-fazer-quando-as-observações-não-são-independentes",
+    "title": "O que é independência amostral?",
+    "section": "O que fazer quando as observações não são independentes?",
+    "text": "O que fazer quando as observações não são independentes?\nPara pares, podemos analisar as diferenças entre as duas medidas de cada par (Illowsky e Dean, 2023, §10.4). Para medidas repetidas ou agrupadas, modelos mistos podem representar a dependência entre observações da mesma unidade (Thulin, 2024, §8.8).\nTambém podemos resumir subamostras por unidade quando o resumo responde à pergunta. Isso não cria novas unidades independentes (NC3Rs, exemplo de médias por animal).\nUma boa análise estatística começa antes da coleta dos dados, durante o planejamento da pesquisa (Kass et al., 2016)."
+  },
+  {
+    "objectID": "aprenda/independencia-amostral.html#quer-saber-mais",
+    "href": "aprenda/independencia-amostral.html#quer-saber-mais",
+    "title": "O que é independência amostral?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nOehlert, G. W. (2000). A First Course in Design and Analysis of Experiments.\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e.\nNC3Rs. Nested measurements.\nLazic, S. E. (2010). The problem of pseudoreplication.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice.\nContinue aprendendo: O que é o valor de p? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/correlacao-pearson-spearman.html#como-interpretar-o-coeficiente",
+    "href": "aprenda/correlacao-pearson-spearman.html#como-interpretar-o-coeficiente",
+    "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
+    "section": "Como interpretar o coeficiente?",
+    "text": "Como interpretar o coeficiente?\nOs coeficientes variam de −1 a +1. O sinal indica a direção e a magnitude indica a intensidade da associação avaliada.\nNegativaPróxima de zeroPositivaRepresentações esquemáticas.\nUm coeficiente próximo de zero não exclui outros padrões de associação."
+  },
+  {
+    "objectID": "aprenda/correlacao-pearson-spearman.html#qual-a-diferença-entre-pearson-e-spearman",
+    "href": "aprenda/correlacao-pearson-spearman.html#qual-a-diferença-entre-pearson-e-spearman",
+    "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
+    "section": "Qual a diferença entre Pearson e Spearman?",
+    "text": "Qual a diferença entre Pearson e Spearman?\nPearson avalia a associação linear. Spearman utiliza os postos das observações para avaliar a associação monotônica, que pode ser linear ou não.\nRelação linearRelação monotônica não linearRepresentações esquemáticas.\n\n\n\n\n\n\n\n\nCaracterística\nPearson\nSpearman\n\n\n\n\nAssociação\nLinear\nMonotônica\n\n\nCálculo\nValores originais\nPostos\n\n\nVariáveis\nQuantitativas\nQuantitativas ou ordinais\n\n\nValores extremos\nMais sensível\nGeralmente menos sensível\n\n\nNormalidade bivariada\nPressuposta para inferência clássica\nNão exigida\n\n\nIndependência\nNecessária para inferência convencional\nNecessária para inferência convencional\n\n\n\nA escolha não deve depender exclusivamente de um teste de normalidade."
+  },
+  {
+    "objectID": "aprenda/correlacao-pearson-spearman.html#como-interpretar-na-prática",
+    "href": "aprenda/correlacao-pearson-spearman.html#como-interpretar-na-prática",
+    "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
+    "section": "Como interpretar na prática?",
+    "text": "Como interpretar na prática?\nNo banco iris, a correlação de Pearson entre comprimento e largura das pétalas, reunindo as três espécies, é aproximadamente 0,96. Esse valor indica forte associação linear positiva no conjunto observado. Parte da associação pode refletir diferenças entre espécies; explore também os dados por espécie.\nCorrelação não implica causalidade."
+  },
+  {
+    "objectID": "aprenda/correlacao-pearson-spearman.html#quer-saber-mais",
+    "href": "aprenda/correlacao-pearson-spearman.html#quer-saber-mais",
+    "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nMakowski, D.; Ben-Shachar, M. S.; Patil, I.; Lüdecke, D. (2020). Methods and Algorithms for Correlation Analysis in R. Journal of Open Source Software, 5(51), 2306.\nDa Silva, F. R. et al. (2022). Análises Ecológicas no R.\nPacote correlation — documentação oficial.\nVídeo do Manual do Cientista: Como fazer correlações no R.\nContinue aprendendo: Como escolher o teste estatístico? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/predicao-cientifica.html#o-que-são-variáveis-operacionais",
+    "href": "aprenda/predicao-cientifica.html#o-que-são-variáveis-operacionais",
+    "title": "O que é uma predição científica?",
+    "section": "O que são variáveis operacionais?",
+    "text": "O que são variáveis operacionais?\nPara avaliar uma predição, precisamos definir variáveis operacionais, ou seja, estabelecer como as características de interesse serão observadas, mensuradas, quantificadas ou classificadas.\nNo banco iris, quatro medidas em centímetros representam aspectos da morfologia floral (documentação de datasets::iris, Format). A tabela registra as unidades. O protocolo de coleta exigiria documentação adicional.\nOperacionalização das variáveis — morfologia floralComprimento da sépalaCentímetros (cm)Largura da sépalaCentímetros (cm)Comprimento da pétalaCentímetros (cm)Largura da pétalaCentímetros (cm)\nA espécie é uma categoria. Nesta comparação, ela é a variável explicativa e o comprimento da pétala, em centímetros, é a resposta. Esses papéis descrevem a relação investigada, sem estabelecer causalidade (Çetinkaya-Rundel e Hardin, 2024, §1.2.4 e cap. 2).\nHipótese comparativa: pelo menos duas das três espécies apresentam comprimentos médios de pétala diferentes.\nPredição científica: em amostras comparáveis dessas espécies, espera-se observar diferenças entre as médias amostrais compatíveis com a diferença populacional proposta. Mesmo sob médias populacionais iguais, as médias amostrais podem variar. O banco já foi observado e serve para ilustrar esse raciocínio; avaliar a predição de forma confirmatória exigiria dados independentes (Kass et al., 2016, regras 4 e 9).\nDa hipótese à avaliação da prediçãoHipótesePossível explicação para o fenômeno.PrediçãoDiferenças esperadas no comprimento das pétalas.MensuraçãoComprimento da pétala e identificação da espécie.AvaliaçãoConfrontar a predição com os dados observados.\nPara avaliar se a diferença observada é compatível com a variação amostral esperada sob igualdade das médias, formulamos as hipóteses da ANOVA de um fator (Illowsky e Dean, 2023, §13.1):\nHipóteses estatísticasH₀: μ₁ = μ₂ = μ₃Todas as médias populacionais são iguais.H₁: existe μᵢ ≠ μⱼPelo menos duas médias populacionais são diferentes.\nA predição científica estabelece, portanto, uma conexão entre a hipótese científica, as variáveis operacionais e a análise estatística.\nA análise deve ser orientada pela questão investigada e pelo planejamento do estudo (Kass et al., 2016)."
+  },
+  {
+    "objectID": "aprenda/predicao-cientifica.html#quer-saber-mais",
+    "href": "aprenda/predicao-cientifica.html#quer-saber-mais",
+    "title": "O que é uma predição científica?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\n\nMateriais didáticos\nAnálises Ecológicas no R — Capítulo 2, seção 2.2.1. Acessar capítulo completo em português.\nBiology 2e — Clark, M. A.; Douglas, M.; Choi, J. (2018). OpenStax. Seção 1.1 — The Science of Biology.\nIntroduction to Modern Statistics (2e) — Çetinkaya-Rundel, M.; Hardin, J. (2024). Seção 1.2.4 — Explanatory and response variables.\n\n\nArtigos científicos\nTen simple rules for writing a Registered Report — Henderson e Chambers (2022). Regra 5.\nNot Just a Theory—The Utility of Mathematical Models in Evolutionary Biology — Servedio et al. (2014). PLOS Biology, 12(12), e1002017. Figura 1.\nStrong Inference for Systems Biology — Beard e Kushmerick (2009). PLOS Computational Biology, 5(8), e1000459. Seção Philosophical Framework.\nTen Simple Rules for Effective Statistical Practice — Kass, R. E. et al. (2016). PLOS Computational Biology, 12(6), e1004961.\nContinue aprendendo: Qual a diferença entre pergunta, hipótese e predição? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/boxplot.html#o-que-representa-cada-elemento",
+    "href": "aprenda/boxplot.html#o-que-representa-cada-elemento",
+    "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
+    "section": "O que representa cada elemento?",
+    "text": "O que representa cada elemento?\nAnatomia de um boxplotPossível valor atípicoBigode superiorQ3 — terceiro quartilMedianaQ1 — primeiro quartilBigode inferiorAmplitudeinterquartilQ3 − Q1Representação esquemática.\nA caixa é delimitada pelo primeiro (Q1) e terceiro (Q3) quartis, abrangendo aproximadamente os 50% centrais dos dados. A linha interna representa a mediana. A diferença Q3 − Q1 é a amplitude interquartil (AIQ).\nNa convenção de Tukey utilizada pelo ggplot2, os bigodes alcançam os valores observados mais extremos dentro dos limites Q1 − 1,5 × AIQ e Q3 + 1,5 × AIQ. Pontos além desses limites são apresentados individualmente."
+  },
+  {
+    "objectID": "aprenda/boxplot.html#como-comparar-grupos",
+    "href": "aprenda/boxplot.html#como-comparar-grupos",
+    "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
+    "section": "Como comparar grupos?",
+    "text": "Como comparar grupos?\nNo banco de dados iris, podemos comparar o comprimento das pétalas das três espécies.\nComprimento das pétalas por espécie — banco iris.\nA mediana é maior em Iris virginica, seguida por Iris versicolor e Iris setosa. Para interpretar o gráfico, observe:\nTendência centralPosição da mediana.DispersãoTamanho da caixa e extensão dos bigodes.AssimetriaPosição da mediana e comprimento relativo dos bigodes: indícios, não diagnóstico definitivo."
+  },
+  {
+    "objectID": "aprenda/boxplot.html#todo-outlier-representa-um-erro",
+    "href": "aprenda/boxplot.html#todo-outlier-representa-um-erro",
+    "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
+    "section": "Todo outlier representa um erro?",
+    "text": "Todo outlier representa um erro?\nNão. Um valor potencialmente atípico pode representar uma característica real do fenômeno ou um erro de mensuração. Sua exclusão exige justificativa científica.\nDiferenças visuais entre grupos também não demonstram, por si só, significância estatística."
+  },
+  {
+    "objectID": "aprenda/boxplot.html#quer-saber-mais",
+    "href": "aprenda/boxplot.html#quer-saber-mais",
+    "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e. OpenStax. Seção 2.4 — Box Plots.\nDocumentação do ggplot2 — A box and whiskers plot.\nContinue aprendendo: Média, mediana e moda →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/intervalo-confianca.html#o-que-significa-um-intervalo-de-confiança-de-95",
+    "href": "aprenda/intervalo-confianca.html#o-que-significa-um-intervalo-de-confiança-de-95",
+    "title": "O que é um intervalo de confiança e como interpretá-lo?",
+    "section": "O que significa um intervalo de confiança de 95%?",
+    "text": "O que significa um intervalo de confiança de 95%?\nPor convenção, utiliza-se geralmente 95%. Se a amostragem fosse repetida muitas vezes nas mesmas condições, aproximadamente 95% dos intervalos construídos por um método com cobertura de 95% conteriam o verdadeiro parâmetro, considerando válidos os pressupostos.\nIntervalos em diferentes amostragensVerdadeiro valor do parâmetroAzul: contém o parâmetro. Vermelho: não contém.Exemplo esquemático: 19 de 20 intervalos contêm o parâmetro; essa proporção não é garantida em cada conjunto de 20 amostras.\nIsso não significa que exista uma probabilidade de 95% de o parâmetro fixo estar dentro de um intervalo específico já calculado (Greenland et al., 2016)."
+  },
+  {
+    "objectID": "aprenda/intervalo-confianca.html#como-interpretar-um-intervalo-de-confiança",
+    "href": "aprenda/intervalo-confianca.html#como-interpretar-um-intervalo-de-confiança",
+    "title": "O que é um intervalo de confiança e como interpretá-lo?",
+    "section": "Como interpretar um intervalo de confiança?",
+    "text": "Como interpretar um intervalo de confiança?\nNo banco iris, o comprimento médio das pétalas de Iris setosa é aproximadamente 1,46 cm. O intervalo t de 95% é aproximadamente 1,41 a 1,51 cm, como ilustração condicionada à independência e aos demais pressupostos do método; o delineamento original não permite confirmar aqui essas condições.\nIntervalo de confiança de 95%1,411,461,51Comprimento da pétala (cm)\nIntervalos mais estreitos indicam maior precisão da estimativa, mantidas as demais condições.\nTamanho amostralAmostras maiores tendem a reduzir a amplitude.VariabilidadeMaior variabilidade tende a aumentar a amplitude.Nível de confiançaMaior confiança tende a ampliar o intervalo.\nO intervalo de confiança complementa a interpretação do valor de p, permitindo avaliar a magnitude e a precisão das estimativas.\nCompreender a incerteza de uma estimativa é tão importante quanto conhecer seu valor."
+  },
+  {
+    "objectID": "aprenda/intervalo-confianca.html#quer-saber-mais",
+    "href": "aprenda/intervalo-confianca.html#quer-saber-mais",
+    "title": "O que é um intervalo de confiança e como interpretá-lo?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nGreenland, S. et al. (2016). Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations.\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e. Capítulo 8 — Confidence Intervals.\nContinue aprendendo: O que é o valor de p? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "aprenda/anova.html#quando-utilizar-a-anova",
+    "href": "aprenda/anova.html#quando-utilizar-a-anova",
+    "title": "O que é ANOVA?",
+    "section": "Quando utilizar a ANOVA?",
+    "text": "Quando utilizar a ANOVA?\nAs características do delineamento podem coexistir. Por exemplo, um estudo fatorial pode medir a mesma unidade em vários momentos (Oehlert, 2000, cap. 8; Faraway, 2002, §16.3).\nCaracterísticas de diferentes delineamentosANOVA de um fatorAvalia diferenças associadas a um fator explicativo.ANOVA fatorialAvalia dois ou mais fatores e suas possíveis interações.ANOVA de medidas repetidasConsidera observações relacionadas em diferentes condições ou momentos.\nUtilizando o banco iris, podemos investigar a seguinte pergunta científica:\nO comprimento médio das pétalas difere entre as três espécies representadas no banco iris?\nNesse caso, temos uma variável resposta quantitativa, o comprimento das pétalas, e um fator explicativo, a espécie.\n\n\n\nComprimento das pétalas entre espécies. Fonte: banco iris, gráfico gerado no R com ggplot2.\n\n\nOs pontos além dos bigodes são observações que ficam a mais de 1,5 intervalo interquartil do quartil correspondente. Dois pontos de I. setosa coincidem em 1,9 cm."
+  },
+  {
+    "objectID": "aprenda/anova.html#como-funciona-a-anova",
+    "href": "aprenda/anova.html#como-funciona-a-anova",
+    "title": "O que é ANOVA?",
+    "section": "Como funciona a ANOVA?",
+    "text": "Como funciona a ANOVA?\nFontes de variaçãoVariação entre gruposDiferenças entre as médias dos grupos.Variação dentro dos gruposDiferenças entre observações de um mesmo grupo.\n\\[F=\\frac{QM_{\\text{entre grupos}}}{QM_{\\text{dentro dos grupos}}}\\]\nCada quadrado médio é a soma de quadrados dividida por seus graus de liberdade. Quanto maior o quadrado médio entre grupos em relação ao quadrado médio dentro dos grupos, maior é F (Faraway, 2002, §16.1)."
+  },
+  {
+    "objectID": "aprenda/anova.html#quais-são-as-hipóteses-estatísticas",
+    "href": "aprenda/anova.html#quais-são-as-hipóteses-estatísticas",
+    "title": "O que é ANOVA?",
+    "section": "Quais são as hipóteses estatísticas?",
+    "text": "Quais são as hipóteses estatísticas?\nHipóteses estatísticasH₀: μ₁ = μ₂ = μ₃Todas as médias populacionais são iguais.H₁: existe μᵢ ≠ μⱼPelo menos duas médias populacionais são diferentes."
+  },
+  {
+    "objectID": "aprenda/anova.html#quais-são-os-pressupostos",
+    "href": "aprenda/anova.html#quais-são-os-pressupostos",
+    "title": "O que é ANOVA?",
+    "section": "Quais são os pressupostos?",
+    "text": "Quais são os pressupostos?\nPara a ANOVA clássica de um fator com grupos independentes:\nPressupostosIndependênciaObservações independentes.NormalidadeErros aproximadamente normais.HomogeneidadeVariâncias iguais entre os grupos.\nA avaliação dos pressupostos deve considerar o delineamento da pesquisa, a estrutura dos dados e os diagnósticos do modelo (Faraway, 2002).\nNo banco iris, os desvios-padrão do comprimento das pétalas são 0,174, 0,470 e 0,552 cm para I. setosa, I. versicolor e I. virginica, respectivamente. Essa diferença na dispersão põe em dúvida a suposição de variância comum. A ANOVA clássica retorna F(2, 147) = 1.180,16 e p ≈ 2,86 × 10⁻⁹¹. Em uma análise de sensibilidade, a ANOVA de Welch, que admite variâncias diferentes, também aponta evidência de diferença global (p ≈ 2,69 × 10⁻⁶⁶). As duas análises pressupõem independência, que o banco por si só não confirma."
+  },
+  {
+    "objectID": "aprenda/anova.html#como-interpretar-os-resultados",
+    "href": "aprenda/anova.html#como-interpretar-os-resultados",
+    "title": "O que é ANOVA?",
+    "section": "Como interpretar os resultados?",
+    "text": "Como interpretar os resultados?\nUm resultado significativo na ANOVA indica evidências de que nem todas as médias populacionais são iguais.\nEntretanto, a ANOVA não identifica diretamente quais grupos apresentam diferenças.\nDa análise à interpretaçãoANOVAAvaliar diferenças globais entre as médias.Comparações específicasAvaliar contrastes planejados ou comparações múltiplas, conforme a pergunta.Magnitude do efeitoEstimar diferenças e sua incerteza.InterpretaçãoRelacionar resultados à pergunta científica.\nComparações planejadas podem avaliar diferenças específicas previstas na pergunta. Para examinar todos os pares, escolha um procedimento que considere a multiplicidade e seja adequado ao modelo. Tukey é um exemplo para o modelo de variância comum (Oehlert, 2000, cap. 5; Faraway, 2002, §16.1.5).\nA interpretação deve considerar a magnitude das diferenças, a incerteza das estimativas e o contexto científico.\nA ANOVA permite investigar diferenças entre grupos, mas compreender essas diferenças exige conhecimento sobre o fenômeno estudado."
+  },
+  {
+    "objectID": "aprenda/anova.html#quer-saber-mais",
+    "href": "aprenda/anova.html#quer-saber-mais",
+    "title": "O que é ANOVA?",
+    "section": "Quer saber mais?",
+    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 7.\nOehlert, G. W. (2000). A First Course in Design and Analysis of Experiments.\nFaraway, J. J. (2002). Practical Regression and ANOVA using R.\nContinue aprendendo: O que é GLM? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+  },
+  {
+    "objectID": "temas/planejamento-amostral.html",
+    "href": "temas/planejamento-amostral.html",
+    "title": "Planejamento amostral",
+    "section": "",
+    "text": "Delineamento e amostragem.\nVoltar à biblioteca"
+  },
+  {
     "objectID": "temas/testes-estatisticos.html",
     "href": "temas/testes-estatisticos.html",
     "title": "Testes estatísticos",
@@ -623,18 +623,32 @@
     "text": "Comparações e inferências.\nVoltar à biblioteca"
   },
   {
-    "objectID": "temas/diagnosticos.html",
-    "href": "temas/diagnosticos.html",
-    "title": "Diagnósticos estatísticos",
+    "objectID": "temas/gestao-dados.html",
+    "href": "temas/gestao-dados.html",
+    "title": "Gestão de dados",
     "section": "",
-    "text": "Pressupostos e validação.\nVoltar à biblioteca"
+    "text": "Organização e preparação.\nVoltar à biblioteca"
   },
   {
-    "objectID": "temas/modelos-estatisticos.html",
-    "href": "temas/modelos-estatisticos.html",
-    "title": "Modelos estatísticos",
+    "objectID": "temas/escrita-cientifica.html",
+    "href": "temas/escrita-cientifica.html",
+    "title": "Escrita científica",
     "section": "",
-    "text": "Regressões e modelos.\nVoltar à biblioteca"
+    "text": "Referências e orientações para a construção de artigos científicos.\nOrientações geraisEstrutura e princípios da escritaTítulo, palavras-chave e resumoApresentação da pesquisaIntroduçãoContextualização e objetivosMetodologiaDescrição dos procedimentosResultadosApresentação dos resultadosDiscussãoInterpretação dos resultadosReferênciasCitações e referências bibliográficas"
+  },
+  {
+    "objectID": "temas/escrita-cientifica.html#escrita-de-um-artigo",
+    "href": "temas/escrita-cientifica.html#escrita-de-um-artigo",
+    "title": "Escrita científica",
+    "section": "",
+    "text": "Referências e orientações para a construção de artigos científicos.\nOrientações geraisEstrutura e princípios da escritaTítulo, palavras-chave e resumoApresentação da pesquisaIntroduçãoContextualização e objetivosMetodologiaDescrição dos procedimentosResultadosApresentação dos resultadosDiscussãoInterpretação dos resultadosReferênciasCitações e referências bibliográficas"
+  },
+  {
+    "objectID": "temas/analise-exploratoria.html",
+    "href": "temas/analise-exploratoria.html",
+    "title": "Análise exploratória",
+    "section": "",
+    "text": "Exploração e descrição dos dados.\nVoltar à biblioteca"
   },
   {
     "objectID": "temas/visualizacao.html",
@@ -644,13 +658,6 @@
     "text": "R Graph Gallery: explore diferentes tipos de gráficos, exemplos práticos e códigos em R para construção de visualizações. Acessar a galeria de gráficos.\nVoltar à biblioteca"
   },
   {
-    "objectID": "temas/multivariadas.html",
-    "href": "temas/multivariadas.html",
-    "title": "Análises multivariadas",
-    "section": "",
-    "text": "Ordenação e classificação.\nVoltar à biblioteca"
-  },
-  {
     "objectID": "temas/programacao-ciencia-aberta.html",
     "href": "temas/programacao-ciencia-aberta.html",
     "title": "Programação e ciência aberta",
@@ -658,37 +665,16 @@
     "text": "Aprenda a utilizar o R e conheça práticas de transparência, documentação e reprodutibilidade da pesquisa. Use o filtro Área do conhecimento para escolher o assunto.\nVoltar à biblioteca"
   },
   {
-    "objectID": "temas/programacao-r.html",
-    "href": "temas/programacao-r.html",
-    "title": "Programação em R",
+    "objectID": "temas/diagnosticos.html",
+    "href": "temas/diagnosticos.html",
+    "title": "Diagnósticos estatísticos",
     "section": "",
-    "text": "Voltar à biblioteca"
+    "text": "Pressupostos e validação.\nVoltar à biblioteca"
   },
   {
-    "objectID": "temas/metodo-cientifico.html",
-    "href": "temas/metodo-cientifico.html",
-    "title": "Método científico",
-    "section": "",
-    "text": "Perguntas, hipóteses e predições.\nVoltar à biblioteca"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Referências bibliográficas",
-    "section": "",
-    "text": "SUA ASSISTENTE CIENTÍFICAReferências bibliográficasA ciência começa com uma pergunta.Mais do que analisar dados, aprenda a pensar como um cientista.\n—Materiais disponíveisAcesso gratuito para todos\nCatálogo de pacotes RExplore os pacotes e suas aplicações.Livros abertos onlineLivros científicos e didáticos gratuitos.Videoaulas de RAprenda a utilizar os principais pacotes do R.Metodologia científicaHipóteses, delineamento e amostragem.Gestão de dadosOrganização, preparação e qualidade.Análises estatísticasConceitos, testes, modelos e multivariadas.Visualização de dadosExploração e gráficos científicos.Escrita científicaRedação e comunicação científica.Programação e ciência abertaR, transparência e reprodutibilidade.\nComece a aprenderCompreenda a ciência por trás das suas análises.Explore conceitos, exemplos e aplicações fundamentados na literatura científica.Clique e descubra os conteúdos gratuitos →\nEM BREVE | UMA NOVA EXPERIÊNCIA EM PESQUISAIris, sua assistente científica.Da pergunta científica à interpretação dos resultados. Uma plataforma desenvolvida para transformar sua experiência com a pesquisa, sem precisar programar.Método científicoAnálise de dadosAprendizagemQuer estar entre os primeiros a conhecer a Iris no lançamento?Conheça a Iris →"
-  },
-  {
-    "objectID": "conheca-iris.html",
-    "href": "conheca-iris.html",
-    "title": "Iris | Análise estatística sem programação",
-    "section": "",
-    "text": "EM BREVE | SUA ASSISTENTE CIENTÍFICA\nMais do que analisar dados, aprenda a pensar como um pesquisador.\nFaça ciência sem precisar programar.\nUma plataforma de análise estatística desenvolvida para estudantes e pesquisadores. Da pergunta científica à interpretação dos resultados, com aprendizagem integrada, rigor científico e reprodutibilidade.\nQuero participar do lançamento →\n\n\nUm ecossistema para sua pesquisaDa teoria à prática, em uma única plataforma.\n\n◎Método científicoHipóteses e planejamento\n▤Gestão de dadosImportação e organização\n▥ExploraçãoEstatística descritiva\n∿Análises estatísticasTestes, modelos e multivariadas\n▧VisualizaçãoGráficos científicos\n▤ResultadosRelatórios e scripts em R\nIrisSua assistente científica\nAprenda também com as referências da Biblioteca Científica gratuita.\n\n\nVocê clica. A Iris gera o código.Experimente uma demonstração de ANOVA com o comprimento das pétalas de 150 flores do banco de dados iris.\n1. Importe seus dadosBanco: iris · 150 observações · 3 espécies2. Configure a análiseANOVA · Petal.Length ~ Species\n↓\nIris executa a análiseExecutar análise\n↓\n\nSeus resultados\n\n\nBanco de dados iris · 150 observações, 50 por espécie.\n\n\nResultado da ANOVA\nF(2, 147) = 1.180,16\np = 2,86 × 10−91\nA ANOVA indica que pelo menos uma espécie tem comprimento médio de pétala diferente de outra. A identificação dos pares exige comparações múltiplas.\n\nCódigo gerado# Análise de variância\niris &lt;- datasets::iris\nmodelo_iris &lt;- lm(Petal.Length ~ Species, data = iris)\nprint(anova(modelo_iris))\n\n# Visualização dos dados\nlibrary(ggplot2)\n\ngrafico_iris &lt;- ggplot(iris, aes(x = Species, y = Petal.Length, fill = Species)) +\n  geom_boxplot(width = 0.55, outlier.size = 2, colour = \"#222222\") +\n  scale_fill_manual(values = c(\n    setosa = \"#7355B2\", versicolor = \"#699480\", virginica = \"#6279B3\"\n  )) +\n  scale_x_discrete(labels = c(\n    setosa = \"Iris setosa\", versicolor = \"Iris versicolor\", virginica = \"Iris virginica\"\n  )) +\n  labs(x = \"Espécies\", y = \"Comprimento da pétala (cm)\") +\n  theme_classic(base_size = 15) +\n  theme(axis.text.x = element_text(face = \"italic\", size = 14, colour = \"#222222\"),\n        legend.position = \"none\")\n\nggsave(\"iris-comprimento-petala.svg\", plot = grafico_iris,\n       device = svglite::svglite, width = 6.2, height = 4.1, units = \"in\",\n       bg = \"white\")\n\nCopiar script\nDemonstração com resultados previamente calculados no R.\nPara estudantes de graduação, pós-graduação, pesquisadores e professores.\n\nQuer estar entre os primeiros a conhecer a Iris?Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
-  },
-  {
-    "objectID": "materiais/livros.html",
-    "href": "materiais/livros.html",
-    "title": "Livros",
+    "objectID": "materiais/aulas.html",
+    "href": "materiais/aulas.html",
+    "title": "Aulas",
     "section": "",
     "text": "Voltar à biblioteca"
   },
@@ -700,18 +686,32 @@
     "text": "Voltar à biblioteca"
   },
   {
-    "objectID": "materiais/videoaulas-r.html",
-    "href": "materiais/videoaulas-r.html",
-    "title": "Videoaulas de R",
+    "objectID": "materiais/documentacao.html",
+    "href": "materiais/documentacao.html",
+    "title": "Documentação",
     "section": "",
     "text": "Voltar à biblioteca"
   },
   {
-    "objectID": "materiais/repositorios.html",
-    "href": "materiais/repositorios.html",
-    "title": "Repositórios",
+    "objectID": "materiais/pacotes-r.html",
+    "href": "materiais/pacotes-r.html",
+    "title": "Pacotes R",
+    "section": "",
+    "text": "Consulte todos os pacotes R da biblioteca em ordem alfabética, independentemente da área do conhecimento. Pesquise pelo nome ou finalidade e use os filtros opcionais para explorar temas e ecossistemas.\nExplore as extensões do ggplot2: Galeria de extensões · Assistir à videoaula do Manual do Cientista.\nVoltar à biblioteca"
+  },
+  {
+    "objectID": "materiais/livros.html",
+    "href": "materiais/livros.html",
+    "title": "Livros",
     "section": "",
     "text": "Voltar à biblioteca"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Referências bibliográficas",
+    "section": "",
+    "text": "SUA ASSISTENTE CIENTÍFICAReferências bibliográficasA ciência começa com uma pergunta.Mais do que analisar dados, aprenda a pensar como um cientista.\n—Materiais disponíveisAcesso gratuito para todos\nCatálogo de pacotes RExplore os pacotes e suas aplicações.Livros abertos onlineLivros científicos e didáticos gratuitos.Videoaulas de RAprenda a utilizar os principais pacotes do R.Metodologia científicaHipóteses, delineamento e amostragem.Gestão de dadosOrganização, preparação e qualidade.Análises estatísticasConceitos, testes, modelos e multivariadas.Visualização de dadosExploração e gráficos científicos.Escrita científicaRedação e comunicação científica.Programação e ciência abertaR, transparência e reprodutibilidade.\nComece a aprenderCompreenda a ciência por trás das suas análises.Explore conceitos, exemplos e aplicações fundamentados na literatura científica.Clique e descubra os conteúdos gratuitos →\nEM BREVE | UMA NOVA EXPERIÊNCIA EM PESQUISAIris, sua assistente científica.Da pergunta científica à interpretação dos resultados. Uma plataforma desenvolvida para transformar sua experiência com a pesquisa, sem precisar programar.Método científicoAnálise de dadosAprendizagemQuer estar entre os primeiros a conhecer a Iris no lançamento?Conheça a Iris →"
   },
   {
     "objectID": "biblioteca.html",
