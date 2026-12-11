@@ -262,3 +262,10 @@ body:has(.learn-header) #title-block-header{display:none!important;}
 .iris-categories summary{cursor:pointer;font-weight:700}.iris-categories summary small{font-weight:400;color:#36566d}
 .iris-categories details p{margin:.8rem 0 0}
 .iris-launch p{color:#e1e6ef}
+
+/* Alinhamento uniforme das paletas interativas. */
+.iris-app .iris-tabs:has([data-pal]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:.5rem}
+.iris-app .iris-tabs button[data-pal]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;min-width:0;width:100%;padding:.65rem .25rem;text-align:center;line-height:1.25}
+.iris-palette-swatches{display:flex;justify-content:center;align-items:center;gap:3px;flex-wrap:nowrap}
+.iris-palette-swatches .iris-swatch{margin:0;flex:none;width:clamp(10px,2.5vw,16px);height:clamp(10px,2.5vw,16px)}
+.iris-palette-name{display:block;white-space:nowrap;font-size:clamp(.7rem,2.5vw,.9rem);line-height:1.25}
