@@ -350,11 +350,11 @@
     "text": "Qual a diferença entre análise univariada e multivariada?\nUma ou várias variáveisAnálise univariadaInvestiga uma variável resposta de cada vez, por exemplo, comprimento da pétala.Análise multivariadaInvestiga múltiplas variáveis simultaneamente e suas relações.\nEm regressão, várias variáveis explicativas e uma única resposta caracterizam uma regressão múltipla. Uma regressão multivariada modela várias respostas em conjunto (Thulin, 2024, cap. 8; Holmes e Huber, 2019, cap. 7)."
   },
   {
-    "objectID": "aprenda/analise-multivariada.html#por-que-analisar-várias-variáveis-simultaneamente",
-    "href": "aprenda/analise-multivariada.html#por-que-analisar-várias-variáveis-simultaneamente",
+    "objectID": "aprenda/analise-multivariada.html#por-que-analisar-várias-variáveis-ao-mesmo-tempo",
+    "href": "aprenda/analise-multivariada.html#por-que-analisar-várias-variáveis-ao-mesmo-tempo",
     "title": "O que é análise multivariada?",
-    "section": "Por que analisar várias variáveis simultaneamente?",
-    "text": "Por que analisar várias variáveis simultaneamente?\nConsiderando o banco iris, podemos investigar diferenças entre as espécies a partir de quatro características morfológicas.\nCaracterísticas morfológicasComprimento da sépalacmLargura da sépalacmComprimento da pétalacmLargura da pétalacm\nEm vez de investigar cada característica separadamente, podemos formular uma pergunta mais abrangente:\nAs quatro medidas morfológicas ajudam a distinguir as flores das três espécies representadas no banco iris?\nEssa abordagem permite considerar as relações existentes entre as características e investigar padrões que poderiam não ser identificados em análises individuais."
+    "section": "Por que analisar várias variáveis ao mesmo tempo?",
+    "text": "Por que analisar várias variáveis ao mesmo tempo?\nConsiderando o banco iris, podemos investigar diferenças entre as espécies a partir de quatro características morfológicas.\nCaracterísticas morfológicasComprimento da sépalacmLargura da sépalacmComprimento da pétalacmLargura da pétalacm\nEm vez de investigar cada característica separadamente, podemos formular uma pergunta mais ampla:\nAs quatro medidas morfológicas ajudam a distinguir as flores das três espécies representadas no banco iris?\nEssa abordagem permite considerar as relações existentes entre as características e investigar padrões que poderiam não ser identificados em análises individuais."
   },
   {
     "objectID": "aprenda/analise-multivariada.html#quais-são-os-principais-métodos-multivariados",
@@ -382,7 +382,7 @@
     "href": "aprenda/analise-multivariada.html#como-escolher-um-método-multivariado",
     "title": "O que é análise multivariada?",
     "section": "Como escolher um método multivariado?",
-    "text": "Como escolher um método multivariado?\nA escolha deve considerar a pergunta científica, a natureza das variáveis, as escalas de mensuração, a estrutura dos dados e os pressupostos de cada método.\nEscolha a transformação, a dissimilaridade e o método em conjunto, de acordo com o que a análise precisa representar (Legendre e Gallagher, 2001).\nEtapas da análisePergunta científicaEstrutura e natureza dos dadosTransformação e padronizaçãoQuando necessárias.Escolha do métodoAvaliação e interpretação\nA análise multivariada amplia nossa capacidade de investigar fenômenos complexos, permitindo compreender as relações entre diferentes características de um mesmo sistema.\nCompreender um fenômeno científico muitas vezes exige investigar não apenas suas características individuais, mas também as relações existentes entre elas."
+    "text": "Como escolher um método multivariado?\nA escolha deve considerar a pergunta científica, a natureza das variáveis, as escalas de medida, a estrutura dos dados e os pressupostos de cada método.\nEscolha a transformação, a dissimilaridade e o método em conjunto, de acordo com o que a análise precisa representar (Legendre e Gallagher, 2001).\nEtapas da análisePergunta científicaEstrutura e natureza dos dadosTransformação e padronizaçãoQuando necessárias.Escolha do métodoAvaliação e interpretação\nA análise multivariada amplia nossa capacidade de investigar fenômenos complexos, permitindo compreender as relações entre diferentes características de um mesmo sistema.\nCompreender um fenômeno científico muitas vezes exige investigar não apenas suas características individuais, mas também as relações existentes entre elas."
   },
   {
     "objectID": "aprenda/analise-multivariada.html#quer-saber-mais",
@@ -410,21 +410,21 @@
     "href": "aprenda/glm.html#como-funciona-um-glm",
     "title": "O que é GLM?",
     "section": "Como funciona um GLM?",
-    "text": "Como funciona um GLM?\nUm modelo linear generalizado é constituído por três componentes fundamentais.\nComponentes do GLMDistribuição de probabilidadeDescreve a distribuição da resposta para os valores dados das variáveis explicativas.Preditor linearCombinação das variáveis explicativas e seus coeficientes.Função de ligaçãoRelaciona o valor esperado da resposta ao preditor linear.\n\\[g(\\mu)=\\beta_0+\\beta_1X_1+\\cdots+\\beta_pX_p\\]\nAqui, μ é a média esperada da resposta para os valores dados das variáveis explicativas. A ligação g transforma essa média para a escala do preditor linear."
+    "text": "Como funciona um GLM?\nUm modelo linear generalizado é formado por três componentes fundamentais.\nComponentes do GLMDistribuição de probabilidadeDescreve a distribuição da resposta para os valores dados das variáveis explicativas.Preditor linearCombinação das variáveis explicativas e seus coeficientes.Função de ligaçãoRelaciona o valor esperado da resposta ao preditor linear.\n\\[g(\\mu)=\\beta_0+\\beta_1X_1+\\cdots+\\beta_pX_p\\]\nAqui, μ é a média esperada da resposta para os valores dados das variáveis explicativas. A ligação g transforma essa média para a escala do preditor linear."
   },
   {
     "objectID": "aprenda/glm.html#quais-distribuições-podemos-utilizar",
     "href": "aprenda/glm.html#quais-distribuições-podemos-utilizar",
     "title": "O que é GLM?",
     "section": "Quais distribuições podemos utilizar?",
-    "text": "Quais distribuições podemos utilizar?\nA escolha da distribuição depende da natureza da variável resposta e do processo que gerou os dados.\nDistribuições ilustrativasGaussiana (normal)Dados contínuos: comprimento, altura, massa. Ligação usual: identidade.PoissonContagens: indivíduos, flores, sementes. Ligação usual: log.BinomialResultados binários ou número de sucessos em um total de ensaios: presença, sobrevivência, germinação. Ligação usual: logit.GammaDados contínuos positivos e assimétricos: tempo, biomassa. Uma ligação frequente: log.\nA escolha deve considerar a relação entre média e variância e a adequação do modelo. Proporções binomiais precisam indicar o número de sucessos e o total de ensaios. Para contagens com exposições diferentes, como tempos de observação distintos, o modelo deve levar essa diferença em conta (Holmes e Huber, 2019, cap. 8; famílias de GLM no R).\nConsiderando o banco iris, podemos investigar a seguinte pergunta científica:\nExiste uma relação entre o comprimento e a largura das pétalas?\nNesse caso, podemos considerar a largura das pétalas como variável resposta e o comprimento como variável explicativa.\nEstrutura do modeloComprimento da pétalaVariável explicativa (X)Largura da pétalaVariável resposta (Y)\nGLM com distribuição gaussiana e função de ligação identidade:\n\\[E(Y\\mid X)=\\beta_0+\\beta_1X\\]\nNesse exemplo, o GLM gaussiano com ligação identidade coincide com o modelo linear para a mesma especificação, observações e pesos. O ajuste agregado descreve uma associação entre medidas e pode diferir da associação dentro de cada espécie.\nPodemos incluir a espécie e sua interação com o comprimento para estimar uma inclinação por espécie. Diferenças entre as inclinações estimadas na amostra, por si só, não demonstram interação na população (Thulin, 2024, §8.1.3)."
+    "text": "Quais distribuições podemos utilizar?\nA escolha da distribuição depende da natureza da variável resposta e do processo que gerou os dados.\nDistribuições ilustrativasGaussiana (normal)Dados contínuos: comprimento, altura, massa. Ligação usual: identidade.PoissonContagens: indivíduos, flores, sementes. Ligação usual: log.BinomialResultados binários ou número de sucessos em um total de ensaios: presença, sobrevivência, germinação. Ligação usual: logit.GammaDados contínuos positivos e assimétricos: tempo, biomassa. Uma ligação frequente: log.\nA escolha deve considerar a relação entre média e variância e a adequação do modelo. Proporções binomiais precisam indicar o número de sucessos e o total de ensaios. Para contagens com exposições diferentes, como tempos de observação diferentes, o modelo deve levar essa diferença em conta (Holmes e Huber, 2019, cap. 8; famílias de GLM no R).\nConsiderando o banco iris, podemos investigar a seguinte pergunta científica:\nExiste uma relação entre o comprimento e a largura das pétalas?\nNesse caso, podemos considerar a largura das pétalas como variável resposta e o comprimento como variável explicativa.\nEstrutura do modeloComprimento da pétalaVariável explicativa (X)Largura da pétalaVariável resposta (Y)\nGLM com distribuição gaussiana e função de ligação identidade:\n\\[E(Y\\mid X)=\\beta_0+\\beta_1X\\]\nNesse exemplo, o GLM gaussiano com ligação identidade coincide com o modelo linear para a mesma especificação, observações e pesos. O ajuste agregado descreve uma associação entre medidas e pode diferir da associação dentro de cada espécie.\nPodemos incluir a espécie e sua interação com o comprimento para estimar uma inclinação por espécie. Diferenças entre as inclinações estimadas na amostra, por si só, não demonstram interação na população (Thulin, 2024, §8.1.3)."
   },
   {
     "objectID": "aprenda/glm.html#quais-são-os-pressupostos",
     "href": "aprenda/glm.html#quais-são-os-pressupostos",
     "title": "O que é GLM?",
     "section": "Quais são os pressupostos?",
-    "text": "Quais são os pressupostos?\nDiferentemente dos modelos lineares gaussianos, os GLMs não apresentam uma exigência universal de normalidade dos resíduos.\nOs pressupostos dependem da família, da ligação e do desenho. Nas contagens, verifique se a dispersão observada é compatível com a família escolhida. Medidas relacionadas exigem uma análise que represente essa dependência (Holmes e Huber, 2019, cap. 8; Thulin, 2024, §8.8).\nPressupostos e diagnósticosIndependênciaConsiderar a estrutura de dependência das observações.DistribuiçãoSelecionar uma distribuição adequada à resposta.Função de ligaçãoRepresentar adequadamente a relação entre a média e o preditor.Especificação do modeloAvaliar a estrutura, os diagnósticos e a adequação do ajuste."
+    "text": "Quais são os pressupostos?\nDiferentemente dos modelos lineares gaussianos, os GLMs não exigem normalidade dos resíduos em todos os casos.\nOs pressupostos dependem da família, da ligação e do desenho. Nas contagens, verifique se a dispersão observada é compatível com a família escolhida. Medidas relacionadas exigem uma análise que represente essa dependência (Holmes e Huber, 2019, cap. 8; Thulin, 2024, §8.8).\nPressupostos e diagnósticosIndependênciaConsiderar a estrutura de dependência das observações.DistribuiçãoSelecionar uma distribuição adequada à resposta.Função de ligaçãoRepresentar adequadamente a relação entre a média e o preditor.Especificação do modeloAvaliar a estrutura, os diagnósticos e a adequação do ajuste."
   },
   {
     "objectID": "aprenda/glm.html#como-interpretar-os-resultados",
@@ -452,14 +452,14 @@
     "href": "aprenda/independencia-amostral.html#o-que-é-pseudorreplicação",
     "title": "O que é independência amostral?",
     "section": "O que é pseudorreplicação?",
-    "text": "O que é pseudorreplicação?\nA pseudorreplicação ocorre quando observações que não são independentes são tratadas como réplicas independentes na análise estatística (Lazic, 2010).\nEssa situação pode levar à subestimação da incerteza e aumentar a probabilidade de identificar diferenças ou associações que não existem na população."
+    "text": "O que é pseudorreplicação?\nA pseudorreplicação ocorre quando observações que não são independentes são tratadas como réplicas independentes na análise estatística (Lazic, 2010).\nEssa situação pode levar a estimar a incerteza abaixo do seu valor real e aumentar a probabilidade de identificar diferenças ou associações que não existem na população."
   },
   {
     "objectID": "aprenda/independencia-amostral.html#como-avaliar-a-independência-amostral",
     "href": "aprenda/independencia-amostral.html#como-avaliar-a-independência-amostral",
     "title": "O que é independência amostral?",
     "section": "Como avaliar a independência amostral?",
-    "text": "Como avaliar a independência amostral?\n\nQual é a unidade amostral?\nComo as unidades foram selecionadas?\nExistem medidas repetidas?\nAs observações compartilham características espaciais, temporais ou experimentais?\n\nDiagnósticos podem sinalizar dependência. Para avaliar a independência, é fundamental conhecer o delineamento e como as unidades foram escolhidas ou tratadas (Kass et al., 2016, regras 3 e 6–8)."
+    "text": "Como avaliar a independência amostral?\n\nQual é a unidade amostral?\nComo as unidades foram selecionadas?\nExistem medidas repetidas?\nAs observações compartilham características espaciais, temporais ou experimentais?\n\nDiagnósticos podem indicar dependência. Para avaliar a independência, é fundamental conhecer o delineamento e como as unidades foram escolhidas ou tratadas (Kass et al., 2016, regras 3 e 6–8)."
   },
   {
     "objectID": "aprenda/independencia-amostral.html#o-que-fazer-quando-as-observações-não-são-independentes",
@@ -480,14 +480,14 @@
     "href": "aprenda/correlacao-pearson-spearman.html#como-interpretar-o-coeficiente",
     "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
     "section": "Como interpretar o coeficiente?",
-    "text": "Como interpretar o coeficiente?\nOs coeficientes variam de −1 a +1. O sinal indica a direção e a magnitude indica a intensidade da associação avaliada.\nNegativaPróxima de zeroPositivaRepresentações esquemáticas.\nUm coeficiente próximo de zero não exclui outros padrões de associação."
+    "text": "Como interpretar o coeficiente?\nOs coeficientes variam de −1 a +1. O sinal indica a direção, e o valor absoluto do coeficiente indica a intensidade da associação avaliada.\nNegativaPróxima de zeroPositivaRepresentações esquemáticas.\nUm coeficiente próximo de zero não exclui outros padrões de associação."
   },
   {
     "objectID": "aprenda/correlacao-pearson-spearman.html#qual-a-diferença-entre-pearson-e-spearman",
     "href": "aprenda/correlacao-pearson-spearman.html#qual-a-diferença-entre-pearson-e-spearman",
     "title": "Correlação de Pearson e Spearman: qual a diferença e quando utilizar?",
     "section": "Qual a diferença entre Pearson e Spearman?",
-    "text": "Qual a diferença entre Pearson e Spearman?\nPearson avalia a associação linear. Spearman utiliza os postos das observações para avaliar a associação monotônica, que pode ser linear ou não.\nRelação linearRelação monotônica não linearRepresentações esquemáticas.\n\n\n\n\n\n\n\n\nCaracterística\nPearson\nSpearman\n\n\n\n\nAssociação\nLinear\nMonotônica\n\n\nCálculo\nValores originais\nPostos\n\n\nVariáveis\nQuantitativas\nQuantitativas ou ordinais\n\n\nValores extremos\nMais sensível\nGeralmente menos sensível\n\n\nNormalidade bivariada\nPressuposta para inferência clássica\nNão exigida\n\n\nIndependência\nNecessária para inferência convencional\nNecessária para inferência convencional\n\n\n\nA escolha não deve depender exclusivamente de um teste de normalidade."
+    "text": "Qual a diferença entre Pearson e Spearman?\nPearson avalia a associação linear. Spearman utiliza os postos das observações para avaliar a associação monotônica, que pode ser linear ou não.\nRelação linearRelação monotônica não linearRepresentações esquemáticas.\n\n\n\n\n\n\n\n\nCaracterística\nPearson\nSpearman\n\n\n\n\nAssociação\nLinear\nMonotônica\n\n\nCálculo\nValores originais\nPostos\n\n\nVariáveis\nQuantitativas\nQuantitativas ou ordinais\n\n\nValores extremos\nMais sensível\nGeralmente menos sensível\n\n\nNormalidade bivariada\nPressuposta para inferência clássica\nNão exigida\n\n\nIndependência\nNecessária para inferência convencional\nNecessária para inferência convencional\n\n\n\nA escolha não deve depender apenas de um teste de normalidade."
   },
   {
     "objectID": "aprenda/correlacao-pearson-spearman.html#como-interpretar-na-prática",
@@ -522,7 +522,7 @@
     "href": "aprenda/boxplot.html#o-que-representa-cada-elemento",
     "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
     "section": "O que representa cada elemento?",
-    "text": "O que representa cada elemento?\nAnatomia de um boxplotPossível valor atípicoBigode superiorQ3 — terceiro quartilMedianaQ1 — primeiro quartilBigode inferiorAmplitudeinterquartilQ3 − Q1Representação esquemática.\nA caixa é delimitada pelo primeiro (Q1) e terceiro (Q3) quartis, abrangendo aproximadamente os 50% centrais dos dados. A linha interna representa a mediana. A diferença Q3 − Q1 é a amplitude interquartil (AIQ).\nNa convenção de Tukey utilizada pelo ggplot2, os bigodes alcançam os valores observados mais extremos dentro dos limites Q1 − 1,5 × AIQ e Q3 + 1,5 × AIQ. Pontos além desses limites são apresentados individualmente."
+    "text": "O que representa cada elemento?\nAnatomia de um boxplotPossível valor atípicoBigode superiorQ3 — terceiro quartilMedianaQ1 — primeiro quartilBigode inferiorAmplitudeinterquartilQ3 − Q1Representação esquemática.\nA caixa é delimitada pelo primeiro (Q1) e terceiro (Q3) quartis, incluindo aproximadamente os 50% centrais dos dados. A linha interna representa a mediana. A diferença Q3 − Q1 é a amplitude interquartil (AIQ).\nNa convenção de Tukey utilizada pelo ggplot2, os bigodes alcançam os valores observados mais extremos dentro dos limites Q1 − 1,5 × AIQ e Q3 + 1,5 × AIQ. Pontos além desses limites são apresentados individualmente."
   },
   {
     "objectID": "aprenda/boxplot.html#como-comparar-grupos",
@@ -536,7 +536,7 @@
     "href": "aprenda/boxplot.html#todo-outlier-representa-um-erro",
     "title": "Como interpretar um boxplot? Entenda cada elemento do gráfico",
     "section": "Todo outlier representa um erro?",
-    "text": "Todo outlier representa um erro?\nNão. Um valor potencialmente atípico pode representar uma característica real do fenômeno ou um erro de mensuração. Sua exclusão exige justificativa científica.\nDiferenças visuais entre grupos também não demonstram, por si só, significância estatística."
+    "text": "Todo outlier representa um erro?\nNão. Um valor potencialmente atípico pode representar uma característica real do fenômeno ou um erro de medição. Sua exclusão exige justificativa científica.\nDiferenças visuais entre grupos também não demonstram, por si só, significância estatística."
   },
   {
     "objectID": "aprenda/boxplot.html#quer-saber-mais",
@@ -557,7 +557,7 @@
     "href": "aprenda/intervalo-confianca.html#como-interpretar-um-intervalo-de-confiança",
     "title": "O que é um intervalo de confiança e como interpretá-lo?",
     "section": "Como interpretar um intervalo de confiança?",
-    "text": "Como interpretar um intervalo de confiança?\nNo banco iris, o comprimento médio das pétalas de Iris setosa é aproximadamente 1,46 cm. O intervalo t de 95% é aproximadamente 1,41 a 1,51 cm, como ilustração condicionada à independência e aos demais pressupostos do método; o delineamento original não permite confirmar aqui essas condições.\nIntervalo de confiança de 95%1,411,461,51Comprimento da pétala (cm)\nIntervalos mais estreitos indicam maior precisão da estimativa, mantidas as demais condições.\nTamanho amostralAmostras maiores tendem a reduzir a amplitude.VariabilidadeMaior variabilidade tende a aumentar a amplitude.Nível de confiançaMaior confiança tende a ampliar o intervalo.\nO intervalo de confiança complementa a interpretação do valor de p, permitindo avaliar a magnitude e a precisão das estimativas.\nCompreender a incerteza de uma estimativa é tão importante quanto conhecer seu valor."
+    "text": "Como interpretar um intervalo de confiança?\nNo banco iris, o comprimento médio das pétalas de Iris setosa é aproximadamente 1,46 cm. O intervalo t de 95% é aproximadamente 1,41 a 1,51 cm, como exemplo que depende da independência e dos demais pressupostos do método; o delineamento original não permite confirmar aqui essas condições.\nIntervalo de confiança de 95%1,411,461,51Comprimento da pétala (cm)\nIntervalos mais estreitos indicam maior precisão da estimativa, quando as demais condições são mantidas.\nTamanho amostralAmostras maiores tendem a reduzir a amplitude.VariabilidadeMaior variabilidade tende a aumentar a amplitude.Nível de confiançaMaior confiança tende a ampliar o intervalo.\nO intervalo de confiança complementa a interpretação do valor de p, permitindo avaliar o tamanho e a precisão das estimativas.\nCompreender a incerteza de uma estimativa é tão importante quanto conhecer seu valor."
   },
   {
     "objectID": "aprenda/intervalo-confianca.html#quer-saber-mais",

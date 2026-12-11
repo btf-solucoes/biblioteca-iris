@@ -165,7 +165,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="o-que-representa-cada-elemento" class="level2">
 <h2 class="anchored" data-anchor-id="o-que-representa-cada-elemento">O que representa cada elemento?</h2>
 <section class="learn-diagram"><h3 class="anchored">Anatomia de um boxplot</h3><svg viewbox="0 0 560 290" role="img" aria-label="Boxplot esquemático com quartis, mediana, bigodes e ponto atípico" style="width:100%;max-width:650px"><rect x="190" y="90" width="100" height="80" fill="#98BFCC" stroke="#526F91" stroke-width="2"></rect><g stroke="#171B32" stroke-width="2"><path d="M240 90V50M220 50H260M190 130H290M240 170V210M220 210H260"></path><circle cx="240" cy="12" r="4" fill="#526F91"></circle></g><g stroke="#526F91" fill="none"><path d="M250 12H310M260 50H310M290 90H310M290 130H310M290 170H310M260 210H310M180 90H170V170H180"></path></g><g font-size="13" fill="#171B32"><text x="320" y="16">Possível valor atípico</text><text x="320" y="54">Bigode superior</text><text x="320" y="94">Q3 — terceiro quartil</text><text x="320" y="134">Mediana</text><text x="320" y="174">Q1 — primeiro quartil</text><text x="320" y="214">Bigode inferior</text><text x="160" y="120" text-anchor="end">Amplitude</text><text x="160" y="137" text-anchor="end">interquartil</text><text x="160" y="154" text-anchor="end">Q3 − Q1</text></g></svg><small>Representação esquemática.</small></section>
-<p>A caixa é delimitada pelo primeiro (Q1) e terceiro (Q3) quartis, abrangendo aproximadamente os 50% centrais dos dados. A linha interna representa a mediana. A diferença Q3 − Q1 é a <strong>amplitude interquartil (AIQ)</strong>.</p>
+<p>A caixa é delimitada pelo primeiro (Q1) e terceiro (Q3) quartis, incluindo aproximadamente os 50% centrais dos dados. A linha interna representa a mediana. A diferença Q3 − Q1 é a <strong>amplitude interquartil (AIQ)</strong>.</p>
 <p>Na convenção de Tukey utilizada pelo <a href="https://ggplot2.tidyverse.org/reference/geom_boxplot.html">ggplot2</a>, os bigodes alcançam os valores observados mais extremos dentro dos limites Q1 − 1,5 × AIQ e Q3 + 1,5 × AIQ. Pontos além desses limites são apresentados individualmente.</p>
 </section>
 <section id="como-comparar-grupos" class="level2">
@@ -177,7 +177,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="todo-outlier-representa-um-erro" class="level2">
 <h2 class="anchored" data-anchor-id="todo-outlier-representa-um-erro">Todo outlier representa um erro?</h2>
-<p>Não. Um valor potencialmente atípico pode representar uma característica real do fenômeno ou um erro de mensuração. Sua exclusão exige justificativa científica.</p>
+<p>Não. Um valor potencialmente atípico pode representar uma característica real do fenômeno ou um erro de medição. Sua exclusão exige justificativa científica.</p>
 <p>Diferenças visuais entre grupos também não demonstram, por si só, significância estatística.</p>
 </section>
 <section id="quer-saber-mais" class="level2">
