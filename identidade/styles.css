@@ -300,3 +300,54 @@ body:has(.learn-header) #title-block-header{display:none!important;}
 .iris-landing .iris-value .iris-pair article p{color:#e1e6ef}
 @media(max-width:700px){.iris-landing .iris-pair{grid-auto-rows:auto}.iris-landing .iris-orbit{grid-auto-rows:1fr;grid-template-rows:auto}.iris-landing .iris-pillar{padding:.8rem .5rem}}
 @media(max-width:480px){.iris-landing .iris-tabs:has([data-tab]){grid-template-columns:repeat(2,minmax(0,1fr))}.iris-landing .iris-steps span{font-size:.75rem;padding:.45rem .2rem}.iris-landing .iris-palette-name{white-space:normal;min-height:2.5em;display:flex;align-items:center;justify-content:center}.iris-landing .iris-tabs button[data-pal]{justify-content:flex-start}}
+
+/* Mobile: landing Iris, sem alterar as demais páginas da biblioteca. */
+.iris-landing,.iris-landing *{box-sizing:border-box}
+.iris-landing .iris-app,.iris-landing .iris-app-body,.iris-landing [data-panel],.iris-landing .iris-table,.iris-landing pre{min-width:0;max-width:100%}
+.iris-landing #experimente{scroll-margin-top:90px}
+@media(max-width:767px){
+ .iris-landing{font-size:1rem;line-height:1.55}
+ .iris-landing .iris-wrap{width:calc(100% - 32px);max-width:560px}
+ .iris-landing section{padding:2rem 0}
+ .iris-landing .iris-opening{text-align:center}
+ .iris-landing .iris-opening h1{font-size:clamp(1.75rem,6.5vw,2.5rem);line-height:1.18;margin:.7rem auto 1rem;max-width:100%;text-wrap:balance}
+ .iris-landing h2{font-size:clamp(1.35rem,5vw,1.8rem);line-height:1.25;text-wrap:balance}
+ .iris-landing .iris-opening p{margin:1rem auto}
+ .iris-landing .iris-opening .iris-button,.iris-landing .iris-launch .iris-button,.iris-landing #iris-after .iris-button{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin:1rem auto}
+ .iris-landing .iris-pair{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:.65rem}
+ .iris-landing .iris-pair article{padding:.85rem .6rem;font-size:.9rem}
+ .iris-landing .iris-pair h3,.iris-landing .iris-pillar h3{font-size:1rem;line-height:1.3}
+ .iris-landing .iris-pillar p{font-size:.85rem;line-height:1.4}
+ .iris-landing .iris-orbit{gap:.65rem;margin:1.2rem auto;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}
+ .iris-landing .iris-orbit .iris-center{grid-area:1/1/2/3;width:100%;border-radius:12px;aspect-ratio:auto;padding:.8rem}
+ .iris-landing .iris-app{margin:1rem auto}
+ .iris-landing .iris-app header{padding:.8rem .5rem;font-size:.9rem}
+ .iris-landing .iris-app-body{padding:.75rem}
+ .iris-landing .iris-app-body>*{margin-bottom:.85rem}
+ .iris-landing .iris-hint{padding:.85rem;font-size:.95rem}
+ .iris-landing .iris-tabs:has([data-tab]){grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+ .iris-landing .iris-tabs button,.iris-landing .iris-next,.iris-landing .iris-primary{min-height:48px;font-size:.95rem;touch-action:manipulation}
+ .iris-landing .iris-tabs button[data-pal]{min-height:76px;padding:.65rem .2rem;justify-content:flex-start}
+ .iris-landing .iris-palette-name{font-size:.8rem;white-space:normal;min-height:2.5em;display:flex;align-items:center;justify-content:center}
+ .iris-landing .iris-palette-swatches .iris-swatch{width:14px;height:14px}
+ .iris-landing [data-panel="1"] label{min-height:44px;cursor:pointer}
+ .iris-landing #iris-points{width:20px;height:20px;flex:none}
+ .iris-landing .iris-chart{width:100%;margin:.75rem auto}
+ .iris-landing .iris-chart svg{max-width:100%;height:auto}
+ .iris-landing .iris-table{overflow-x:auto}
+ .iris-landing .iris-table table{font-size:.8rem}
+ .iris-landing .iris-table :is(td,th){padding:.4rem .25rem;white-space:nowrap}
+ .iris-landing pre{font-size:.82rem;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+ .iris-landing pre code{white-space:inherit;overflow-wrap:inherit}
+ .iris-landing .iris-categories details{padding:.8rem}
+ .iris-landing .iris-categories summary{min-height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+ .iris-landing .iris-note{font-size:.8rem}
+}
+@media(max-width:360px){
+ .iris-landing .iris-wrap{width:calc(100% - 20px)}
+ .iris-landing .iris-app-body{padding:.55rem}
+ .iris-landing .iris-pair article{padding:.7rem .4rem}
+ .iris-landing .iris-palette-swatches .iris-swatch{width:11px;height:11px}
+ .iris-landing .iris-palette-name{font-size:.75rem}
+}
+@media(prefers-reduced-motion:reduce){.iris-landing *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
