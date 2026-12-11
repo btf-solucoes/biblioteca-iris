@@ -269,3 +269,34 @@ body:has(.learn-header) #title-block-header{display:none!important;}
 .iris-palette-swatches{display:flex;justify-content:center;align-items:center;gap:3px;flex-wrap:nowrap}
 .iris-palette-swatches .iris-swatch{margin:0;flex:none;width:clamp(10px,2.5vw,16px);height:clamp(10px,2.5vw,16px)}
 .iris-palette-name{display:block;white-space:nowrap;font-size:clamp(.7rem,2.5vw,.9rem);line-height:1.25}
+
+/* Revisão de alinhamento: cartões, etapas e controles da landing page. */
+.iris-landing .iris-pair{align-items:stretch;grid-auto-rows:1fr}
+.iris-landing .iris-pair article,.iris-landing .iris-pillar{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.45rem;min-width:0;overflow-wrap:break-word}
+.iris-landing .iris-pair article :is(h3,p),.iris-landing .iris-pillar :is(h3,p){margin:0;text-align:center;width:100%;line-height:1.45}
+.iris-landing .iris-pillar span{margin:0 auto}
+.iris-landing .iris-orbit{align-items:stretch}
+.iris-landing .iris-center{align-self:center;text-align:center}
+.iris-landing .iris-benefits,.iris-landing .iris-categories{text-align:center}
+.iris-landing .iris-app header,.iris-landing .iris-hint,.iris-landing .iris-note,.iris-landing #iris-output>p,.iris-landing #iris-copy-status{text-align:center}
+.iris-landing .iris-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.iris-landing .iris-steps span{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;line-height:1.35;overflow-wrap:anywhere}
+.iris-landing .iris-tabs:has([data-tab]){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+.iris-landing .iris-tabs button[data-tab]{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;line-height:1.35;padding:.7rem .3rem;overflow-wrap:break-word}
+.iris-landing .iris-button,.iris-landing .iris-next{text-align:center;white-space:normal;line-height:1.4}
+.iris-landing .iris-next{display:block;width:100%;margin:1rem auto}
+.iris-landing .iris-categories summary{display:block;position:relative;padding-inline:1.6rem;text-align:center;line-height:1.4;list-style:none}
+.iris-landing .iris-categories summary::-webkit-details-marker{display:none}
+.iris-landing .iris-categories summary::after{content:"+";position:absolute;right:.2rem;top:50%;transform:translateY(-50%);font-size:1.25rem;line-height:1;color:#36566d}
+.iris-landing .iris-categories details[open] summary::after{content:"−"}
+.iris-landing .iris-categories summary small{display:block;margin-top:.3rem;text-align:center}
+.iris-landing .iris-categories details p{text-align:center}
+.iris-landing [data-panel="1"]{text-align:center}
+.iris-landing [data-panel="1"] label{display:inline-flex;align-items:center;justify-content:center;gap:.5rem}
+.iris-landing [data-panel="1"] label input{margin:0}
+.iris-landing [data-panel="2"],.iris-landing [data-panel="3"],.iris-landing #iris-code{text-align:left}
+.iris-landing .iris-table th,.iris-landing .iris-table td{text-align:right;vertical-align:middle;font-variant-numeric:tabular-nums}
+.iris-landing .iris-table th:first-child,.iris-landing .iris-table td:first-child{text-align:left}
+.iris-landing .iris-value .iris-pair article p{color:#e1e6ef}
+@media(max-width:700px){.iris-landing .iris-pair{grid-auto-rows:auto}.iris-landing .iris-orbit{grid-auto-rows:1fr;grid-template-rows:auto}.iris-landing .iris-pillar{padding:.8rem .5rem}}
+@media(max-width:480px){.iris-landing .iris-tabs:has([data-tab]){grid-template-columns:repeat(2,minmax(0,1fr))}.iris-landing .iris-steps span{font-size:.75rem;padding:.45rem .2rem}.iris-landing .iris-palette-name{white-space:normal;min-height:2.5em;display:flex;align-items:center;justify-content:center}.iris-landing .iris-tabs button[data-pal]{justify-content:flex-start}}
