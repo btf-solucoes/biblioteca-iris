@@ -179,7 +179,7 @@
     "href": "aprenda/teste-t-anova-glm.html#como-esses-métodos-estão-relacionados",
     "title": "Qual a diferença entre teste t, ANOVA e GLM?",
     "section": "Como esses métodos estão relacionados?",
-    "text": "Como esses métodos estão relacionados?\nO teste t de Student para duas amostras independentes, considerando variâncias iguais, e a ANOVA clássica podem ser representados por modelos lineares.\nOs modelos lineares, por sua vez, podem ser representados por GLMs com distribuição gaussiana e função de ligação identidade.\nRelação entre os modelos estatísticosModelos lineares generalizados (GLM)Diferentes distribuições e funções de ligaçãoModelos lineares (LM)Distribuição gaussiana e ligação identidadeANOVA clássicaComparação entre gruposTeste t de Student* — caso de dois gruposRegressão linearPreditores quantitativos e/ou categóricos*Equivalência para dois grupos independentes com variâncias iguais e teste bilateral.\nPara dois grupos independentes, sob essas condições, a relação entre as estatísticas dos testes é:\n\\[F=t^2\\]\nCom as mesmas observações e a variância combinada, o valor de p da cauda superior de F é igual ao valor de p bilateral de t (Faraway, 2002, §§3.1 e 16.1). A equivalência vale para a mesma comparação sob o mesmo modelo."
+    "text": "Como esses métodos estão relacionados?\nO teste t de Student para duas amostras independentes, considerando variâncias iguais, e a ANOVA clássica podem ser representados por modelos lineares.\nOs modelos lineares, por sua vez, podem ser representados por GLMs com distribuição gaussiana e função de ligação identidade.\nPara exemplos de modelos lineares e generalizados em ecologia, consulte Da Silva et al. (2022), cap. 7 e cap. 8.\nRelação entre os modelos estatísticosModelos lineares generalizados (GLM)Diferentes distribuições e funções de ligaçãoModelos lineares (LM)Distribuição gaussiana e ligação identidadeANOVA clássicaComparação entre gruposTeste t de Student* — caso de dois gruposRegressão linearPreditores quantitativos e/ou categóricos*Equivalência para dois grupos independentes com variâncias iguais e teste bilateral.\nPara dois grupos independentes, sob essas condições, a relação entre as estatísticas dos testes é:\n\\[F=t^2\\]\nCom as mesmas observações e a variância combinada, o valor de p da cauda superior de F é igual ao valor de p bilateral de t (Faraway, 2002, §§3.1 e 16.1). A equivalência vale para a mesma comparação sob o mesmo modelo."
   },
   {
     "objectID": "aprenda/teste-t-anova-glm.html#como-escolher-a-análise",
@@ -207,7 +207,7 @@
     "href": "aprenda/teste-t-anova-glm.html#quer-saber-mais",
     "title": "Qual a diferença entre teste t, ANOVA e GLM?",
     "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nFaraway, J. J. (2002). Practical Regression and ANOVA using R.\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice. PLOS Computational Biology, 12(6), e1004961.\nContinue aprendendo: O que é análise multivariada? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 7 e cap. 8.\nFaraway, J. J. (2002). Practical Regression and ANOVA using R.\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice. PLOS Computational Biology, 12(6), e1004961.\nContinue aprendendo: O que é análise multivariada? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
     "objectID": "aprenda/media-mediana-moda.html#quando-utilizar-cada-medida",
@@ -284,7 +284,7 @@
     "href": "aprenda/teste-t.html#quando-utilizar-o-teste-t",
     "title": "O que é o teste t?",
     "section": "Quando utilizar o teste t?",
-    "text": "Quando utilizar o teste t?\nExistem diferentes tipos de teste t, cuja escolha depende da pergunta científica e da estrutura dos dados.\nNo teste pareado, cada par contribui com uma diferença (Illowsky e Dean, 2023, §10.4).\nTipos de teste tAmostras independentesComparação entre dois grupos independentes.Amostras pareadasComparação entre observações relacionadas.Uma amostraComparação com um valor de referência.\nConsiderando o banco iris, podemos investigar a seguinte questão:\nO comprimento médio das pétalas difere entre Iris setosa e Iris versicolor?\nPara ilustrar a comparação, usamos o teste t de Welch sob a suposição de independência das observações. O banco iris não documenta a coleta em detalhe suficiente para verificar essa suposição (Illowsky e Dean, 2023, §10.1).\nComparação entre duas espéciesIris setosa50 observações · média de 1,462 cmIris versicolor50 observações · média de 4,260 cm"
+    "text": "Quando utilizar o teste t?\nExistem diferentes tipos de teste t, cuja escolha depende da pergunta científica e da estrutura dos dados.\nNo teste pareado, cada par contribui com uma diferença (Illowsky e Dean, 2023, §10.4).\nPara exemplos de testes t independentes e pareados, consulte Da Silva et al. (2022), cap. 7.\nTipos de teste tAmostras independentesComparação entre dois grupos independentes.Amostras pareadasComparação entre observações relacionadas.Uma amostraComparação com um valor de referência.\nConsiderando o banco iris, podemos investigar a seguinte questão:\nO comprimento médio das pétalas difere entre Iris setosa e Iris versicolor?\nPara ilustrar a comparação, usamos o teste t de Welch sob a suposição de independência das observações. O banco iris não documenta a coleta em detalhe suficiente para verificar essa suposição (Illowsky e Dean, 2023, §10.1).\nComparação entre duas espéciesIris setosa50 observações · média de 1,462 cmIris versicolor50 observações · média de 4,260 cm"
   },
   {
     "objectID": "aprenda/teste-t.html#quais-são-as-hipóteses-estatísticas",
@@ -312,7 +312,7 @@
     "href": "aprenda/teste-t.html#quer-saber-mais",
     "title": "O que é o teste t?",
     "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice.\nContinue aprendendo: O que é ANOVA? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 7.\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e.\nKass, R. E. et al. (2016). Ten Simple Rules for Effective Statistical Practice.\nContinue aprendendo: O que é ANOVA? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
     "objectID": "aprenda/escolher-teste-estatistico.html#o-que-considerar-antes-de-escolher-uma-análise",
@@ -438,7 +438,7 @@
     "href": "aprenda/glm.html#quer-saber-mais",
     "title": "O que é GLM?",
     "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nHolmes, S.; Huber, W. (2019). Modern Statistics for Modern Biology.\nContinue aprendendo: Qual a diferença entre teste t, ANOVA e GLM? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 8.\nThulin, M. (2024). Modern Statistics with R. 2ª edição.\nHolmes, S.; Huber, W. (2019). Modern Statistics for Modern Biology.\nContinue aprendendo: Qual a diferença entre teste t, ANOVA e GLM? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
     "objectID": "aprenda/independencia-amostral.html#o-que-pode-gerar-dependência-entre-as-observações",
@@ -606,7 +606,7 @@
     "href": "aprenda/anova.html#quer-saber-mais",
     "title": "O que é ANOVA?",
     "section": "Quer saber mais?",
-    "text": "Quer saber mais?\nOehlert, G. W. (2000). A First Course in Design and Analysis of Experiments.\nFaraway, J. J. (2002). Practical Regression and ANOVA using R.\nContinue aprendendo: O que é GLM? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
+    "text": "Quer saber mais?\nDa Silva, F. R.; Gonçalves-Souza, T.; Paterno, G. B.; Provete, D. B.; Vancine, M. H. (2022). Análises ecológicas no R. Nupeea; Canal 6. cap. 7.\nOehlert, G. W. (2000). A First Course in Design and Analysis of Experiments.\nFaraway, J. J. (2002). Practical Regression and ANOVA using R.\nContinue aprendendo: O que é GLM? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
     "objectID": "temas/planejamento-amostral.html",
