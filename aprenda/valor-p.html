@@ -197,6 +197,39 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
+<style>.iris-consent[hidden]{display:none!important}.iris-consent{position:fixed;bottom:1rem;right:1rem;z-index:9999;width:min(420px,calc(100% - 2rem));max-height:80vh;overflow:auto;background:#fff;color:#071D3C;border:1px solid #98BFCC;border-radius:12px;padding:1rem;box-shadow:0 4px 24px #071d3c33;font-size:.9rem}.iris-consent p{margin:.5rem 0}.iris-consent-actions{display:flex;gap:.75rem}.iris-consent-actions button{flex:1;background:#071D3C;color:white;border:1px solid #071D3C;border-radius:6px;padding:.55rem}.iris-consent-settings{background:transparent;color:inherit;border:0;text-decoration:underline;font-size:.85rem;padding:.5rem;display:block;margin:auto}</style>
+<script>(()=> {
+"use strict";
+const id="G-90KYHZPX35", key="iris.analytics.consent.v1";
+let active=false;
+const read=()=>{try{return localStorage.getItem(key)}catch{return null}};
+const save=v=>{try{localStorage.setItem(key,v)}catch{}};
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
+ window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+ window.gtag("js",new Date());
+ const url=new URL(location.href);
+ for(const k of [...url.searchParams.keys()])if(!["utm_source","utm_medium","utm_campaign"].includes(k))url.searchParams.delete(k);
+ url.hash="";
+ window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:url.href});
+ const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.append(s);
+}
+function choose(v){
+ save(v);panel.hidden=true;
+ if(v==="yes"){window["ga-disable-"+id]=false;start()}
+ else {window["ga-disable-"+id]=true;if(active){window.gtag("consent","update",{analytics_storage:"denied"});for(const c of document.cookie.split(";")){const n=c.split("=")[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const path of ["/","/biblioteca-iris/"])for(const domain of ["","; domain="+location.hostname])document.cookie=n+"=; Max-Age=0; path="+path+domain}}location.reload()}}
+}
+const panel=document.createElement("section");panel.className="iris-consent";panel.setAttribute("aria-label","Preferências de privacidade");panel.hidden=true;
+panel.innerHTML='<strong>Privacidade e cookies</strong><p>Com sua autorização, usamos o Google Analytics para entender os acessos e melhorar a biblioteca. A recusa não limita o acesso. Não usamos esta integração para publicidade. Você pode alterar sua escolha a qualquer momento.</p><p><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a></p><div class="iris-consent-actions"><button type="button" data-choice="no">Recusar</button><button type="button" data-choice="yes">Aceitar</button></div>';
+const settings=document.createElement("button");settings.type="button";settings.className="iris-consent-settings";settings.textContent="Preferências de cookies";settings.addEventListener("click",()=>{panel.hidden=!panel.hidden;if(!panel.hidden)panel.querySelector("button").focus()});
+document.body.append(panel);(document.querySelector("footer")||document.body).append(settings);
+panel.addEventListener("click",e=>{const v=e.target.dataset.choice;if(v){choose(v);settings.focus()}});
+const choice=read();if(choice==="yes")start();else if(choice!=="no")panel.hidden=false;
+document.addEventListener("click",e=>{if(!active||window["ga-disable-"+id])return;const a=e.target.closest?.("a[href]");if(!a)return;const u=new URL(a.href,location.href);if(u.origin===location.origin&&u.pathname.endsWith("/conheca-iris.html"))window.gtag("event","conhecer_iris");if(u.hostname==="forms.gle"&&u.pathname==="/2bnByKqguGA25pFb9")window.gtag("event","pre_lancamento_click")});
+})();</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
