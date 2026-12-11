@@ -172,6 +172,16 @@ function searchText(record) {
 }
 
 
+function searchRank(record, query) {
+  const title = norm(record.titulo).trim();
+  if (title === query) return record.tipo === 'pacotes-r' ? 0 : 1;
+  if (title.startsWith(query)) return 2;
+  if (title.includes(query)) return 3;
+  const keywords = norm([record.palavras_chave_pt, record.palavras_chave_en, record.temas, ...tags(record).map(t=>temas[t])].join(' '));
+  if (keywords.includes(query)) return 4;
+  return 5;
+}
+
 function quantidadeCatalogo(n,tipo,videosOnly=false) {
   const nomes={artigos:['artigo científico','artigos científicos'],livros:['livro','livros'],
     aulas:['aula ou videoaula','aulas e videoaulas'],blogs:['blog','blogs'],
@@ -251,7 +261,7 @@ if(videosOnly){
   order.value='package';
 } else if(packages)order.value='title';
 const clear=node('button','catalog-clear','Limpar filtros');clear.type='button';panel.append(clear);
-function render(){out.replaceChildren();const terms=norm(input.value).trim().split(/\s+/).filter(Boolean);const hits=base.filter(r=>(!selectedPackage||r.id===selectedPackage)&&(!selectedVideo||r.video_id===selectedVideo)&&(!guideLanguage?.value||r.recurso_idioma===guideLanguage.value)&&(!articleLanguage?.value||r.recurso_idioma===articleLanguage.value)&&(!journal?.value||r.artigo_revista===journal.value)&&(!articleFormat?.value||articleFormats(r).includes(articleFormat.value))&&(!type.value||r.tipo===type.value)&&(!area.value||tags(r).includes(area.value))&&(!year.value||r.ano===year.value)&&(!language?.value||r.livro_idioma===language.value)&&(!level.value||niveisConhecimento(r).includes(level.value))&&(!format?.value||formatosLivro(r).includes(format.value))&&(!ecosystem||!ecosystem.value||r.ecossistema===ecosystem.value)&&(!sub||!sub.value||subs(r).includes(sub.value))&&terms.every(t=>searchable.get(r).includes(t)));hits.sort((a,b)=>order.value==='package'?videoNames(a)[0].localeCompare(videoNames(b)[0],'pt-BR')||a.titulo.localeCompare(b.titulo,'pt-BR'):order.value==='title'?a.titulo.localeCompare(b.titulo,'pt-BR'):order.value==='old'?(Number(a.ano)||Infinity)-(Number(b.ano)||Infinity):(Number(b.ano)||0)-(Number(a.ano)||0));count.textContent=resumoFiltrado(hits.length,base.length);
+function render(){out.replaceChildren();const query=norm(input.value).trim().replace(/\s+/g,' ');const terms=query.split(/\s+/).filter(Boolean);const hits=base.filter(r=>(!selectedPackage||r.id===selectedPackage)&&(!selectedVideo||r.video_id===selectedVideo)&&(!guideLanguage?.value||r.recurso_idioma===guideLanguage.value)&&(!articleLanguage?.value||r.recurso_idioma===articleLanguage.value)&&(!journal?.value||r.artigo_revista===journal.value)&&(!articleFormat?.value||articleFormats(r).includes(articleFormat.value))&&(!type.value||r.tipo===type.value)&&(!area.value||tags(r).includes(area.value))&&(!year.value||r.ano===year.value)&&(!language?.value||r.livro_idioma===language.value)&&(!level.value||niveisConhecimento(r).includes(level.value))&&(!format?.value||formatosLivro(r).includes(format.value))&&(!ecosystem||!ecosystem.value||r.ecossistema===ecosystem.value)&&(!sub||!sub.value||subs(r).includes(sub.value))&&terms.every(t=>searchable.get(r).includes(t)));hits.sort((a,b)=>(query ? searchRank(a,query)-searchRank(b,query) : 0) || (order.value==='package'?videoNames(a)[0].localeCompare(videoNames(b)[0],'pt-BR')||a.titulo.localeCompare(b.titulo,'pt-BR'):order.value==='title'?a.titulo.localeCompare(b.titulo,'pt-BR'):order.value==='old'?(Number(a.ano)||Infinity)-(Number(b.ano)||Infinity):(Number(b.ano)||0)-(Number(a.ano)||0)));count.textContent=resumoFiltrado(hits.length,base.length);
 if(!hits.length){out.append(node('div','catalog-empty',selectedReference?'Referência não encontrada no catálogo.':base.length?'Nenhuma referência corresponde aos filtros.':'As referências desta seção serão disponibilizadas após revisão editorial.'));return}
 for(const r of hits){const card=node('article','reference-card');card.append(node('div','reference-meta',[tipos[r.tipo]||r.tipo,r.ano,r.ecossistema,idiomasCatalogo[r.livro_idioma],r.artigo_revista,r.artigo_tipo,r.artigo_colecao,
   r.recurso_idioma ? idiomasCatalogo[r.recurso_idioma] : '',
