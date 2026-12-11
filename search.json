@@ -719,5 +719,19 @@
     "title": "Biblioteca",
     "section": "",
     "text": "Pesquise o catálogo de referências científicas."
+  },
+  {
+    "objectID": "biblioteca.html#explore-o-acervo-por-tema",
+    "href": "biblioteca.html#explore-o-acervo-por-tema",
+    "title": "Biblioteca",
+    "section": "Explore o acervo por tema",
+    "text": "Explore o acervo por tema\n\nMétodo científico\nPlanejamento amostral\nFundamentos da estatística\nAnálise exploratória\nTestes estatísticos\nModelos estatísticos\nAnálises multivariadas\nDiagnósticos\nProgramação em R\nCiência aberta"
+  },
+  {
+    "objectID": "biblioteca.html#explore-por-tipo-de-material",
+    "href": "biblioteca.html#explore-por-tipo-de-material",
+    "title": "Biblioteca",
+    "section": "Explore por tipo de material",
+    "text": "Explore por tipo de material\n\nArtigos científicos\nAulas\nTutoriais\nDocumentação\nBlogs\nRepositórios"
   }
 ]
