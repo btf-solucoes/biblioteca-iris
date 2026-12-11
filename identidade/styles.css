@@ -351,3 +351,49 @@ body:has(.learn-header) #title-block-header{display:none!important;}
  .iris-landing .iris-palette-name{font-size:.75rem}
 }
 @media(prefers-reduced-motion:reduce){.iris-landing *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Biblioteca: refinamento responsivo, sem modificar a landing ou o desktop. */
+@media(max-width:767px){
+ .navbar-toggler,.navbar #quarto-search{min-height:44px;min-width:44px}
+ .navbar-collapse .nav-link{min-height:44px;display:flex;align-items:center;padding:.65rem .8rem}
+ body:not(:has(.iris-landing)) #quarto-document-content{min-width:0;overflow-wrap:break-word}
+ body:has(.hero) .hero{padding:1.75rem 0 2rem}
+ .hero-inner,.home-content{width:calc(100% - 32px);max-width:640px}
+ .hero h1{font-size:clamp(1.65rem,6vw,2.2rem);line-height:1.2;text-wrap:balance}
+ .hero-search input{font-size:16px;min-height:48px}
+ .hero-search button{min-width:48px;min-height:48px}
+ .home-content{padding-top:1rem}
+ .area-grid{grid-template-columns:minmax(0,1fr);gap:.65rem}
+ .area-card{min-width:0;min-height:76px;padding:.85rem;gap:.8rem}
+ .area-card>span:last-child{min-width:0;overflow-wrap:anywhere}
+ .area-card strong{font-size:1rem}.area-card small{font-size:.88rem}
+ .materials a{min-height:44px;max-width:100%;overflow-wrap:anywhere}
+ .home-platform.cta{padding:2rem 0;text-align:center}
+ .home-platform h2{font-size:clamp(1.5rem,5.5vw,2rem);line-height:1.25}
+ .home-platform-features{justify-content:center}
+ .home-platform a,.learn-home-action,.learn-footer .iris-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;width:100%;text-align:center;white-space:normal}
+ .learn-home-card{padding:1.15rem}
+ body:has([data-catalog]) #quarto-document-content{width:calc(100% - 32px)!important;padding:1.25rem 0 2rem!important}
+ [data-catalog],.catalog-panel,.catalog-results,.reference-card,.catalog-filter{min-width:0;max-width:100%}
+ .catalog-nav{flex-wrap:wrap;gap:.5rem 1rem}.catalog-nav a{display:inline-flex;align-items:center;min-height:44px}
+ .catalog-panel{padding:1rem}.catalog-panel input,.catalog-filter select{font-size:16px;min-height:48px;width:100%}
+ .catalog-filters{grid-template-columns:minmax(0,1fr);gap:.75rem}
+ .catalog-filter{font-size:.9rem}.catalog-clear{min-height:44px;font-size:.9rem}
+ .reference-card{padding:1rem;overflow-wrap:anywhere}
+ .reference-card .reference-title{font-size:1.05rem;line-height:1.4}
+ .reference-authors,.reference-description{font-size:.95rem;line-height:1.55}
+ .reference-topics a,.reference-links a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;overflow-wrap:anywhere}
+ .reference-links{gap:.4rem 1rem}.reference-topics{gap:.35rem}
+ .video-play,.video-frame{max-width:100%;min-height:0;height:auto;aspect-ratio:16/9}
+ .learn-header{margin-bottom:1.25rem;padding:1.5rem 1rem}
+ .learn-header h1{font-size:clamp(1.6rem,6vw,2.1rem);line-height:1.25}
+ .learn-article{font-size:1rem;line-height:1.75;padding:0 1rem 1.5rem;min-width:0}
+ .learn-article h2{font-size:1.35rem;line-height:1.35}
+ .learn-flow{grid-template-columns:minmax(0,1fr)}
+ .learn-diagram img,.learn-article img,.learn-article svg{max-width:100%;height:auto}
+ .learn-step svg:not([viewBox="0 0 220 105"]){height:34px}
+ .learn-article table,.learn-article pre,.learn-article .sourceCode{display:block;max-width:100%;overflow-x:auto}
+ .learn-article pre{font-size:.85rem;line-height:1.5}
+ .learn-footer{padding:1.25rem}.learn-next a{display:inline-flex;align-items:center;min-height:44px}
+}
+@media(max-width:360px){.hero-inner,.home-content{width:calc(100% - 24px)}body:has([data-catalog]) #quarto-document-content{width:calc(100% - 24px)!important}.catalog-panel,.reference-card{padding:.75rem}}
