@@ -224,6 +224,13 @@
     "text": "Quer saber mais?\nIllowsky, B.; Dean, S. (2023). Introductory Statistics 2e. OpenStax. Seção 2.5 — Measures of the Center of the Data.\nContinue aprendendo: Como interpretar um boxplot? →EM BREVE · PLATAFORMA IRISQuer estar entre os primeiros a conhecer a Iris?Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.Participe do lançamento. Cadastro gratuito e sem compromisso.Quero participar do lançamento →"
   },
   {
+    "objectID": "aprenda/hipotese-cientifica.html#exemplo-prático",
+    "href": "aprenda/hipotese-cientifica.html#exemplo-prático",
+    "title": "O que é uma hipótese científica?",
+    "section": "Exemplo prático",
+    "text": "Exemplo prático\nConsiderando o banco de dados iris, a observação de diferenças nas características das flores pode nos ajudar a formular uma pergunta e uma hipótese científica.\nPergunta científica: O comprimento médio das pétalas difere entre as três espécies representadas no banco iris?\nHipótese científica: pelo menos duas das três espécies apresentam comprimentos médios de pétala diferentes.\nEssa hipótese propõe uma diferença que pode ser medida. Explicar por que essa diferença ocorre exigiria outras evidências, como dados sobre parentesco e condições ambientais.\nConstrução da hipótese científicaPerguntaQual é o fenômeno que desejamos compreender?FundamentaçãoConhecimento científico, teorias e observações.HipótesePossível explicação para o fenômeno.AvaliaçãoInvestigar as predições por meio de evidências."
+  },
+  {
     "objectID": "aprenda/hipotese-cientifica.html#hipótese-científica-e-hipótese-estatística-são-iguais",
     "href": "aprenda/hipotese-cientifica.html#hipótese-científica-e-hipótese-estatística-são-iguais",
     "title": "O que é uma hipótese científica?",
