@@ -216,3 +216,13 @@ body:has(.learn-header) #title-block-header{display:none!important;}
 /* Chamada de ação da área educativa; o cartão inteiro permanece clicável. */
 .learn-home-card .learn-home-action { display: inline-block; background: #98BFCC; color: #171B32; padding: 10px 18px; border-radius: 7px; margin-top: 6px; font-weight: 700; }
 .learn-home-card:hover .learn-home-action, .learn-home-card:focus-visible .learn-home-action { background: #D0E4E9; color: #171B32; }
+
+/* Preserva a assinatura completa da marca no cabeçalho mobile. */
+@media (max-width: 767px) {
+  .navbar-brand-container { min-width: 0; }
+  .navbar-brand:not(.navbar-brand-logo)::after {
+    font-size: 0.48rem;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+}
