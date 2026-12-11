@@ -226,3 +226,39 @@ body:has(.learn-header) #title-block-header{display:none!important;}
     white-space: nowrap;
   }
 }
+
+/* Landing Iris 2.2 */
+.iris-landing [hidden]{display:none!important}
+.iris-landing .iris-scroll{color:#b4cfdc;text-decoration:underline}
+.iris-landing .iris-value{background:#181a2e;color:#e1e6ef;text-align:center}
+.iris-value h2,.iris-value h3,.iris-launch h2{color:white!important}
+.iris-value .iris-pair article{background:#2b3751;color:#e1e6ef;border-color:#647b94}
+.iris-landing .iris-demo,.iris-landing .iris-ecosystem{background:#eef0f3;color:#181a2e;text-align:center}
+.iris-demo .iris-kicker{color:#36566d}
+.iris-landing .iris-benefits{background:white;color:#181a2e}
+.iris-landing .iris-categories{background:#dce8ef;color:#181a2e}
+.iris-landing :is(.iris-demo,.iris-ecosystem,.iris-benefits,.iris-categories) :is(h2,h3,h4,p,summary,label){color:#181a2e}
+.iris-app{max-width:800px;margin:1.5rem auto;background:white;color:#181a2e;border:1px solid #bfcbd8;border-radius:14px;overflow:hidden;text-align:left}
+.iris-app header{background:#181a2e;color:white;padding:1rem}
+.iris-app-body{padding:clamp(.8rem,3vw,1.5rem)}
+.iris-app-body>*{margin-bottom:1rem}
+.iris-steps,.iris-tabs{display:flex;gap:.5rem;flex-wrap:wrap}
+.iris-steps span{flex:1;background:#dce9e1;padding:.6rem;border-radius:6px;font-size:.85rem}
+.iris-hint{background:#e4edf3;padding:1rem;border-radius:8px;color:#181a2e}
+.iris-hint p{margin:.4rem 0 0}
+.iris-app .iris-primary{background:#181a2e;color:white;width:100%}
+.iris-tabs button,.iris-next{background:#e4edf3;color:#181a2e;border:1px solid #9cafc1;border-radius:8px;padding:.7rem;cursor:pointer;font-weight:600}
+.iris-tabs button{flex:1;min-width:75px}
+.iris-tabs button[aria-pressed=true]{background:#181a2e;color:white}
+.iris-tabs button:hover,.iris-next:hover{outline:2px solid #6279b3}
+.iris-landing button:focus-visible,.iris-landing summary:focus-visible{outline:3px solid #6279b3;outline-offset:3px}
+.iris-swatch{display:inline-block;width:16px;height:16px;border-radius:50%;margin:2px}
+.iris-chart{max-width:560px;margin:1rem auto;background:white}
+.iris-chart svg{display:block;width:100%;height:auto;fill:#222}
+.iris-app pre{background:#181a2e;color:#e1edf5;padding:1rem;border-radius:8px;overflow:auto;white-space:pre-wrap}
+.iris-app pre code{color:inherit}
+.iris-table{overflow:auto}.iris-table table{width:100%}.iris-table td,.iris-table th{padding:.5rem;border-bottom:1px solid #bfcbd8;color:#181a2e}
+.iris-categories details{background:white;border:1px solid #b4c6d3;border-radius:8px;padding:1rem;margin:.6rem 0}
+.iris-categories summary{cursor:pointer;font-weight:700}.iris-categories summary small{font-weight:400;color:#36566d}
+.iris-categories details p{margin:.8rem 0 0}
+.iris-launch p{color:#e1e6ef}
