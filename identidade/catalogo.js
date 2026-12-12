@@ -1,7 +1,7 @@
 function parseCSV(s){let rows=[],row=[],v='',q=false;for(let i=0;i<s.length;i++){let c=s[i];if(c==='"'){if(q&&s[i+1]==='"'){v+='"';i++}else q=!q}else if(!q&&c===','){row.push(v);v=''}else if(!q&&c==='\n'){row.push(v.replace(/\r$/,''));rows.push(row);row=[];v=''}else v+=c}if(v||row.length){row.push(v);rows.push(row)}let h=rows.shift()||[];return rows.filter(r=>r.some(Boolean)).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]||''])))}
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 
-const tipos={artigos:"Artigos científicos",livros:"Livros",aulas:"Aulas",blogs:"Blogs","pacotes-r":"Pacotes R",documentacao:"Documentação",tutoriais:"Tutoriais",guias:"Guias metodológicos",repositorios:"Repositórios"};
+const tipos={artigos:"Artigos científicos",livros:"Livros",aulas:"Aulas",blogs:"Blogs","divulgacao-cientifica":"Divulgação científica","pacotes-r":"Pacotes R",documentacao:"Documentação",tutoriais:"Tutoriais",guias:"Guias metodológicos",repositorios:"Repositórios"};
 const temas={"metodo-cientifico":"Método científico","planejamento-amostral":"Planejamento amostral","gestao-dados":"Gestão de dados","fundamentos-estatistica":"Fundamentos de estatística","analise-exploratoria":"Análise exploratória","testes-estatisticos":"Testes estatísticos","modelos-estatisticos":"Modelos estatísticos",diagnosticos:"Diagnósticos estatísticos",multivariadas:"Análises multivariadas",visualizacao:"Visualização de dados","escrita-cientifica":"Escrita científica","programacao-r":"Programação em R","ciencia-aberta":"Ciência aberta"};
 const paginasAgrupadas={
   'metodo-cientifico':'metodologia-cientifica',
@@ -184,7 +184,7 @@ function searchRank(record, query) {
 
 function quantidadeCatalogo(n,tipo,videosOnly=false) {
   const nomes={artigos:['artigo científico','artigos científicos'],livros:['livro','livros'],
-    aulas:['aula ou videoaula','aulas e videoaulas'],blogs:['blog','blogs'],
+    aulas:['aula ou videoaula','aulas e videoaulas'],blogs:['blog','blogs'],'divulgacao-cientifica':['texto de divulgação científica','textos de divulgação científica'],
     'pacotes-r':['pacote R','pacotes R'],documentacao:['documentação','documentações'],
     tutoriais:['tutorial','tutoriais'],guias:['guia','guias'],repositorios:['repositório','repositórios']};
   const [singular,plural]=videosOnly?['videoaula','videoaulas']:(nomes[tipo]||['material','materiais']);
