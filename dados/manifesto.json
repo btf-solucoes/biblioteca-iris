@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "commit": "d2bb246a55358230067a500de77c99b1a6f62dad",
-  "sha256": "6158aa57ec611dd298be5361ccbd692acd8660b030108670f38b6d9691390780",
-  "bytes": 638128,
-  "records": 701,
+  "commit": "c8807602e228e46caad6e8ef35348a8927bd009e",
+  "sha256": "7710157c21d211ca6d32b3d5382e01d05863028bce204e4a7362269a22c2570a",
+  "bytes": 646565,
+  "records": 715,
   "csl": {
-    "sha256": "9ce65c116b04285c33bbf463a1e2156232655be7994ed328d3a04859fd672b92",
-    "bytes": 107500,
-    "records": 127
+    "sha256": "368e78d858443af84f50d0aaacb9a05006816c1b8d40e6905540bf3cf87617a2",
+    "bytes": 116186,
+    "records": 141
   }
 }
