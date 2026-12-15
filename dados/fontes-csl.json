@@ -723,5 +723,3092 @@
     "page": "2815",
     "publisher": "The Open Journal",
     "container-title": "Journal of Open Source Software"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e7062696f2e31303032313238",
+    "DOI": "10.1371/journal.pbio.1002128",
+    "title": "Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Tracey L.",
+        "family": "Weissgerber"
+      },
+      {
+        "given": "Natasa M.",
+        "family": "Milic"
+      },
+      {
+        "given": "Stacey J.",
+        "family": "Winham"
+      },
+      {
+        "given": "Vesna D.",
+        "family": "Garovic"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          22
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "4",
+    "page": "e1002128",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303033353432",
+    "DOI": "10.1371/journal.pcbi.1003542",
+    "title": "Ten Simple Rules for the Care and Feeding of Scientific Data",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Alyssa",
+        "family": "Goodman"
+      },
+      {
+        "given": "Alberto",
+        "family": "Pepe"
+      },
+      {
+        "given": "Alexander W.",
+        "family": "Blocker"
+      },
+      {
+        "given": "Christine L.",
+        "family": "Borgman"
+      },
+      {
+        "given": "Kyle",
+        "family": "Cranmer"
+      },
+      {
+        "given": "Merce",
+        "family": "Crosas"
+      },
+      {
+        "given": "Rosanne",
+        "family": "Di Stefano"
+      },
+      {
+        "given": "Yolanda",
+        "family": "Gil"
+      },
+      {
+        "given": "Paul",
+        "family": "Groth"
+      },
+      {
+        "given": "Margaret",
+        "family": "Hedstrom"
+      },
+      {
+        "given": "David W.",
+        "family": "Hogg"
+      },
+      {
+        "given": "Vinay",
+        "family": "Kashyap"
+      },
+      {
+        "given": "Ashish",
+        "family": "Mahabal"
+      },
+      {
+        "given": "Aneta",
+        "family": "Siemiginowska"
+      },
+      {
+        "given": "Aleksandra",
+        "family": "Slavkovic"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          4,
+          24
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "4",
+    "page": "e1003542",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303033353036",
+    "DOI": "10.1371/journal.pcbi.1003506",
+    "title": "Ten Simple Rules for Effective Computational Research",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "James M.",
+        "family": "Osborne"
+      },
+      {
+        "given": "Miguel O.",
+        "family": "Bernabeu"
+      },
+      {
+        "given": "Maria",
+        "family": "Bruna"
+      },
+      {
+        "given": "Ben",
+        "family": "Calderhead"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Cooper"
+      },
+      {
+        "given": "Neil",
+        "family": "Dalchau"
+      },
+      {
+        "given": "Sara-Jane",
+        "family": "Dunn"
+      },
+      {
+        "given": "Alexander G.",
+        "family": "Fletcher"
+      },
+      {
+        "given": "Robin",
+        "family": "Freeman"
+      },
+      {
+        "given": "Derek",
+        "family": "Groen"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Knapp"
+      },
+      {
+        "given": "Greg J.",
+        "family": "McInerny"
+      },
+      {
+        "given": "Gary R.",
+        "family": "Mirams"
+      },
+      {
+        "given": "Joe",
+        "family": "Pitt-Francis"
+      },
+      {
+        "given": "Biswa",
+        "family": "Sengupta"
+      },
+      {
+        "given": "David W.",
+        "family": "Wright"
+      },
+      {
+        "given": "Christian A.",
+        "family": "Yates"
+      },
+      {
+        "given": "David J.",
+        "family": "Gavaghan"
+      },
+      {
+        "given": "Stephen",
+        "family": "Emmott"
+      },
+      {
+        "given": "Charlotte",
+        "family": "Deane"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          3,
+          27
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "3",
+    "page": "e1003506",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303034313931",
+    "DOI": "10.1371/journal.pcbi.1004191",
+    "title": "Ten Simple Rules for Reducing Overoptimistic Reporting in Methodological Computational Research",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Anne-Laure",
+        "family": "Boulesteix"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          23
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "4",
+    "page": "e1004191",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303034333835",
+    "DOI": "10.1371/journal.pcbi.1004385",
+    "title": "Ten Simple Rules for a Computational Biologist’s Laboratory Notebook",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Santiago",
+        "family": "Schnell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          9,
+          10
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "9",
+    "page": "e1004385",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303035303937",
+    "DOI": "10.1371/journal.pcbi.1005097",
+    "title": "Ten Simple Rules for Digital Data Storage",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Edmund M.",
+        "family": "Hart"
+      },
+      {
+        "given": "Pauline",
+        "family": "Barmby"
+      },
+      {
+        "given": "David",
+        "family": "LeBauer"
+      },
+      {
+        "given": "François",
+        "family": "Michonneau"
+      },
+      {
+        "given": "Sarah",
+        "family": "Mount"
+      },
+      {
+        "given": "Patrick",
+        "family": "Mulrooney"
+      },
+      {
+        "given": "Timothée",
+        "family": "Poisot"
+      },
+      {
+        "given": "Kara H.",
+        "family": "Woo"
+      },
+      {
+        "given": "Naupaka B.",
+        "family": "Zimmerman"
+      },
+      {
+        "given": "Jeffrey W.",
+        "family": "Hollister"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          10,
+          20
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "10",
+    "page": "e1005097",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303035333939",
+    "DOI": "10.1371/journal.pcbi.1005399",
+    "title": "Ten simple rules for responsible big data research",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Matthew",
+        "family": "Zook"
+      },
+      {
+        "given": "Solon",
+        "family": "Barocas"
+      },
+      {
+        "given": "danah",
+        "family": "boyd"
+      },
+      {
+        "given": "Kate",
+        "family": "Crawford"
+      },
+      {
+        "given": "Emily",
+        "family": "Keller"
+      },
+      {
+        "given": "Seeta Peña",
+        "family": "Gangadharan"
+      },
+      {
+        "given": "Alyssa",
+        "family": "Goodman"
+      },
+      {
+        "given": "Rachelle",
+        "family": "Hollander"
+      },
+      {
+        "given": "Barbara A.",
+        "family": "Koenig"
+      },
+      {
+        "given": "Jacob",
+        "family": "Metcalf"
+      },
+      {
+        "given": "Arvind",
+        "family": "Narayanan"
+      },
+      {
+        "given": "Alondra",
+        "family": "Nelson"
+      },
+      {
+        "given": "Frank",
+        "family": "Pasquale"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          30
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "3",
+    "page": "e1005399",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303034333838",
+    "DOI": "10.1371/journal.pcbi.1004388",
+    "title": "Ten Simple Rules for Protecting Research Integrity",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "David M.",
+        "family": "Shaw"
+      },
+      {
+        "given": "Thomas C.",
+        "family": "Erren"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          10,
+          1
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "10",
+    "page": "e1004388",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303034323035",
+    "DOI": "10.1371/journal.pcbi.1004205",
+    "title": "Ten Simple (Empirical) Rules for Writing Science",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Cody J.",
+        "family": "Weinberger"
+      },
+      {
+        "given": "James A.",
+        "family": "Evans"
+      },
+      {
+        "given": "Stefano",
+        "family": "Allesina"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          4,
+          30
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "4",
+    "page": "e1004205",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303036333739",
+    "DOI": "10.1371/journal.pcbi.1006379",
+    "title": "Ten simple rules for scientists: Improving your writing productivity",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Todd C.",
+        "family": "Peterson"
+      },
+      {
+        "given": "Sofie R.",
+        "family": "Kleppner"
+      },
+      {
+        "given": "Crystal M.",
+        "family": "Botham"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          10,
+          4
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "10",
+    "page": "e1006379",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e30303130303537",
+    "DOI": "10.1371/journal.pcbi.0010057",
+    "title": "Ten Simple Rules for Getting Published",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Philip E.",
+        "family": "Bourne"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "5",
+    "page": "e57",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303130313339",
+    "DOI": "10.1371/journal.pcbi.1010139",
+    "title": "Ten simple rules for good research practice",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Simon",
+        "family": "Schwab"
+      },
+      {
+        "given": "Perrine",
+        "family": "Janiaud"
+      },
+      {
+        "given": "Michael",
+        "family": "Dayan"
+      },
+      {
+        "given": "Valentin",
+        "family": "Amrhein"
+      },
+      {
+        "given": "Radoslaw",
+        "family": "Panczak"
+      },
+      {
+        "given": "Patricia M.",
+        "family": "Palagi"
+      },
+      {
+        "given": "Lars G.",
+        "family": "Hemkens"
+      },
+      {
+        "given": "Meike",
+        "family": "Ramon"
+      },
+      {
+        "given": "Nicolas",
+        "family": "Rothen"
+      },
+      {
+        "given": "Stephen",
+        "family": "Senn"
+      },
+      {
+        "given": "Eva",
+        "family": "Furrer"
+      },
+      {
+        "given": "Leonhard",
+        "family": "Held"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          23
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "6",
+    "page": "e1010139",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303035323839",
+    "DOI": "10.1371/journal.pcbi.1005289",
+    "title": "Ten Simple Rules for Developing a Successful Research Proposal in Brazil",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Dyoni M.",
+        "family": "de Oliveira"
+      },
+      {
+        "given": "Marcos S.",
+        "family": "Buckeridge"
+      },
+      {
+        "given": "Wanderley D.",
+        "family": "dos Santos"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          2,
+          2
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "2",
+    "page": "e1005289",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303130393537",
+    "DOI": "10.1371/journal.pcbi.1010957",
+    "title": "Ten simple rules for designing and conducting undergraduate replication projects",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "David",
+        "family": "Moreau"
+      },
+      {
+        "given": "Kristina",
+        "family": "Wiebels"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          16
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "3",
+    "page": "e1010957",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303034333834",
+    "DOI": "10.1371/journal.pcbi.1004384",
+    "title": "Ten Simple Rules for Experiments’ Provenance",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Toni",
+        "family": "Kazic"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          10,
+          20
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "10",
+    "page": "e1004384",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303130303333",
+    "DOI": "10.1371/journal.pcbi.1010033",
+    "title": "Ten simple rules for getting started with statistics in graduate school",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Rachel A.",
+        "family": "Zitomer"
+      },
+      {
+        "given": "Jessica",
+        "family": "Karr"
+      },
+      {
+        "given": "Mark",
+        "family": "Kerstens"
+      },
+      {
+        "given": "Lindsey",
+        "family": "Perry"
+      },
+      {
+        "given": "Kayla",
+        "family": "Ruth"
+      },
+      {
+        "given": "Lindsay",
+        "family": "Adrean"
+      },
+      {
+        "given": "Suzanne",
+        "family": "Austin"
+      },
+      {
+        "given": "Jamie",
+        "family": "Cornelius"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Dachenhaus"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Dinkins"
+      },
+      {
+        "given": "Alan",
+        "family": "Harrington"
+      },
+      {
+        "given": "Hankyu",
+        "family": "Kim"
+      },
+      {
+        "given": "Terrah",
+        "family": "Owens"
+      },
+      {
+        "given": "Claire",
+        "family": "Revekant"
+      },
+      {
+        "given": "Vanessa",
+        "family": "Schroeder"
+      },
+      {
+        "given": "Chelsea",
+        "family": "Sink"
+      },
+      {
+        "given": "Jonathon J.",
+        "family": "Valente"
+      },
+      {
+        "given": "Ethan",
+        "family": "Woodis"
+      },
+      {
+        "given": "James W.",
+        "family": "Rivers"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          4,
+          21
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "4",
+    "page": "e1010033",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303133333632",
+    "DOI": "10.1371/journal.pcbi.1013362",
+    "title": "Ten simple rules for research with humans",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Madeline K.",
+        "family": "Coates"
+      },
+      {
+        "given": "Tudor V.",
+        "family": "Sava"
+      },
+      {
+        "given": "Sarah M.",
+        "family": "Tashjian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          7
+        ]
+      ]
+    },
+    "volume": "21",
+    "issue": "8",
+    "page": "e1013362",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303132323332",
+    "DOI": "10.1371/journal.pcbi.1012232",
+    "title": "Ten simple rules for building and maintaining a responsible data science workflow",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Sara",
+        "family": "Stoudt"
+      },
+      {
+        "given": "Yacine",
+        "family": "Jernite"
+      },
+      {
+        "given": "Brandeis",
+        "family": "Marshall"
+      },
+      {
+        "given": "Ben",
+        "family": "Marwick"
+      },
+      {
+        "given": "Malvika",
+        "family": "Sharan"
+      },
+      {
+        "given": "Kirstie",
+        "family": "Whitaker"
+      },
+      {
+        "given": "Valentin",
+        "family": "Danchev"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          18
+        ]
+      ]
+    },
+    "volume": "20",
+    "issue": "7",
+    "page": "e1012232",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706f6e652e30333632303731",
+    "DOI": "10.1371/journal.pone.0362071",
+    "title": "Inferences of p-values, statistically significant results, and confidence intervals – A systematic review of empirical studies",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Per",
+        "family": "Lytsy"
+      },
+      {
+        "given": "Per",
+        "family": "Johansson"
+      },
+      {
+        "given": "Ronnie",
+        "family": "Pingel"
+      },
+      {
+        "given": "Jenny",
+        "family": "Berg"
+      },
+      {
+        "given": "Charlotta",
+        "family": "Ryk"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          11
+        ]
+      ]
+    },
+    "volume": "21",
+    "issue": "11",
+    "page": "e0362071",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS One"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303036313431",
+    "DOI": "10.1371/journal.pcbi.1006141",
+    "title": "Ten quick tips for getting the most scientific value out of numerical data",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Lars Ole",
+        "family": "Schwen"
+      },
+      {
+        "given": "Sabrina",
+        "family": "Rueschenbaum"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          10,
+          11
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "10",
+    "page": "e1006141",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706f6e652e30313133363737",
+    "DOI": "10.1371/journal.pone.0113677",
+    "title": "Augmented Backward Elimination: A Pragmatic and Purposeful Way to Develop Statistical Models",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniela",
+        "family": "Dunkler"
+      },
+      {
+        "given": "Max",
+        "family": "Plischke"
+      },
+      {
+        "given": "Karen",
+        "family": "Leffondré"
+      },
+      {
+        "given": "Georg",
+        "family": "Heinze"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          11,
+          21
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "11",
+    "page": "e113677",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS ONE"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303038353339",
+    "DOI": "10.1371/journal.pcbi.1008539",
+    "title": "Ten simple rules for tackling your first mathematical models: A guide for graduate students by graduate students",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Korryn",
+        "family": "Bodner"
+      },
+      {
+        "given": "Chris",
+        "family": "Brimacombe"
+      },
+      {
+        "given": "Emily S.",
+        "family": "Chenery"
+      },
+      {
+        "given": "Ariel",
+        "family": "Greiner"
+      },
+      {
+        "given": "Anne M.",
+        "family": "McLeod"
+      },
+      {
+        "given": "Stephanie R.",
+        "family": "Penk"
+      },
+      {
+        "given": "Juan S.",
+        "family": "Vargas Soto"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          14
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "1",
+    "page": "e1008539",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303039393137",
+    "DOI": "10.1371/journal.pcbi.1009917",
+    "title": "Ten simple rules for principled simulation modelling",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Laurel",
+        "family": "Fogarty"
+      },
+      {
+        "given": "Madeleine",
+        "family": "Ammar"
+      },
+      {
+        "given": "Thomas",
+        "family": "Holding"
+      },
+      {
+        "given": "Adam",
+        "family": "Powell"
+      },
+      {
+        "given": "Anne",
+        "family": "Kandler"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          31
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "3",
+    "page": "e1009917",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706f6e652e30323036303333",
+    "DOI": "10.1371/journal.pone.0206033",
+    "title": "A statistical test and sample size recommendations for comparing community composition following PCA",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "John R.",
+        "family": "Skalski"
+      },
+      {
+        "given": "Shelby M.",
+        "family": "Richins"
+      },
+      {
+        "given": "Richard L.",
+        "family": "Townsend"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          10,
+          24
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "10",
+    "page": "e0206033",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS ONE"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e7062696f2e32303035323832",
+    "DOI": "10.1371/journal.pbio.2005282",
+    "title": "What exactly is ‘N’ in cell culture and animal experiments?",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Stanley E.",
+        "family": "Lazic"
+      },
+      {
+        "given": "Charlie J.",
+        "family": "Clarke-Williams"
+      },
+      {
+        "given": "Marcus R.",
+        "family": "Munafò"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          4,
+          4
+        ]
+      ]
+    },
+    "volume": "16",
+    "issue": "4",
+    "page": "e2005282",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303134333338",
+    "DOI": "10.1371/journal.pcbi.1014338",
+    "title": "Ten simple rules for teaching data science",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Tiffany A.",
+        "family": "Timbers"
+      },
+      {
+        "given": "Mine",
+        "family": "Çetinkaya-Rundel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          10
+        ]
+      ]
+    },
+    "volume": "22",
+    "issue": "6",
+    "page": "e1014338",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303132303138",
+    "DOI": "10.1371/journal.pcbi.1012018",
+    "title": "Ten simple rules for teaching an introduction to R",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Ava M.",
+        "family": "Hoffman"
+      },
+      {
+        "given": "Carrie",
+        "family": "Wright"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          16
+        ]
+      ]
+    },
+    "volume": "20",
+    "issue": "5",
+    "page": "e1012018",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303130333732",
+    "DOI": "10.1371/journal.pcbi.1010372",
+    "title": "Ten simple rules for teaching yourself R",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jake",
+        "family": "Lawlor"
+      },
+      {
+        "given": "Francis",
+        "family": "Banville"
+      },
+      {
+        "given": "Norma-Rocio",
+        "family": "Forero-Muñoz"
+      },
+      {
+        "given": "Katherine",
+        "family": "Hébert"
+      },
+      {
+        "given": "Juan Andrés",
+        "family": "Martínez-Lanfranco"
+      },
+      {
+        "given": "Pierre",
+        "family": "Rogy"
+      },
+      {
+        "given": "A. Andrew M.",
+        "family": "MacDonald"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          1
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "9",
+    "page": "e1010372",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303035383731",
+    "DOI": "10.1371/journal.pcbi.1005871",
+    "title": "Ten simple rules for biologists learning to program",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Maureen A.",
+        "family": "Carey"
+      },
+      {
+        "given": "Jason A.",
+        "family": "Papin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          1,
+          4
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "1",
+    "page": "e1005871",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303039353536",
+    "DOI": "10.1371/journal.pcbi.1009556",
+    "title": "Ten simple rules for scientists getting started in science education",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Stephen",
+        "family": "Pompea"
+      },
+      {
+        "given": "Pedro",
+        "family": "Russo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          2
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "12",
+    "page": "e1009556",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706f6e652e30323935383837",
+    "DOI": "10.1371/journal.pone.0295887",
+    "title": "Beyond active learning: Using 3-Dimensional learning to create scientifically authentic, student-centered classrooms",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Melanie M.",
+        "family": "Cooper"
+      },
+      {
+        "given": "Marcos D.",
+        "family": "Caballero"
+      },
+      {
+        "given": "Justin H.",
+        "family": "Carmel"
+      },
+      {
+        "given": "Erin M.",
+        "family": "Duffy"
+      },
+      {
+        "given": "Diane",
+        "family": "Ebert-May"
+      },
+      {
+        "given": "Cori L.",
+        "family": "Fata-Hartley"
+      },
+      {
+        "given": "Deborah G.",
+        "family": "Herrington"
+      },
+      {
+        "given": "James T.",
+        "family": "Laverty"
+      },
+      {
+        "given": "Paul C.",
+        "family": "Nelson"
+      },
+      {
+        "given": "Lynmarie A.",
+        "family": "Posey"
+      },
+      {
+        "given": "Jon R.",
+        "family": "Stoltzfus"
+      },
+      {
+        "given": "Ryan L.",
+        "family": "Stowe"
+      },
+      {
+        "given": "Ryan D.",
+        "family": "Sweeder"
+      },
+      {
+        "given": "Stuart",
+        "family": "Tessmer"
+      },
+      {
+        "given": "Sonia M.",
+        "family": "Underwood"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          31
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "5",
+    "page": "e0295887",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS ONE"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706f6e652e30323631323738",
+    "DOI": "10.1371/journal.pone.0261278",
+    "title": "An introductory biology research-rich laboratory course shows improvements in students’ research skills, confidence, and attitudes",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Iglika V.",
+        "family": "Pavlova"
+      },
+      {
+        "given": "David L.",
+        "family": "Remington"
+      },
+      {
+        "given": "Meg",
+        "family": "Horton"
+      },
+      {
+        "given": "Elizabeth",
+        "family": "Tomlin"
+      },
+      {
+        "given": "Mark D.",
+        "family": "Hens"
+      },
+      {
+        "given": "David",
+        "family": "Chen"
+      },
+      {
+        "given": "John",
+        "family": "Willse"
+      },
+      {
+        "given": "Malcolm D.",
+        "family": "Schug"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          16
+        ]
+      ]
+    },
+    "volume": "16",
+    "issue": "12",
+    "page": "e0261278",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS ONE"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706f6e652e30333038353435",
+    "DOI": "10.1371/journal.pone.0308545",
+    "title": "Nationally endorsed learning objectives to improve course design in introductory biology",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Kelly M.",
+        "family": "Hennessey"
+      },
+      {
+        "given": "Scott",
+        "family": "Freeman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          15
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "8",
+    "page": "e0308545",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS ONE"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706f6e652e30323630373839",
+    "DOI": "10.1371/journal.pone.0260789",
+    "title": "Evidence-based teaching practices correlate with increased exam performance in biology",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Sungmin",
+        "family": "Moon"
+      },
+      {
+        "given": "Mallory A.",
+        "family": "Jackson"
+      },
+      {
+        "given": "Jennifer H.",
+        "family": "Doherty"
+      },
+      {
+        "given": "Mary Pat",
+        "family": "Wenderoth"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          11,
+          30
+        ]
+      ]
+    },
+    "volume": "16",
+    "issue": "11",
+    "page": "e0260789",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS ONE"
+  },
+  {
+    "id": "r31302e313030372f7331303635342d3031362d303134392d33",
+    "DOI": "10.1007/s10654-016-0149-3",
+    "title": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Sander",
+        "family": "Greenland"
+      },
+      {
+        "given": "Stephen J.",
+        "family": "Senn"
+      },
+      {
+        "given": "Kenneth J.",
+        "family": "Rothman"
+      },
+      {
+        "given": "John B.",
+        "family": "Carlin"
+      },
+      {
+        "given": "Charles",
+        "family": "Poole"
+      },
+      {
+        "given": "Steven N.",
+        "family": "Goodman"
+      },
+      {
+        "given": "Douglas G.",
+        "family": "Altman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          4
+        ]
+      ]
+    },
+    "volume": "31",
+    "issue": "4",
+    "page": "337-350",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "European Journal of Epidemiology"
+  },
+  {
+    "id": "r31302e313033382f6e6e2e32333033",
+    "DOI": "10.1038/nn.2303",
+    "title": "Circular analysis in systems neuroscience: the dangers of double dipping",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Nikolaus",
+        "family": "Kriegeskorte"
+      },
+      {
+        "given": "W Kyle",
+        "family": "Simmons"
+      },
+      {
+        "given": "Patrick S F",
+        "family": "Bellgowan"
+      },
+      {
+        "given": "Chris I",
+        "family": "Baker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          4,
+          26
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "5",
+    "page": "535-540",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Nature Neuroscience"
+  },
+  {
+    "id": "r31302e32313130352f6a6f73732e3033333933",
+    "DOI": "10.21105/joss.03393",
+    "title": "see: An R Package for Visualizing Statistical Models",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Lüdecke"
+      },
+      {
+        "given": "Indrajeet",
+        "family": "Patil"
+      },
+      {
+        "given": "Mattan",
+        "family": "Ben-Shachar"
+      },
+      {
+        "given": "Brenton",
+        "family": "Wiernik"
+      },
+      {
+        "given": "Philip",
+        "family": "Waggoner"
+      },
+      {
+        "given": "Dominique",
+        "family": "Makowski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8,
+          6
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "64",
+    "page": "3393",
+    "publisher": "The Open Journal",
+    "container-title": "Journal of Open Source Software"
+  },
+  {
+    "id": "r31302e313037332f706e61732e31373038323734313134",
+    "DOI": "10.1073/pnas.1708274114",
+    "title": "The preregistration revolution",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Brian A.",
+        "family": "Nosek"
+      },
+      {
+        "given": "Charles R.",
+        "family": "Ebersole"
+      },
+      {
+        "given": "Alexander C.",
+        "family": "DeHaven"
+      },
+      {
+        "given": "David T.",
+        "family": "Mellor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          3,
+          12
+        ]
+      ]
+    },
+    "volume": "115",
+    "issue": "11",
+    "page": "2600-2606",
+    "publisher": "National Academy of Sciences",
+    "container-title": "Proceedings of the National Academy of Sciences"
+  },
+  {
+    "id": "r31302e313030372f7330303335372d3031342d393136312d7a",
+    "DOI": "10.1007/s00357-014-9161-z",
+    "title": "Ward’s Hierarchical Agglomerative Clustering Method: Which Algorithms Implement Ward’s Criterion?",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Fionn",
+        "family": "Murtagh"
+      },
+      {
+        "given": "Pierre",
+        "family": "Legendre"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          10
+        ]
+      ]
+    },
+    "volume": "31",
+    "issue": "3",
+    "page": "274-295",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Journal of Classification"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303035353130",
+    "DOI": "10.1371/journal.pcbi.1005510",
+    "title": "Good enough practices in scientific computing",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Greg",
+        "family": "Wilson"
+      },
+      {
+        "given": "Jennifer",
+        "family": "Bryan"
+      },
+      {
+        "given": "Karen",
+        "family": "Cranston"
+      },
+      {
+        "given": "Justin",
+        "family": "Kitzes"
+      },
+      {
+        "given": "Lex",
+        "family": "Nederbragt"
+      },
+      {
+        "given": "Tracy K.",
+        "family": "Teal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          6,
+          22
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "6",
+    "page": "e1005510",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313030322f626573322e31323538",
+    "DOI": "10.1002/bes2.1258",
+    "title": "Scientific Writing Made Easy: A Step‐by‐Step Guide to Undergraduate Writing in the Biological Sciences",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Sheela P.",
+        "family": "Turbek"
+      },
+      {
+        "given": "Taylor M.",
+        "family": "Chock"
+      },
+      {
+        "given": "Kyle",
+        "family": "Donahue"
+      },
+      {
+        "given": "Caroline A.",
+        "family": "Havrilla"
+      },
+      {
+        "given": "Angela M.",
+        "family": "Oliverio"
+      },
+      {
+        "given": "Stephanie K.",
+        "family": "Polutchko"
+      },
+      {
+        "given": "Lauren G.",
+        "family": "Shoemaker"
+      },
+      {
+        "given": "Lara",
+        "family": "Vimercati"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          10
+        ]
+      ]
+    },
+    "volume": "97",
+    "issue": "4",
+    "page": "417-426",
+    "publisher": "Wiley",
+    "container-title": "The Bulletin of the Ecological Society of America"
+  },
+  {
+    "id": "r31302e32313130352f6a6f73732e3032343435",
+    "DOI": "10.21105/joss.02445",
+    "title": "Extracting, Computing and Exploring the Parameters of Statistical Models using R",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Lüdecke"
+      },
+      {
+        "given": "Mattan",
+        "family": "Ben-Shachar"
+      },
+      {
+        "given": "Indrajeet",
+        "family": "Patil"
+      },
+      {
+        "given": "Dominique",
+        "family": "Makowski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          9,
+          9
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "53",
+    "page": "2445",
+    "publisher": "The Open Journal",
+    "container-title": "Journal of Open Source Software"
+  },
+  {
+    "id": "r31302e32313130352f6a6f73732e3031343132",
+    "DOI": "10.21105/joss.01412",
+    "title": "insight: A Unified Interface to Access Information from Model Objects in R",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Lüdecke"
+      },
+      {
+        "given": "Philip",
+        "family": "Waggoner"
+      },
+      {
+        "given": "Dominique",
+        "family": "Makowski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          6,
+          25
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "38",
+    "page": "1412",
+    "publisher": "The Open Journal",
+    "container-title": "Journal of Open Source Software"
+  },
+  {
+    "id": "r31302e313031362f6a2e7361706861726d2e323032332e30392e303039",
+    "DOI": "10.1016/j.sapharm.2023.09.009",
+    "title": "Back to the basics: Guidance for formulating good research questions",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jordan R.",
+        "family": "Covvey"
+      },
+      {
+        "given": "Chyna",
+        "family": "McClendon"
+      },
+      {
+        "given": "Michael R.",
+        "family": "Gionfriddo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          1
+        ]
+      ]
+    },
+    "volume": "20",
+    "issue": "1",
+    "page": "66-69",
+    "publisher": "Elsevier BV",
+    "container-title": "Research in Social and Administrative Pharmacy"
+  },
+  {
+    "id": "r31302e313033382f6e61747572653131353536",
+    "DOI": "10.1038/nature11556",
+    "title": "A call for transparent reporting to optimize the predictive value of preclinical research",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Story C.",
+        "family": "Landis"
+      },
+      {
+        "given": "Susan G.",
+        "family": "Amara"
+      },
+      {
+        "given": "Khusru",
+        "family": "Asadullah"
+      },
+      {
+        "given": "Chris P.",
+        "family": "Austin"
+      },
+      {
+        "given": "Robi",
+        "family": "Blumenstein"
+      },
+      {
+        "given": "Eileen W.",
+        "family": "Bradley"
+      },
+      {
+        "given": "Ronald G.",
+        "family": "Crystal"
+      },
+      {
+        "given": "Robert B.",
+        "family": "Darnell"
+      },
+      {
+        "given": "Robert J.",
+        "family": "Ferrante"
+      },
+      {
+        "given": "Howard",
+        "family": "Fillit"
+      },
+      {
+        "given": "Robert",
+        "family": "Finkelstein"
+      },
+      {
+        "given": "Marc",
+        "family": "Fisher"
+      },
+      {
+        "given": "Howard E.",
+        "family": "Gendelman"
+      },
+      {
+        "given": "Robert M.",
+        "family": "Golub"
+      },
+      {
+        "given": "John L.",
+        "family": "Goudreau"
+      },
+      {
+        "given": "Robert A.",
+        "family": "Gross"
+      },
+      {
+        "given": "Amelie K.",
+        "family": "Gubitz"
+      },
+      {
+        "given": "Sharon E.",
+        "family": "Hesterlee"
+      },
+      {
+        "given": "David W.",
+        "family": "Howells"
+      },
+      {
+        "given": "John",
+        "family": "Huguenard"
+      },
+      {
+        "given": "Katrina",
+        "family": "Kelner"
+      },
+      {
+        "given": "Walter",
+        "family": "Koroshetz"
+      },
+      {
+        "given": "Dimitri",
+        "family": "Krainc"
+      },
+      {
+        "given": "Stanley E.",
+        "family": "Lazic"
+      },
+      {
+        "given": "Michael S.",
+        "family": "Levine"
+      },
+      {
+        "given": "Malcolm R.",
+        "family": "Macleod"
+      },
+      {
+        "given": "John M.",
+        "family": "McCall"
+      },
+      {
+        "given": "Richard T.",
+        "family": "Moxley III"
+      },
+      {
+        "given": "Kalyani",
+        "family": "Narasimhan"
+      },
+      {
+        "given": "Linda J.",
+        "family": "Noble"
+      },
+      {
+        "given": "Steve",
+        "family": "Perrin"
+      },
+      {
+        "given": "John D.",
+        "family": "Porter"
+      },
+      {
+        "given": "Oswald",
+        "family": "Steward"
+      },
+      {
+        "given": "Ellis",
+        "family": "Unger"
+      },
+      {
+        "given": "Ursula",
+        "family": "Utz"
+      },
+      {
+        "given": "Shai D.",
+        "family": "Silberberg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          10
+        ]
+      ]
+    },
+    "volume": "490",
+    "issue": "7419",
+    "page": "187-191",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Nature"
+  },
+  {
+    "id": "r31302e313038302f30313632313435392e323031362e31313830393836",
+    "DOI": "10.1080/01621459.2016.1180986",
+    "title": "Smoothing Parameter and Model Selection for General Smooth Models",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Simon N.",
+        "family": "Wood"
+      },
+      {
+        "given": "Natalya",
+        "family": "Pya"
+      },
+      {
+        "given": "Benjamin",
+        "family": "Säfken"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          10,
+          1
+        ]
+      ]
+    },
+    "volume": "111",
+    "issue": "516",
+    "page": "1548-1563",
+    "publisher": "Informa UK Limited",
+    "container-title": "Journal of the American Statistical Association"
+  },
+  {
+    "id": "r31302e313038332f6a63622e323030363131313431",
+    "DOI": "10.1083/jcb.200611141",
+    "title": "Error bars in experimental biology",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Geoff",
+        "family": "Cumming"
+      },
+      {
+        "given": "Fiona",
+        "family": "Fidler"
+      },
+      {
+        "given": "David L.",
+        "family": "Vaux"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          4,
+          9
+        ]
+      ]
+    },
+    "volume": "177",
+    "issue": "1",
+    "page": "7-11",
+    "publisher": "Rockefeller University Press",
+    "container-title": "The Journal of Cell Biology"
+  },
+  {
+    "id": "r31302e313139382f6a6367732e323030392e3037303938",
+    "DOI": "10.1198/jcgs.2009.07098",
+    "title": "A Layered Grammar of Graphics",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Hadley",
+        "family": "Wickham"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          1
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "1",
+    "page": "3-28",
+    "publisher": "Informa UK Limited",
+    "container-title": "Journal of Computational and Graphical Statistics"
+  },
+  {
+    "id": "r31302e313030372f73303034343230313030373136",
+    "DOI": "10.1007/s004420100716",
+    "title": "Ecologically meaningful transformations for ordination of species data",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Pierre",
+        "family": "Legendre"
+      },
+      {
+        "given": "Eugene D.",
+        "family": "Gallagher"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001,
+          10
+        ]
+      ]
+    },
+    "volume": "129",
+    "issue": "2",
+    "page": "271-280",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Oecologia"
+  },
+  {
+    "id": "r31302e313031362f303337372d303432372838372939303132352d37",
+    "DOI": "10.1016/0377-0427(87)90125-7",
+    "title": "Silhouettes: A graphical aid to the interpretation and validation of cluster analysis",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Peter J.",
+        "family": "Rousseeuw"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987,
+          11
+        ]
+      ]
+    },
+    "volume": "20",
+    "page": "53-65",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Computational and Applied Mathematics"
+  },
+  {
+    "id": "r31302e313038302f31303631383630302e313939362e3130343734373038",
+    "DOI": "10.1080/10618600.1996.10474708",
+    "title": "Randomized Quantile Residuals",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Peter K.",
+        "family": "Dunn"
+      },
+      {
+        "given": "Gordon K.",
+        "family": "Smyth"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996,
+          9
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "3",
+    "page": "236-244",
+    "publisher": "Informa UK Limited",
+    "container-title": "Journal of Computational and Graphical Statistics"
+  },
+  {
+    "id": "r31302e313038302f30303033313330352e323031372e31333735393839",
+    "DOI": "10.1080/00031305.2017.1375989",
+    "title": "Data Organization in Spreadsheets",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Karl W.",
+        "family": "Broman"
+      },
+      {
+        "given": "Kara H.",
+        "family": "Woo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          1,
+          2
+        ]
+      ]
+    },
+    "volume": "72",
+    "issue": "1",
+    "page": "2-10",
+    "publisher": "Informa UK Limited",
+    "container-title": "The American Statistician"
+  },
+  {
+    "id": "r31302e313030322f62696d6a2e323030383130343235",
+    "DOI": "10.1002/bimj.200810425",
+    "title": "Simultaneous Inference in General Parametric Models",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Torsten",
+        "family": "Hothorn"
+      },
+      {
+        "given": "Frank",
+        "family": "Bretz"
+      },
+      {
+        "given": "Peter",
+        "family": "Westfall"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          6
+        ]
+      ]
+    },
+    "volume": "50",
+    "issue": "3",
+    "page": "346-363",
+    "publisher": "Wiley",
+    "container-title": "Biometrical Journal"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e7062696f2e31303032303137",
+    "DOI": "10.1371/journal.pbio.1002017",
+    "title": "Not Just a Theory—The Utility of Mathematical Models in Evolutionary Biology",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Maria R.",
+        "family": "Servedio"
+      },
+      {
+        "given": "Yaniv",
+        "family": "Brandvain"
+      },
+      {
+        "given": "Sumit",
+        "family": "Dhole"
+      },
+      {
+        "given": "Courtney L.",
+        "family": "Fitzpatrick"
+      },
+      {
+        "given": "Emma E.",
+        "family": "Goldberg"
+      },
+      {
+        "given": "Caitlin A.",
+        "family": "Stern"
+      },
+      {
+        "given": "Jeremy",
+        "family": "Van Cleve"
+      },
+      {
+        "given": "D. Justin",
+        "family": "Yeh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          12,
+          9
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "12",
+    "page": "e1002017",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303030343539",
+    "DOI": "10.1371/journal.pcbi.1000459",
+    "title": "Strong Inference for Systems Biology",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel A.",
+        "family": "Beard"
+      },
+      {
+        "given": "Martin J.",
+        "family": "Kushmerick"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          8,
+          28
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "8",
+    "page": "e1000459",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303037323739",
+    "DOI": "10.1371/journal.pcbi.1007279",
+    "title": "Perspective: Dimensions of the scientific method",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Eberhard O.",
+        "family": "Voit"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          9,
+          12
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "9",
+    "page": "e1007279",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303130373836",
+    "DOI": "10.1371/journal.pcbi.1010786",
+    "title": "Ten simple rules for defining a computational biology project",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "William Stafford",
+        "family": "Noble"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          5
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "1",
+    "page": "e1010786",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313131312f6a2e313434322d393939332e323030312e30313037302e70702e78",
+    "DOI": "10.1111/j.1442-9993.2001.01070.pp.x",
+    "title": "A new method for non‐parametric multivariate analysis of variance",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Marti J.",
+        "family": "Anderson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001,
+          2
+        ]
+      ]
+    },
+    "volume": "26",
+    "issue": "1",
+    "page": "32-46",
+    "publisher": "Wiley",
+    "container-title": "Austral Ecology"
+  },
+  {
+    "id": "r31302e313131312f6a2e313434322d393939332e313939332e746230303433382e78",
+    "DOI": "10.1111/j.1442-9993.1993.tb00438.x",
+    "title": "Non‐parametric multivariate analyses of changes in community structure",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "K. R.",
+        "family": "CLARKE"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1993,
+          3
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "1",
+    "page": "117-143",
+    "publisher": "Wiley",
+    "container-title": "Australian Journal of Ecology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30342e303137",
+    "DOI": "10.1016/j.jclinepi.2013.04.017",
+    "title": "Effective writing and publishing scientific papers, part VI: discussion",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      },
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          10
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "10",
+    "page": "1064",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e31302e303034",
+    "DOI": "10.1016/j.jclinepi.2013.10.004",
+    "title": "Effective writing and publishing scientific papers, part XI: submitting a paper",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      },
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          2
+        ]
+      ]
+    },
+    "volume": "67",
+    "issue": "2",
+    "page": "123",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30342e303136",
+    "DOI": "10.1016/j.jclinepi.2013.04.016",
+    "title": "Effective writing and publishing scientific papers, part VII: tables and figures",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      },
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          11
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "11",
+    "page": "1197",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30312e303032",
+    "DOI": "10.1016/j.jclinepi.2013.01.002",
+    "title": "Effective writing and publishing scientific papers—part I: how to get started",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      },
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          4
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "4",
+    "page": "397",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30392e303134",
+    "DOI": "10.1016/j.jclinepi.2013.09.014",
+    "title": "Effective writing and publishing scientific papers, part X: choice of journal",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      },
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          1
+        ]
+      ]
+    },
+    "volume": "67",
+    "issue": "1",
+    "page": "3",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30312e303035",
+    "DOI": "10.1016/j.jclinepi.2013.01.005",
+    "title": "Effective writing and publishing scientific papers, part II: title and abstract",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      },
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          6
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "6",
+    "page": "585",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30382e303036",
+    "DOI": "10.1016/j.jclinepi.2013.08.006",
+    "title": "Effective writing and publishing scientific papers, part IX: authorship",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      },
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          12
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "12",
+    "page": "1319",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e31302e303033",
+    "DOI": "10.1016/j.jclinepi.2013.10.003",
+    "title": "Effective writing and publishing scientific papers, part XII: responding to reviewers",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      },
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          3
+        ]
+      ]
+    },
+    "volume": "67",
+    "issue": "3",
+    "page": "243",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30362e303135",
+    "DOI": "10.1016/j.jclinepi.2013.06.015",
+    "title": "Effective writing and publishing scientific papers, part VIII: references",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      },
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          11
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "11",
+    "page": "1198",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30312e303033",
+    "DOI": "10.1016/j.jclinepi.2013.01.003",
+    "title": "Effective writing and publishing scientific papers, part IV: methods",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      },
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          8
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "8",
+    "page": "817",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30342e303033",
+    "DOI": "10.1016/j.jclinepi.2013.04.003",
+    "title": "Effective writing and publishing scientific papers, part V: results",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      },
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          9
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "9",
+    "page": "945",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a636c696e6570692e323031332e30312e303034",
+    "DOI": "10.1016/j.jclinepi.2013.01.004",
+    "title": "Effective writing and publishing scientific papers, part III: introduction",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jochen W.L.",
+        "family": "Cals"
+      },
+      {
+        "given": "Daniel",
+        "family": "Kotz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          7
+        ]
+      ]
+    },
+    "volume": "66",
+    "issue": "7",
+    "page": "702",
+    "publisher": "Elsevier BV",
+    "container-title": "Journal of Clinical Epidemiology"
+  },
+  {
+    "id": "r31302e313131312f323034312d323130782e3132373538",
+    "DOI": "10.1111/2041-210x.12758",
+    "title": "Will your paper be used in a meta‐analysis? Make the reach of your research broader and longer lasting",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Katharina",
+        "family": "Gerstner"
+      },
+      {
+        "given": "David",
+        "family": "Moreno‐Mateos"
+      },
+      {
+        "given": "Jessica",
+        "family": "Gurevitch"
+      },
+      {
+        "given": "Michael",
+        "family": "Beckmann"
+      },
+      {
+        "given": "Stephan",
+        "family": "Kambach"
+      },
+      {
+        "given": "Holly P.",
+        "family": "Jones"
+      },
+      {
+        "given": "Ralf",
+        "family": "Seppelt"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          25
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "6",
+    "page": "777-784",
+    "publisher": "Wiley",
+    "container-title": "Methods in Ecology and Evolution"
+  },
+  {
+    "id": "r31302e313033382f35303631353061",
+    "DOI": "10.1038/506150a",
+    "title": "Scientific method: Statistical errors",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Regina",
+        "family": "Nuzzo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          2,
+          12
+        ]
+      ]
+    },
+    "volume": "506",
+    "issue": "7487",
+    "page": "150-152",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Nature"
+  },
+  {
+    "id": "r31302e313031362f6a2e6a6873612e323031312e31322e303431",
+    "DOI": "10.1016/j.jhsa.2011.12.041",
+    "title": "Graphs, Tables, and Figures in Scientific Publications: The Good, the Bad, and How Not to Be the Latter",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Lauren E.",
+        "family": "Franzblau"
+      },
+      {
+        "given": "Kevin C.",
+        "family": "Chung"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          3
+        ]
+      ]
+    },
+    "volume": "37",
+    "issue": "3",
+    "page": "591-596",
+    "publisher": "Elsevier BV",
+    "container-title": "The Journal of Hand Surgery"
+  },
+  {
+    "id": "r31302e32353236302f65612e31322e32322e332e302e31323239",
+    "DOI": "10.25260/ea.12.22.3.0.1229",
+    "title": "El valor de tener muchas citas",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Alejandro G.",
+        "family": "Farji-Brener"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          12
+        ]
+      ]
+    },
+    "volume": "22",
+    "issue": "3",
+    "page": "215-220",
+    "publisher": "Asociacion Argentina de Ecologia",
+    "container-title": "Ecología Austral"
+  },
+  {
+    "id": "r31302e313033382f6e6d6574682e33323838",
+    "DOI": "10.1038/nmeth.3288",
+    "title": "The fickle P value generates irreproducible results",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Lewis G",
+        "family": "Halsey"
+      },
+      {
+        "given": "Douglas",
+        "family": "Curran-Everett"
+      },
+      {
+        "given": "Sarah L",
+        "family": "Vowler"
+      },
+      {
+        "given": "Gordon B",
+        "family": "Drummond"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          2,
+          26
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "3",
+    "page": "179-185",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Nature Methods"
+  },
+  {
+    "id": "r31302e313030372f7331313139322d3031312d303431322d7a",
+    "DOI": "10.1007/s11192-011-0412-z",
+    "title": "Article title type and its relation with the number of downloads and citations",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Hamid R.",
+        "family": "Jamali"
+      },
+      {
+        "given": "Mahsa",
+        "family": "Nikzad"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          5,
+          19
+        ]
+      ]
+    },
+    "volume": "88",
+    "issue": "2",
+    "page": "653-661",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Scientometrics"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303133353035",
+    "DOI": "10.1371/journal.pcbi.1013505",
+    "title": "How to write a scientific paper in fifteen steps",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "John M.",
+        "family": "Drake"
+      },
+      {
+        "given": "Barbara A.",
+        "family": "Han"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          24
+        ]
+      ]
+    },
+    "volume": "21",
+    "issue": "9",
+    "page": "e1013505",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
   }
 ]
