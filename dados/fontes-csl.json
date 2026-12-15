@@ -4956,5 +4956,29 @@
     "volume": "70",
     "issue": "5",
     "page": "1-21"
+  },
+  {
+    "id": "r31302e313131372f312e6a6d6d2e31312e322e303230313031",
+    "type": "article-journal",
+    "title": "How to write a good scientific paper: title, abstract, and keywords",
+    "author": [
+      {
+        "given": "Chris",
+        "family": "Mack"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.1117/1.jmm.11.2.020101",
+    "URL": "https://doi.org/10.1117/1.jmm.11.2.020101",
+    "container-title": "Journal of Micro/Nanolithography, MEMS, and MOEMS",
+    "volume": "11",
+    "issue": "2",
+    "page": "020101"
   }
 ]
