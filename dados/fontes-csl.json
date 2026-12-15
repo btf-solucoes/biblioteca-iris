@@ -4980,5 +4980,380 @@
     "volume": "11",
     "issue": "2",
     "page": "020101"
+  },
+  {
+    "id": "r31302e34383535302f61727869762e313430332e32383035",
+    "type": "manuscript",
+    "title": "The jsonlite Package: A Practical and Consistent Mapping Between JSON Data and R Objects",
+    "author": [
+      {
+        "family": "Ooms",
+        "given": "Jeroen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/1403.2805",
+    "genre": "Preprint",
+    "publisher": "arXiv",
+    "DOI": "10.48550/arxiv.1403.2805"
+  },
+  {
+    "id": "r31302e32313130352f6a6f73732e3030373734",
+    "type": "article-journal",
+    "title": "quanteda: An R package for the quantitative analysis of textual data",
+    "author": [
+      {
+        "family": "Benoit",
+        "given": "Kenneth"
+      },
+      {
+        "family": "Watanabe",
+        "given": "Kohei"
+      },
+      {
+        "family": "Wang",
+        "given": "Haiyan"
+      },
+      {
+        "family": "Nulty",
+        "given": "Paul"
+      },
+      {
+        "family": "Obeng",
+        "given": "Adam"
+      },
+      {
+        "family": "Müller",
+        "given": "Stefan"
+      },
+      {
+        "family": "Matsuo",
+        "given": "Akitaka"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "container-title": "Journal of Open Source Software",
+    "volume": "3",
+    "issue": "30",
+    "page": "774",
+    "DOI": "10.21105/joss.00774",
+    "URL": "https://doi.org/10.21105/joss.00774"
+  },
+  {
+    "id": "r31302e33323631342f726a2d323031342d303131",
+    "type": "article-journal",
+    "title": "The stringdist Package for Approximate String Matching",
+    "author": [
+      {
+        "family": "van der Loo",
+        "given": "M.P.J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "The R Journal",
+    "volume": "6",
+    "page": "111-122",
+    "URL": "https://journal.r-project.org/articles/RJ-2014-011/",
+    "DOI": "10.32614/rj-2014-011",
+    "issue": "1"
+  },
+  {
+    "id": "r31302e31383633372f6a73732e763130332e693032",
+    "type": "article-journal",
+    "title": "stringi: Fast and Portable Character String Processing in R",
+    "author": [
+      {
+        "family": "Gagolewski",
+        "given": "Marek"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Journal of Statistical Software",
+    "volume": "103",
+    "issue": "2",
+    "page": "1-59",
+    "DOI": "10.18637/jss.v103.i02",
+    "URL": "https://www.jstatsoft.org/article/view/v103i02"
+  },
+  {
+    "id": "r31302e32313130352f6a6f73732e3030303337",
+    "type": "article-journal",
+    "title": "tidytext: Text Mining and Analysis Using Tidy Data Principles in R",
+    "author": [
+      {
+        "family": "Silge",
+        "given": "Julia"
+      },
+      {
+        "family": "Robinson",
+        "given": "David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Journal of Open Source Software",
+    "publisher": "The Open Journal",
+    "volume": "1",
+    "issue": "3",
+    "DOI": "10.21105/joss.00037",
+    "URL": "https://doi.org/10.21105/joss.00037",
+    "page": "37"
+  },
+  {
+    "id": "r31302e313039332f62696f696e666f726d61746963732f627479363333",
+    "type": "article-journal",
+    "title": "ape 5.0: an environment for modern phylogenetics and evolutionary analyses in R",
+    "author": [
+      {
+        "family": "Paradis",
+        "given": "Emmanuel"
+      },
+      {
+        "family": "Schliep",
+        "given": "Klaus"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Bioinformatics",
+    "volume": "35",
+    "page": "526-528",
+    "DOI": "10.1093/bioinformatics/bty633",
+    "issue": "3",
+    "URL": "https://doi.org/10.1093/bioinformatics/bty633"
+  },
+  {
+    "id": "risbn9781544336473",
+    "type": "book",
+    "title": "An R Companion to Applied Regression",
+    "author": [
+      {
+        "family": "Fox",
+        "given": "John"
+      },
+      {
+        "family": "Weisberg",
+        "given": "Sanford"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "publisher": "SAGE",
+    "publisher-place": "Thousand Oaks, CA",
+    "edition": "3",
+    "URL": "https://au.sagepub.com/en-gb/anz/an-r-companion-to-applied-regression/book246125",
+    "ISBN": "978-1-5443-3647-3"
+  },
+  {
+    "id": "r31302e313030372f3937382d332d3331392d32343237372d34",
+    "type": "book",
+    "title": "ggplot2: Elegant Graphics for Data Analysis",
+    "author": [
+      {
+        "family": "Wickham",
+        "given": "Hadley"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "ISBN": "978-3-319-24277-4",
+    "URL": "https://link.springer.com/book/10.1007/978-3-319-24277-4",
+    "DOI": "10.1007/978-3-319-24277-4",
+    "edition": "2",
+    "publisher-place": "Cham"
+  },
+  {
+    "id": "r31302e313030372f3937382d302d3338372d32313730362d32",
+    "type": "book",
+    "title": "Modern Applied Statistics with S",
+    "author": [
+      {
+        "family": "Venables",
+        "given": "W. N."
+      },
+      {
+        "family": "Ripley",
+        "given": "B. D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "publisher-place": "New York",
+    "edition": "4",
+    "URL": "https://link.springer.com/book/10.1007/978-0-387-21706-2",
+    "DOI": "10.1007/978-0-387-21706-2",
+    "ISBN": "978-0-387-21706-2"
+  },
+  {
+    "id": "r31302e313139382f303136323134353034303030303030393830",
+    "type": "article-journal",
+    "title": "Stable and efficient multiple smoothing parameter estimation for generalized additive models",
+    "author": [
+      {
+        "given": "Simon N.",
+        "family": "Wood"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "99",
+    "issue": "467",
+    "page": "673-686",
+    "DOI": "10.1198/016214504000000980",
+    "URL": "https://doi.org/10.1198/016214504000000980"
+  },
+  {
+    "id": "r31302e313230312f39373831333135333730323739",
+    "type": "book",
+    "title": "Generalized Additive Models: An Introduction with R",
+    "author": [
+      {
+        "family": "Wood",
+        "given": "S. N."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "publisher": "Chapman and Hall/CRC",
+    "edition": "2",
+    "ISBN": "978-1-315-37027-9",
+    "URL": "https://www.routledge.com/Generalized-Additive-Models-An-Introduction-with-R-Second-Edition/Wood/p/book/9781315370279",
+    "DOI": "10.1201/9781315370279"
+  },
+  {
+    "id": "r31302e313131312f313436372d393836382e3030333734",
+    "type": "article-journal",
+    "title": "Thin Plate Regression Splines",
+    "author": [
+      {
+        "given": "Simon N.",
+        "family": "Wood"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "volume": "65",
+    "issue": "1",
+    "page": "95-114",
+    "DOI": "10.1111/1467-9868.00374",
+    "URL": "https://doi.org/10.1111/1467-9868.00374"
+  },
+  {
+    "id": "r31302e313039332f62696f6d65742f35382e332e343533",
+    "type": "article-journal",
+    "title": "The biplot graphic display of matrices with application to principal component analysis",
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "DOI": "10.1093/biomet/58.3.453",
+    "URL": "https://doi.org/10.1093/biomet/58.3.453",
+    "author": [
+      {
+        "given": "K. R.",
+        "family": "Gabriel"
+      }
+    ],
+    "container-title": "Biometrika",
+    "volume": "58",
+    "issue": "3",
+    "page": "453-467",
+    "publisher": "Oxford University Press (OUP)"
+  },
+  {
+    "id": "r31302e313030372f623938383335",
+    "type": "book",
+    "title": "Principal Component Analysis",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "DOI": "10.1007/b98835",
+    "URL": "https://doi.org/10.1007/b98835",
+    "author": [
+      {
+        "given": "I. T.",
+        "family": "Jolliffe"
+      }
+    ],
+    "edition": "2",
+    "container-title": "Springer Series in Statistics",
+    "publisher": "Springer",
+    "ISBN": "978-0-387-95442-4",
+    "publisher-place": "New York, NY"
   }
 ]

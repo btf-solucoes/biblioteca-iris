@@ -72,6 +72,39 @@ const videoNames = r => (r.video_pacotes || '').split(';').filter(Boolean);
 const videoPackageIds = r => (r.video_pacote_ids || '').split(';').filter(Boolean);
 const articleFormats = r => [r.artigo_html && 'html', r.artigo_pdf && 'pdf'].filter(Boolean);
 
+let carregamentoAcesso;
+function carregarAcesso(source) {
+  if (!carregamentoAcesso) {
+    carregamentoAcesso = new Promise(resolve => {
+      const script = document.createElement('script');
+      script.src = new URL('acesso-bibliografico.js', new URL(source, document.baseURI)).href;
+      script.onload = () => resolve(window.IRIS_ACESSO || {});
+      script.onerror = () => resolve({});
+      document.head.append(script);
+    });
+  }
+  return carregamentoAcesso;
+}
+
+const mensagensAcesso = {
+  aberto: 'Acesso aberto.',
+  gratuito: 'Texto integral gratuito. Licença aberta não confirmada.',
+  institucional: 'Acesso institucional identificado. A disponibilidade depende da instituição, da assinatura e do período de cobertura.',
+  restrito: 'O texto integral desta obra não está disponível gratuitamente na fonte indicada. O acesso poderá ser disponibilizado por meio de assinaturas institucionais, bibliotecas universitárias ou pelo Portal de Periódicos CAPES, conforme a instituição e a cobertura contratada.',
+  'nao-confirmado': 'A disponibilidade do texto integral ainda não foi confirmada.'
+};
+
+function linksAcesso(record, acesso) {
+  return [
+    ['Publicação original', acesso.original],
+    ['DOI', record.doi && 'https://doi.org/' + record.doi],
+    ['Texto integral', acesso.texto_integral],
+    ['Repositório institucional', acesso.repositorio],
+    ['Consultar acesso institucional', acesso.consulta_institucional],
+    ['Consultar Portal de Periódicos CAPES', acesso.consulta_capes]
+  ];
+}
+
 function videoUrl(record, kind) {
   if (!/^[\w-]{11}$/.test(record.video_id || '')) return '';
   const id = record.video_id;
@@ -215,7 +248,7 @@ const panel=node('div','catalog-panel');const input=node('input','form-control')
 const filters=node('div','catalog-filters');panel.append(filters);el.append(sectionCount,panel);
 const out=node('div','catalog-results');const count=node('p','catalog-count');count.setAttribute('aria-live','polite');el.append(count,out);
 function select(label,options){const wrap=node('label','catalog-filter',label);const s=node('select','form-select');for(const [v,t] of options){const o=node('option','',t);o.value=v;s.append(o)}wrap.append(s);filters.append(wrap);return s}
-try{const csv=await carregarCSVIris(el.dataset.source);const rows=parseCSV(csv.replace(/^\uFEFF/,'')).filter(r => r.tipo !== 'livros' || livroIntegral(r));const searchable = new Map(rows.map(r => [r, searchText(r)]));
+try{const [csv, acessos]=await Promise.all([carregarCSVIris(el.dataset.source),carregarAcesso(el.dataset.source)]);const rows=parseCSV(csv.replace(/^\uFEFF/,'')).filter(r => r.tipo !== 'livros' || livroIntegral(r) || acessos[r.id] || r.livro_acesso in mensagensAcesso);const searchable = new Map(rows.map(r => [r, searchText(r)]));
 const packageIndex = new Map(rows.filter(r=>r.tipo==='pacotes-r').map(r=>[r.id,r]));
 const videoIndex = new Map();
 for (const video of rows.filter(isVideo)) {
@@ -299,7 +332,12 @@ if (related?.length) {
   section.append(list);
   card.append(section);
 }
-const links=node('div','reference-links');const seen=new Set();for(const [label,url] of r.tipo === 'pacotes-r' ? packageLinks(r) : livroIntegral(r) ? linksLivro(r) : r.tipo === 'guias' ? guideLinks(r) : isVideo(r) ? [['Assistir no YouTube',r.url]]
+const acesso = acessos[r.id];
+if (acesso && Object.hasOwn(mensagensAcesso, acesso.tipo)) {
+  card.append(node('p','reference-description', [mensagensAcesso[acesso.tipo], acesso.versao, acesso.licenca,
+    acesso.instituicao, acesso.cobertura_capes].filter(Boolean).join(' ')));
+}
+const links=node('div','reference-links');const seen=new Set();for(const [label,url] of acesso ? linksAcesso(r, acesso) : r.tipo === 'pacotes-r' ? packageLinks(r) : livroIntegral(r) ? linksLivro(r) : r.tipo === 'guias' ? guideLinks(r) : isVideo(r) ? [['Assistir no YouTube',r.url]]
   : r.artigo_status === 'fonte-candidata' ? [['DOI',r.url],['PDF externo (fonte candidata)',r.texto_integral]] : r.artigo_status === 'restrito' ? [['Resumo (PubMed)',r.url],['DOI (acesso institucional pode ser necessário)','https://doi.org/'+r.doi]] : r.artigo_status === 'integral-confirmado' ? [['Ler artigo integral',r.artigo_html],['Acessar PDF',r.artigo_pdf],
   ['DOI',r.doi ? 'https://doi.org/'+r.doi : ''],['Correção editorial',r.artigo_correcao ? 'https://doi.org/'+r.artigo_correcao : '']] : [['Fonte original',r.url],['Texto integral',r.texto_integral],['DOI',r.doi?(/^https?:\/\//i.test(r.doi)?r.doi:'https://doi.org/'+r.doi.replace(/^doi:\s*/i,'')):'']]){try{const u=new URL(url);if(!['https:','http:'].includes(u.protocol)||u.username||u.password)continue;const key=u.href.replace(/\/$/,'');if(seen.has(key))continue;seen.add(key);const a=node('a','',label+' ↗');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';links.append(a)}catch{}}if(links.children.length)card.append(links);out.append(card)}}
 input.addEventListener('input',()=>{selectedPackage='';selectedVideo='';render()});for(const s of [type,area,year,order,sub,ecosystem,language,level,format,articleLanguage,journal,articleFormat,guideLanguage].filter(Boolean))s.addEventListener('change',render);clear.addEventListener('click',()=>{selectedPackage='';selectedVideo='';input.value='';if(!type.disabled)type.value='';if(!area.disabled)area.value='';year.value='';if(sub)sub.value='';if(ecosystem)ecosystem.value='';for(const filter of [language,level,format,articleLanguage,journal,articleFormat,guideLanguage].filter(Boolean))filter.value='';order.value=videosOnly?'package':packages?'title':'recent';render()});render();
