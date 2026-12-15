@@ -4688,5 +4688,89 @@
     "volume": "37",
     "issue": "4",
     "page": "262-267"
+  },
+  {
+    "id": "r31302e31383633372f6a73732e763131322e693031",
+    "type": "article-journal",
+    "title": "Parsimoniously Fitting Large Multivariate Random Effects in glmmTMB",
+    "author": [
+      {
+        "given": "Maeve",
+        "family": "McGillycuddy"
+      },
+      {
+        "given": "Gordana",
+        "family": "Popovic"
+      },
+      {
+        "given": "Benjamin M.",
+        "family": "Bolker"
+      },
+      {
+        "given": "David I.",
+        "family": "Warton"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "DOI": "10.18637/jss.v112.i01",
+    "URL": "https://doi.org/10.18637/jss.v112.i01",
+    "container-title": "Journal of Statistical Software",
+    "volume": "112",
+    "issue": "1",
+    "page": "1-19"
+  },
+  {
+    "id": "r31302e313130392f747663672e323032332e33333237313935",
+    "type": "article-journal",
+    "title": "ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics",
+    "author": [
+      {
+        "given": "Matthew",
+        "family": "Kay"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1109/tvcg.2023.3327195",
+    "URL": "https://doi.org/10.1109/tvcg.2023.3327195",
+    "container-title": "IEEE Transactions on Visualization and Computer Graphics",
+    "volume": "30",
+    "issue": "1",
+    "page": "414-424"
+  },
+  {
+    "id": "r31302e313337382f63686573742e30382d32343035",
+    "type": "article-journal",
+    "title": "On the Table: Form and Function",
+    "author": [
+      {
+        "given": "Cindy W.",
+        "family": "Hamilton"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "DOI": "10.1378/chest.08-2405",
+    "URL": "https://doi.org/10.1378/chest.08-2405",
+    "container-title": "Chest",
+    "volume": "135",
+    "issue": "4",
+    "page": "1087-1089"
   }
 ]
