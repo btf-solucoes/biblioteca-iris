@@ -3810,5 +3810,883 @@
     "page": "e1013505",
     "publisher": "Public Library of Science (PLoS)",
     "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313230312f39373831313338333539343434",
+    "type": "book",
+    "title": "R Markdown: The Definitive Guide",
+    "author": [
+      {
+        "family": "Xie",
+        "given": "Yihui"
+      },
+      {
+        "family": "Allaire",
+        "given": "J. J."
+      },
+      {
+        "family": "Grolemund",
+        "given": "Garrett"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "DOI": "10.1201/9781138359444",
+    "URL": "https://doi.org/10.1201/9781138359444",
+    "publisher": "Chapman and Hall/CRC"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303039383139",
+    "type": "article-journal",
+    "title": "Ten simple rules for initial data analysis",
+    "author": [
+      {
+        "family": "Baillie",
+        "given": "Mark"
+      },
+      {
+        "family": "le Cessie",
+        "given": "Saskia"
+      },
+      {
+        "family": "Schmidt",
+        "given": "Carsten Oliver"
+      },
+      {
+        "family": "Lusa",
+        "given": "Lara"
+      },
+      {
+        "family": "Huebner",
+        "given": "Marianne"
+      },
+      {
+        "literal": "for the Topic Group “Initial Data Analysis” of the STRATOS Initiative"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1371/journal.pcbi.1009819",
+    "URL": "https://doi.org/10.1371/journal.pcbi.1009819",
+    "container-title": "PLOS Computational Biology",
+    "volume": "18",
+    "issue": "2",
+    "page": "e1009819"
+  },
+  {
+    "id": "r31302e33323631342f726a2d323031372d303636",
+    "type": "article-journal",
+    "title": "glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling",
+    "author": [
+      {
+        "family": "Brooks",
+        "given": "Mollie E."
+      },
+      {
+        "family": "Kristensen",
+        "given": "Kasper"
+      },
+      {
+        "family": "Benthem",
+        "given": "Koen J. van"
+      },
+      {
+        "family": "Magnusson",
+        "given": "Arni"
+      },
+      {
+        "family": "Berg",
+        "given": "Casper W."
+      },
+      {
+        "family": "Nielsen",
+        "given": "Anders"
+      },
+      {
+        "family": "Skaug",
+        "given": "Hans J."
+      },
+      {
+        "family": "Mächler",
+        "given": "Martin"
+      },
+      {
+        "family": "Bolker",
+        "given": "Benjamin M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.32614/rj-2017-066",
+    "URL": "https://doi.org/10.32614/rj-2017-066",
+    "container-title": "The R Journal",
+    "volume": "9",
+    "issue": "2",
+    "page": "378-400"
+  },
+  {
+    "id": "r31302e313138362f313437312d323230322d31312d35",
+    "type": "article-journal",
+    "title": "The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?",
+    "author": [
+      {
+        "family": "Lazic",
+        "given": "Stanley E"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1186/1471-2202-11-5",
+    "URL": "https://doi.org/10.1186/1471-2202-11-5",
+    "container-title": "BMC Neuroscience",
+    "volume": "11",
+    "issue": "1",
+    "page": "5"
+  },
+  {
+    "id": "r31302e313532352f636f6c6c616272612e3333323637",
+    "type": "article-journal",
+    "title": "Sample Size Justification",
+    "author": [
+      {
+        "family": "Lakens",
+        "given": "Daniël"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1525/collabra.33267",
+    "URL": "https://doi.org/10.1525/collabra.33267",
+    "container-title": "Collabra: Psychology",
+    "volume": "8",
+    "issue": "1",
+    "page": "33267"
+  },
+  {
+    "id": "r31302e313138362f7331333639302d3031372d303138302d31",
+    "type": "article-journal",
+    "title": "Getting started with tables",
+    "author": [
+      {
+        "family": "Inskip",
+        "given": "Hazel"
+      },
+      {
+        "family": "Ntani",
+        "given": "Georgia"
+      },
+      {
+        "family": "Westbury",
+        "given": "Leo"
+      },
+      {
+        "family": "Di Gravio",
+        "given": "Chiara"
+      },
+      {
+        "family": "D’Angelo",
+        "given": "Stefania"
+      },
+      {
+        "family": "Parsons",
+        "given": "Camille"
+      },
+      {
+        "family": "Baird",
+        "given": "Janis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1186/s13690-017-0180-1",
+    "URL": "https://doi.org/10.1186/s13690-017-0180-1",
+    "container-title": "Archives of Public Health",
+    "volume": "75",
+    "issue": "1",
+    "page": "14"
+  },
+  {
+    "id": "r31302e31383633372f6a73732e763032352e693031",
+    "type": "article-journal",
+    "title": "FactoMineR : An R Package for Multivariate Analysis",
+    "author": [
+      {
+        "family": "Lê",
+        "given": "Sébastien"
+      },
+      {
+        "family": "Josse",
+        "given": "Julie"
+      },
+      {
+        "family": "Husson",
+        "given": "François"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.18637/jss.v025.i01",
+    "URL": "https://doi.org/10.18637/jss.v025.i01",
+    "container-title": "Journal of Statistical Software",
+    "volume": "25",
+    "issue": "1",
+    "page": "1-18"
+  },
+  {
+    "id": "r31302e313131312f6a2e313436372d393836382e323031302e30303734392e78",
+    "type": "article-journal",
+    "title": "Fast Stable Restricted Maximum Likelihood and Marginal Likelihood Estimation of Semiparametric Generalized Linear Models",
+    "author": [
+      {
+        "family": "Wood",
+        "given": "Simon N."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "DOI": "10.1111/j.1467-9868.2010.00749.x",
+    "URL": "https://doi.org/10.1111/j.1467-9868.2010.00749.x",
+    "container-title": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "volume": "73",
+    "issue": "1",
+    "page": "3-36"
+  },
+  {
+    "id": "r31302e313133362f626d6a2e6e3731",
+    "type": "article-journal",
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "author": [
+      {
+        "family": "Page",
+        "given": "Matthew J"
+      },
+      {
+        "family": "McKenzie",
+        "given": "Joanne E"
+      },
+      {
+        "family": "Bossuyt",
+        "given": "Patrick M"
+      },
+      {
+        "family": "Boutron",
+        "given": "Isabelle"
+      },
+      {
+        "family": "Hoffmann",
+        "given": "Tammy C"
+      },
+      {
+        "family": "Mulrow",
+        "given": "Cynthia D"
+      },
+      {
+        "family": "Shamseer",
+        "given": "Larissa"
+      },
+      {
+        "family": "Tetzlaff",
+        "given": "Jennifer M"
+      },
+      {
+        "family": "Akl",
+        "given": "Elie A"
+      },
+      {
+        "family": "Brennan",
+        "given": "Sue E"
+      },
+      {
+        "family": "Chou",
+        "given": "Roger"
+      },
+      {
+        "family": "Glanville",
+        "given": "Julie"
+      },
+      {
+        "family": "Grimshaw",
+        "given": "Jeremy M"
+      },
+      {
+        "family": "Hróbjartsson",
+        "given": "Asbjørn"
+      },
+      {
+        "family": "Lalu",
+        "given": "Manoj M"
+      },
+      {
+        "family": "Li",
+        "given": "Tianjing"
+      },
+      {
+        "family": "Loder",
+        "given": "Elizabeth W"
+      },
+      {
+        "family": "Mayo-Wilson",
+        "given": "Evan"
+      },
+      {
+        "family": "McDonald",
+        "given": "Steve"
+      },
+      {
+        "family": "McGuinness",
+        "given": "Luke A"
+      },
+      {
+        "family": "Stewart",
+        "given": "Lesley A"
+      },
+      {
+        "family": "Thomas",
+        "given": "James"
+      },
+      {
+        "family": "Tricco",
+        "given": "Andrea C"
+      },
+      {
+        "family": "Welch",
+        "given": "Vivian A"
+      },
+      {
+        "family": "Whiting",
+        "given": "Penny"
+      },
+      {
+        "family": "Moher",
+        "given": "David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.1136/bmj.n71",
+    "URL": "https://doi.org/10.1136/bmj.n71",
+    "container-title": "BMJ",
+    "volume": "372",
+    "page": "n71"
+  },
+  {
+    "id": "r31302e313039382f727369662e323031372e30323133",
+    "type": "article-journal",
+    "title": "The coefficient of determination R 2 and intra-class correlation coefficient from generalized linear mixed-effects models revisited and expanded",
+    "author": [
+      {
+        "family": "Nakagawa",
+        "given": "Shinichi"
+      },
+      {
+        "family": "Johnson",
+        "given": "Paul C. D."
+      },
+      {
+        "family": "Schielzeth",
+        "given": "Holger"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.1098/rsif.2017.0213",
+    "URL": "https://doi.org/10.1098/rsif.2017.0213",
+    "container-title": "Journal of The Royal Society Interface",
+    "volume": "14",
+    "issue": "134",
+    "page": "20170213"
+  },
+  {
+    "id": "r31302e313033382f73646174612e323031362e3138",
+    "type": "article-journal",
+    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "author": [
+      {
+        "family": "Wilkinson",
+        "given": "Mark D."
+      },
+      {
+        "family": "Dumontier",
+        "given": "Michel"
+      },
+      {
+        "family": "Aalbersberg",
+        "given": "IJsbrand Jan"
+      },
+      {
+        "family": "Appleton",
+        "given": "Gabrielle"
+      },
+      {
+        "family": "Axton",
+        "given": "Myles"
+      },
+      {
+        "family": "Baak",
+        "given": "Arie"
+      },
+      {
+        "family": "Blomberg",
+        "given": "Niklas"
+      },
+      {
+        "family": "Boiten",
+        "given": "Jan-Willem"
+      },
+      {
+        "family": "da Silva Santos",
+        "given": "Luiz Bonino"
+      },
+      {
+        "family": "Bourne",
+        "given": "Philip E."
+      },
+      {
+        "family": "Bouwman",
+        "given": "Jildau"
+      },
+      {
+        "family": "Brookes",
+        "given": "Anthony J."
+      },
+      {
+        "family": "Clark",
+        "given": "Tim"
+      },
+      {
+        "family": "Crosas",
+        "given": "Mercè"
+      },
+      {
+        "family": "Dillo",
+        "given": "Ingrid"
+      },
+      {
+        "family": "Dumon",
+        "given": "Olivier"
+      },
+      {
+        "family": "Edmunds",
+        "given": "Scott"
+      },
+      {
+        "family": "Evelo",
+        "given": "Chris T."
+      },
+      {
+        "family": "Finkers",
+        "given": "Richard"
+      },
+      {
+        "family": "Gonzalez-Beltran",
+        "given": "Alejandra"
+      },
+      {
+        "family": "Gray",
+        "given": "Alasdair J.G."
+      },
+      {
+        "family": "Groth",
+        "given": "Paul"
+      },
+      {
+        "family": "Goble",
+        "given": "Carole"
+      },
+      {
+        "family": "Grethe",
+        "given": "Jeffrey S."
+      },
+      {
+        "family": "Heringa",
+        "given": "Jaap"
+      },
+      {
+        "family": "’t Hoen",
+        "given": "Peter A.C"
+      },
+      {
+        "family": "Hooft",
+        "given": "Rob"
+      },
+      {
+        "family": "Kuhn",
+        "given": "Tobias"
+      },
+      {
+        "family": "Kok",
+        "given": "Ruben"
+      },
+      {
+        "family": "Kok",
+        "given": "Joost"
+      },
+      {
+        "family": "Lusher",
+        "given": "Scott J."
+      },
+      {
+        "family": "Martone",
+        "given": "Maryann E."
+      },
+      {
+        "family": "Mons",
+        "given": "Albert"
+      },
+      {
+        "family": "Packer",
+        "given": "Abel L."
+      },
+      {
+        "family": "Persson",
+        "given": "Bengt"
+      },
+      {
+        "family": "Rocca-Serra",
+        "given": "Philippe"
+      },
+      {
+        "family": "Roos",
+        "given": "Marco"
+      },
+      {
+        "family": "van Schaik",
+        "given": "Rene"
+      },
+      {
+        "family": "Sansone",
+        "given": "Susanna-Assunta"
+      },
+      {
+        "family": "Schultes",
+        "given": "Erik"
+      },
+      {
+        "family": "Sengstag",
+        "given": "Thierry"
+      },
+      {
+        "family": "Slater",
+        "given": "Ted"
+      },
+      {
+        "family": "Strawn",
+        "given": "George"
+      },
+      {
+        "family": "Swertz",
+        "given": "Morris A."
+      },
+      {
+        "family": "Thompson",
+        "given": "Mark"
+      },
+      {
+        "family": "van der Lei",
+        "given": "Johan"
+      },
+      {
+        "family": "van Mulligen",
+        "given": "Erik"
+      },
+      {
+        "family": "Velterop",
+        "given": "Jan"
+      },
+      {
+        "family": "Waagmeester",
+        "given": "Andra"
+      },
+      {
+        "family": "Wittenburg",
+        "given": "Peter"
+      },
+      {
+        "family": "Wolstencroft",
+        "given": "Katherine"
+      },
+      {
+        "family": "Zhao",
+        "given": "Jun"
+      },
+      {
+        "family": "Mons",
+        "given": "Barend"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1038/sdata.2016.18",
+    "URL": "https://doi.org/10.1038/sdata.2016.18",
+    "container-title": "Scientific Data",
+    "volume": "3",
+    "issue": "1",
+    "page": "160018"
+  },
+  {
+    "id": "r31302e313131312f6a2e313534312d303432302e323030352e30303434302e78",
+    "type": "article-journal",
+    "title": "Distance‐Based Tests for Homogeneity of Multivariate Dispersions",
+    "author": [
+      {
+        "family": "Anderson",
+        "given": "Marti J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.1111/j.1541-0420.2005.00440.x",
+    "URL": "https://doi.org/10.1111/j.1541-0420.2005.00440.x",
+    "container-title": "Biometrics",
+    "volume": "62",
+    "issue": "1",
+    "page": "245-253"
+  },
+  {
+    "id": "r31302e313337382f63686573742e30382d32363133",
+    "type": "article-journal",
+    "title": "The Proof of the Pudding: How to report results and write a good discussion",
+    "author": [
+      {
+        "family": "Foote",
+        "given": "MaryAnn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "DOI": "10.1378/chest.08-2613",
+    "URL": "https://doi.org/10.1378/chest.08-2613",
+    "container-title": "Chest",
+    "volume": "135",
+    "issue": "3",
+    "page": "866-868"
+  },
+  {
+    "id": "r31302e313337382f63686573742e3133302e362e31393335",
+    "type": "article-journal",
+    "title": "How to Make a Good First Impression: A proper introduction",
+    "author": [
+      {
+        "family": "Foote",
+        "given": "MaryAnn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "DOI": "10.1378/chest.130.6.1935",
+    "URL": "https://doi.org/10.1378/chest.130.6.1935",
+    "container-title": "Chest",
+    "volume": "130",
+    "issue": "6",
+    "page": "1935-1937"
+  },
+  {
+    "id": "r31302e313337382f63686573742e30392d31363135",
+    "type": "article-journal",
+    "title": "Backing Up Your Statements: How to perform literature searches to prove your points",
+    "author": [
+      {
+        "family": "Foote",
+        "given": "MaryAnn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "DOI": "10.1378/chest.09-1615",
+    "URL": "https://doi.org/10.1378/chest.09-1615",
+    "container-title": "Chest",
+    "volume": "136",
+    "issue": "5",
+    "page": "1432-1434"
+  },
+  {
+    "id": "r31302e313337382f63686573742e30372d32333832",
+    "type": "article-journal",
+    "title": "Materials and Methods: A recipe for success",
+    "author": [
+      {
+        "family": "Foote",
+        "given": "MaryAnn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "DOI": "10.1378/chest.07-2382",
+    "URL": "https://doi.org/10.1378/chest.07-2382",
+    "container-title": "Chest",
+    "volume": "133",
+    "issue": "1",
+    "page": "291-293"
+  },
+  {
+    "id": "r31302e313138362f7331323936372d3032302d30323539362d32",
+    "type": "article-journal",
+    "title": "A brief guide to the science and art of writing manuscripts in biomedicine",
+    "author": [
+      {
+        "family": "Forero",
+        "given": "Diego A."
+      },
+      {
+        "family": "Lopez-Leon",
+        "given": "Sandra"
+      },
+      {
+        "family": "Perry",
+        "given": "George"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "DOI": "10.1186/s12967-020-02596-2",
+    "URL": "https://doi.org/10.1186/s12967-020-02596-2",
+    "container-title": "Journal of Translational Medicine",
+    "volume": "18",
+    "issue": "1",
+    "page": "425"
+  },
+  {
+    "id": "r31302e313030372f7334303832382d3032322d30303136302d37",
+    "type": "article-journal",
+    "title": "Writing and publishing a scientific paper",
+    "author": [
+      {
+        "family": "Scholz",
+        "given": "Fritz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1007/s40828-022-00160-7",
+    "URL": "https://doi.org/10.1007/s40828-022-00160-7",
+    "container-title": "ChemTexts",
+    "volume": "8",
+    "issue": "1",
+    "page": "8"
+  },
+  {
+    "id": "r31302e313030372f7330303134322d3032342d30303638392d34",
+    "type": "article-journal",
+    "title": "Structuring a scientific publication—what authors should pay attention to",
+    "author": [
+      {
+        "family": "Herbst",
+        "given": "Elmar"
+      },
+      {
+        "family": "Kopf",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Günther",
+        "given": "Daniel"
+      },
+      {
+        "literal": "AGA Research Committee"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.1007/s00142-024-00689-4",
+    "URL": "https://doi.org/10.1007/s00142-024-00689-4",
+    "container-title": "Arthroskopie",
+    "volume": "37",
+    "issue": "4",
+    "page": "262-267"
   }
 ]
