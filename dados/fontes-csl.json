@@ -1,1 +1,727 @@
-[]
+[
+  {
+    "id": "r31302e313230312f39373831303033303937343731",
+    "DOI": "10.1201/9781003097471",
+    "title": "R Markdown Cookbook",
+    "type": "book",
+    "author": [
+      {
+        "given": "Yihui",
+        "family": "Xie"
+      },
+      {
+        "given": "Christophe",
+        "family": "Dervieux"
+      },
+      {
+        "given": "Emily",
+        "family": "Riederer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          9,
+          26
+        ]
+      ]
+    },
+    "publisher": "Chapman and Hall/CRC",
+    "edition": "1"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303033383333",
+    "DOI": "10.1371/journal.pcbi.1003833",
+    "title": "Ten Simple Rules for Better Figures",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Nicolas P.",
+        "family": "Rougier"
+      },
+      {
+        "given": "Michael",
+        "family": "Droettboom"
+      },
+      {
+        "given": "Philip E.",
+        "family": "Bourne"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          9,
+          11
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "9",
+    "page": "e1003833",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303034353235",
+    "DOI": "10.1371/journal.pcbi.1004525",
+    "title": "Ten Simple Rules for Creating a Good Data Management Plan",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "William K.",
+        "family": "Michener"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          10,
+          22
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "10",
+    "page": "e1004525",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303034393631",
+    "DOI": "10.1371/journal.pcbi.1004961",
+    "title": "Ten Simple Rules for Effective Statistical Practice",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Robert E.",
+        "family": "Kass"
+      },
+      {
+        "given": "Brian S.",
+        "family": "Caffo"
+      },
+      {
+        "given": "Marie",
+        "family": "Davidian"
+      },
+      {
+        "given": "Xiao-Li",
+        "family": "Meng"
+      },
+      {
+        "given": "Bin",
+        "family": "Yu"
+      },
+      {
+        "given": "Nancy",
+        "family": "Reid"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          6,
+          9
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "6",
+    "page": "e1004961",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303033323835",
+    "DOI": "10.1371/journal.pcbi.1003285",
+    "title": "Ten Simple Rules for Reproducible Computational Research",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Geir Kjetil",
+        "family": "Sandve"
+      },
+      {
+        "given": "Anton",
+        "family": "Nekrutenko"
+      },
+      {
+        "given": "James",
+        "family": "Taylor"
+      },
+      {
+        "given": "Eivind",
+        "family": "Hovig"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          10,
+          24
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "10",
+    "page": "e1003285",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303033343533",
+    "DOI": "10.1371/journal.pcbi.1003453",
+    "title": "Ten Simple Rules for Writing Research Papers",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Weixiong",
+        "family": "Zhang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          1,
+          30
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "1",
+    "page": "e1003453",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303033313439",
+    "DOI": "10.1371/journal.pcbi.1003149",
+    "title": "Ten Simple Rules for Writing a Literature Review",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Marco",
+        "family": "Pautasso"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          7,
+          18
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "7",
+    "page": "e1003149",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303033383538",
+    "DOI": "10.1371/journal.pcbi.1003858",
+    "title": "Ten Simple Rules for Writing a PLOS Ten Simple Rules Article",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Harriet",
+        "family": "Dashnow"
+      },
+      {
+        "given": "Andrew",
+        "family": "Lonsdale"
+      },
+      {
+        "given": "Philip E.",
+        "family": "Bourne"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          10,
+          23
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "10",
+    "page": "e1003858",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLoS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303036393232",
+    "DOI": "10.1371/journal.pcbi.1006922",
+    "title": "Ten simple rules for carrying out and writing meta-analyses",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Diego A.",
+        "family": "Forero"
+      },
+      {
+        "given": "Sandra",
+        "family": "Lopez-Leon"
+      },
+      {
+        "given": "Yeimy",
+        "family": "González-Giraldo"
+      },
+      {
+        "given": "Pantelis G.",
+        "family": "Bagos"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          5,
+          16
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "5",
+    "page": "e1006922",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303036353038",
+    "DOI": "10.1371/journal.pcbi.1006508",
+    "title": "Ten simple rules for collaboratively writing a multi-authored paper",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Marieke A.",
+        "family": "Frassl"
+      },
+      {
+        "given": "David P.",
+        "family": "Hamilton"
+      },
+      {
+        "given": "Blaize A.",
+        "family": "Denfeld"
+      },
+      {
+        "given": "Elvira",
+        "family": "de Eyto"
+      },
+      {
+        "given": "Stephanie E.",
+        "family": "Hampton"
+      },
+      {
+        "given": "Philipp S.",
+        "family": "Keller"
+      },
+      {
+        "given": "Sapna",
+        "family": "Sharma"
+      },
+      {
+        "given": "Abigail S. L.",
+        "family": "Lewis"
+      },
+      {
+        "given": "Gesa A.",
+        "family": "Weyhenmeyer"
+      },
+      {
+        "given": "Catherine M.",
+        "family": "O’Reilly"
+      },
+      {
+        "given": "Mary E.",
+        "family": "Lofton"
+      },
+      {
+        "given": "Núria",
+        "family": "Catalán"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          11,
+          15
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "11",
+    "page": "e1006508",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303133373739",
+    "DOI": "10.1371/journal.pcbi.1013779",
+    "title": "Ten simple rules for effective research data management",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Max J.",
+        "family": "Hassenstein"
+      },
+      {
+        "given": "Klaus",
+        "family": "Jung"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          8
+        ]
+      ]
+    },
+    "volume": "21",
+    "issue": "12",
+    "page": "e1013779",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303036303336",
+    "DOI": "10.1371/journal.pcbi.1006036",
+    "title": "Ten simple rules for responsible referencing",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Bart",
+        "family": "Penders"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          4,
+          12
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "4",
+    "page": "e1006036",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303035363139",
+    "DOI": "10.1371/journal.pcbi.1005619",
+    "title": "Ten simple rules for structuring papers",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Brett",
+        "family": "Mensh"
+      },
+      {
+        "given": "Konrad",
+        "family": "Kording"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          9,
+          28
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "9",
+    "page": "e1005619",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303130353731",
+    "DOI": "10.1371/journal.pcbi.1010571",
+    "title": "Ten simple rules for writing a Registered Report",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Emma L.",
+        "family": "Henderson"
+      },
+      {
+        "given": "Christopher D.",
+        "family": "Chambers"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          10,
+          27
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "10",
+    "page": "e1010571",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303038333930",
+    "DOI": "10.1371/journal.pcbi.1008390",
+    "title": "Ten simple rules for writing a paper about scientific software",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Joseph D.",
+        "family": "Romano"
+      },
+      {
+        "given": "Jason H.",
+        "family": "Moore"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          12
+        ]
+      ]
+    },
+    "volume": "16",
+    "issue": "11",
+    "page": "e1008390",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303035373330",
+    "DOI": "10.1371/journal.pcbi.1005730",
+    "title": "Ten simple rules for writing a response to reviewers",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "William Stafford",
+        "family": "Noble"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          10,
+          12
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "10",
+    "page": "e1005730",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303037303037",
+    "DOI": "10.1371/journal.pcbi.1007007",
+    "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Adam",
+        "family": "Rule"
+      },
+      {
+        "given": "Amanda",
+        "family": "Birmingham"
+      },
+      {
+        "given": "Cristal",
+        "family": "Zuniga"
+      },
+      {
+        "given": "Ilkay",
+        "family": "Altintas"
+      },
+      {
+        "given": "Shih-Cheng",
+        "family": "Huang"
+      },
+      {
+        "given": "Rob",
+        "family": "Knight"
+      },
+      {
+        "given": "Niema",
+        "family": "Moshiri"
+      },
+      {
+        "given": "Mai H.",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Sara Brin",
+        "family": "Rosenthal"
+      },
+      {
+        "given": "Fernando",
+        "family": "Pérez"
+      },
+      {
+        "given": "Peter W.",
+        "family": "Rose"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          7,
+          25
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "7",
+    "page": "e1007007",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e313337312f6a6f75726e616c2e706362692e31303039343831",
+    "DOI": "10.1371/journal.pcbi.1009481",
+    "title": "Ten simple rules on writing clean and reliable open-source scientific software",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Haley",
+        "family": "Hunter-Zinck"
+      },
+      {
+        "given": "Alexandre Fioravante",
+        "family": "de Siqueira"
+      },
+      {
+        "given": "Váleri N.",
+        "family": "Vásquez"
+      },
+      {
+        "given": "Richard",
+        "family": "Barnes"
+      },
+      {
+        "given": "Ciera C.",
+        "family": "Martinez"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          11,
+          11
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "11",
+    "page": "e1009481",
+    "publisher": "Public Library of Science (PLoS)",
+    "container-title": "PLOS Computational Biology"
+  },
+  {
+    "id": "r31302e32313130352f6a6f73732e3033313339",
+    "DOI": "10.21105/joss.03139",
+    "title": "performance: An R Package for Assessment, Comparison and Testing of Statistical Models",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Lüdecke"
+      },
+      {
+        "given": "Mattan",
+        "family": "Ben-Shachar"
+      },
+      {
+        "given": "Indrajeet",
+        "family": "Patil"
+      },
+      {
+        "given": "Philip",
+        "family": "Waggoner"
+      },
+      {
+        "given": "Dominique",
+        "family": "Makowski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          21
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "60",
+    "page": "3139",
+    "publisher": "The Open Journal",
+    "container-title": "Journal of Open Source Software"
+  },
+  {
+    "id": "r31302e32313130352f6a6f73732e3032383135",
+    "DOI": "10.21105/joss.02815",
+    "title": "effectsize: Estimation of Effect Size Indices and Standardized Parameters",
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Mattan",
+        "family": "Ben-Shachar"
+      },
+      {
+        "given": "Daniel",
+        "family": "Lüdecke"
+      },
+      {
+        "given": "Dominique",
+        "family": "Makowski"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          23
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "56",
+    "page": "2815",
+    "publisher": "The Open Journal",
+    "container-title": "Journal of Open Source Software"
+  }
+]
