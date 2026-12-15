@@ -4772,5 +4772,189 @@
     "volume": "135",
     "issue": "4",
     "page": "1087-1089"
+  },
+  {
+    "id": "r31302e33323631342f726a2d323032312d303438",
+    "type": "article-journal",
+    "title": "A Unifying Framework for Parallel and Distributed Processing in R using Futures",
+    "author": [
+      {
+        "given": "Henrik",
+        "family": "Bengtsson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "DOI": "10.32614/rj-2021-048",
+    "URL": "https://doi.org/10.32614/rj-2021-048",
+    "container-title": "The R Journal",
+    "volume": "13",
+    "issue": "2",
+    "page": "273-291"
+  },
+  {
+    "id": "r31302e313038302f30303033313330352e323031362e31313534313038",
+    "type": "article-journal",
+    "title": "The ASA Statement on p-Values: Context, Process, and Purpose",
+    "author": [
+      {
+        "given": "Ronald L.",
+        "family": "Wasserstein"
+      },
+      {
+        "given": "Nicole A.",
+        "family": "Lazar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.1080/00031305.2016.1154108",
+    "URL": "https://doi.org/10.1080/00031305.2016.1154108",
+    "container-title": "The American Statistician",
+    "volume": "70",
+    "issue": "2",
+    "page": "129-133"
+  },
+  {
+    "id": "r31302e31383633372f6a73732e763038322e693133",
+    "type": "article-journal",
+    "title": "lmerTest Package: Tests in Linear Mixed Effects Models",
+    "author": [
+      {
+        "given": "Alexandra",
+        "family": "Kuznetsova"
+      },
+      {
+        "given": "Per B.",
+        "family": "Brockhoff"
+      },
+      {
+        "given": "Rune H. B.",
+        "family": "Christensen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "DOI": "10.18637/jss.v082.i13",
+    "URL": "https://doi.org/10.18637/jss.v082.i13",
+    "container-title": "Journal of Statistical Software",
+    "volume": "82",
+    "issue": "13",
+    "page": "1-26"
+  },
+  {
+    "id": "r31302e31383633372f6a73732e763036372e693031",
+    "type": "article-journal",
+    "title": "Fitting Linear Mixed-Effects Models Using lme4",
+    "author": [
+      {
+        "given": "Douglas",
+        "family": "Bates"
+      },
+      {
+        "given": "Martin",
+        "family": "Mächler"
+      },
+      {
+        "given": "Ben",
+        "family": "Bolker"
+      },
+      {
+        "given": "Steve",
+        "family": "Walker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "DOI": "10.18637/jss.v067.i01",
+    "URL": "https://doi.org/10.18637/jss.v067.i01",
+    "container-title": "Journal of Statistical Software",
+    "volume": "67",
+    "issue": "1",
+    "page": "1-48"
+  },
+  {
+    "id": "r31302e31383633372f6a73732e763035392e693130",
+    "type": "article-journal",
+    "title": "Tidy Data",
+    "author": [
+      {
+        "given": "Hadley",
+        "family": "Wickham"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "DOI": "10.18637/jss.v059.i10",
+    "URL": "https://doi.org/10.18637/jss.v059.i10",
+    "container-title": "Journal of Statistical Software",
+    "volume": "59",
+    "issue": "10",
+    "page": "1-23"
+  },
+  {
+    "id": "r31302e31383633372f6a73732e763037302e693035",
+    "type": "article-journal",
+    "title": "TMB: Automatic Differentiation and Laplace Approximation",
+    "author": [
+      {
+        "given": "Kasper",
+        "family": "Kristensen"
+      },
+      {
+        "given": "Anders",
+        "family": "Nielsen"
+      },
+      {
+        "given": "Casper W.",
+        "family": "Berg"
+      },
+      {
+        "given": "Hans",
+        "family": "Skaug"
+      },
+      {
+        "given": "Bradley M.",
+        "family": "Bell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "DOI": "10.18637/jss.v070.i05",
+    "URL": "https://doi.org/10.18637/jss.v070.i05",
+    "container-title": "Journal of Statistical Software",
+    "volume": "70",
+    "issue": "5",
+    "page": "1-21"
   }
 ]
