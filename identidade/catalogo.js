@@ -30,7 +30,7 @@ function packageAuthors(credits) {
 
 function packageLinks(record) {
   const candidate = label => label + ' (candidato)';
-  const labels = {site: 'Site do pacote', repositorio: 'Repositório', cran: 'CRAN'};
+  const labels = {site: 'Site do pacote', repositorio: 'Repositório', cran: 'CRAN', documentacao: 'Documentação oficial do R'};
   const main = labels[record.fonte_tipo] || 'Fonte original';
   const list = (label, value) => (value || '').split(' | ').filter(Boolean)
     .map((url, index, urls) => [urls.length > 1 ? label + ' ' + (index + 1) : label, url]);
