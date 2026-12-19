@@ -7,6 +7,195 @@
     "text": "SUA ASSISTENTE CIENTÍFICABiblioteca Científica IrisUma biblioteca científica gratuita do Manual do Cientista.A ciência começa com uma pergunta.Aprenda ciência com livros, artigos e materiais de estudo sobre pesquisa científica, estatística, metodologia, análise de dados e R.Mais do que analisar dados, aprenda a pensar como um cientista.\n—Materiais disponíveisConsulta gratuita ao catálogo\nCatálogo de pacotes RExplore os pacotes e suas aplicações.Livros científicos e didáticosConsulte edições e condições de acesso.Videoaulas de RAprenda a utilizar os principais pacotes do R.Metodologia científicaHipóteses, delineamento e amostragem.Gestão de dadosOrganização, preparação e qualidade.Análises estatísticasConceitos, testes, modelos e multivariadas.Visualização de dadosExploração e gráficos científicos.Escrita científicaRedação e comunicação científica.Programação e ciência abertaR, transparência e reprodutibilidade.\nComece a aprenderCompreenda a ciência por trás das suas análises.Explore conceitos, exemplos e aplicações fundamentados na literatura científica.Clique e descubra os conteúdos gratuitos →\nEM BREVE | UMA NOVA EXPERIÊNCIA EM PESQUISAIris, sua assistente científica.Da pergunta científica à interpretação dos resultados. Uma plataforma desenvolvida para transformar sua experiência com a pesquisa, sem precisar programar.Método científicoAnálise de dadosAprendizagemQuer estar entre os primeiros a conhecer a Iris no lançamento?Conheça a Iris →"
   },
   {
+    "objectID": "pacotes/emmeans.html",
+    "href": "pacotes/emmeans.html",
+    "title": "Pacote emmeans no R: médias marginais estimadas e contrastes",
+    "section": "",
+    "text": "Catálogo de pacotes R\nEstima médias marginais e contrastes a partir de modelos ajustados.\nObtenha estimativas e contrastes de modelos ajustados. Considere a escala, as interações e a multiplicidade das comparações."
+  },
+  {
+    "objectID": "pacotes/emmeans.html#instalação-e-citação",
+    "href": "pacotes/emmeans.html#instalação-e-citação",
+    "title": "Pacote emmeans no R: médias marginais estimadas e contrastes",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"emmeans\")\ncitation(\"emmeans\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/emmeans.html#documentação-e-referências",
+    "href": "pacotes/emmeans.html#documentação-e-referências",
+    "title": "Pacote emmeans no R: médias marginais estimadas e contrastes",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/emmeans.html#continue-aprendendo",
+    "href": "pacotes/emmeans.html#continue-aprendendo",
+    "title": "Pacote emmeans no R: médias marginais estimadas e contrastes",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/vegan.html",
+    "href": "pacotes/vegan.html",
+    "title": "Pacote vegan no R: ecologia e análises multivariadas",
+    "section": "",
+    "text": "Catálogo de pacotes R\nAnalisa comunidades ecológicas, diversidade, ordenação e testes por permutação.\nExplore composição de comunidades, diversidade e ordenação. A escolha da distância e do método depende dos dados e do delineamento amostral."
+  },
+  {
+    "objectID": "pacotes/vegan.html#instalação-e-citação",
+    "href": "pacotes/vegan.html#instalação-e-citação",
+    "title": "Pacote vegan no R: ecologia e análises multivariadas",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"vegan\")\ncitation(\"vegan\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/vegan.html#documentação-e-referências",
+    "href": "pacotes/vegan.html#documentação-e-referências",
+    "title": "Pacote vegan no R: ecologia e análises multivariadas",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/vegan.html#continue-aprendendo",
+    "href": "pacotes/vegan.html#continue-aprendendo",
+    "title": "Pacote vegan no R: ecologia e análises multivariadas",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/mgcv.html",
+    "href": "pacotes/mgcv.html",
+    "title": "Pacote mgcv no R: modelos aditivos generalizados",
+    "section": "",
+    "text": "Catálogo de pacotes R\nAjusta modelos aditivos generalizados com estimação de suavização.\nModele relações não lineares por funções suaves penalizadas. Avalie a adequação da suavização e os pressupostos do modelo."
+  },
+  {
+    "objectID": "pacotes/mgcv.html#instalação-e-citação",
+    "href": "pacotes/mgcv.html#instalação-e-citação",
+    "title": "Pacote mgcv no R: modelos aditivos generalizados",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"mgcv\")\ncitation(\"mgcv\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/mgcv.html#documentação-e-referências",
+    "href": "pacotes/mgcv.html#documentação-e-referências",
+    "title": "Pacote mgcv no R: modelos aditivos generalizados",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/mgcv.html#continue-aprendendo",
+    "href": "pacotes/mgcv.html#continue-aprendendo",
+    "title": "Pacote mgcv no R: modelos aditivos generalizados",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/performance.html",
+    "href": "pacotes/performance.html",
+    "title": "Pacote performance no R: diagnóstico de modelos estatísticos",
+    "section": "",
+    "text": "Catálogo de pacotes R\nAvalia ajuste, desempenho e pressupostos de modelos estatísticos.\nAvalie pressupostos e qualidade do ajuste com diagnósticos adequados à classe do modelo. Nenhum indicador isolado garante validade científica."
+  },
+  {
+    "objectID": "pacotes/performance.html#instalação-e-citação",
+    "href": "pacotes/performance.html#instalação-e-citação",
+    "title": "Pacote performance no R: diagnóstico de modelos estatísticos",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"performance\")\ncitation(\"performance\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/performance.html#documentação-e-referências",
+    "href": "pacotes/performance.html#documentação-e-referências",
+    "title": "Pacote performance no R: diagnóstico de modelos estatísticos",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/performance.html#continue-aprendendo",
+    "href": "pacotes/performance.html#continue-aprendendo",
+    "title": "Pacote performance no R: diagnóstico de modelos estatísticos",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/dharma.html",
+    "href": "pacotes/dharma.html",
+    "title": "Pacote DHARMa no R: diagnóstico de resíduos simulados",
+    "section": "",
+    "text": "Catálogo de pacotes R\nAvalia resíduos simulados de modelos de regressão, incluindo modelos mistos.\nUtilize resíduos baseados em simulação para investigar desvios do modelo ajustado, respeitando a compatibilidade do modelo e as opções de simulação."
+  },
+  {
+    "objectID": "pacotes/dharma.html#instalação-e-citação",
+    "href": "pacotes/dharma.html#instalação-e-citação",
+    "title": "Pacote DHARMa no R: diagnóstico de resíduos simulados",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"DHARMa\")\ncitation(\"DHARMa\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/dharma.html#documentação-e-referências",
+    "href": "pacotes/dharma.html#documentação-e-referências",
+    "title": "Pacote DHARMa no R: diagnóstico de resíduos simulados",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/dharma.html#continue-aprendendo",
+    "href": "pacotes/dharma.html#continue-aprendendo",
+    "title": "Pacote DHARMa no R: diagnóstico de resíduos simulados",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/readxl.html",
+    "href": "pacotes/readxl.html",
+    "title": "Pacote readxl no R: importação de planilhas Excel",
+    "section": "",
+    "text": "Catálogo de pacotes R\nImporta planilhas Excel.\nImporte planilhas e confira tipos de colunas, valores ausentes e nomes de variáveis antes da análise."
+  },
+  {
+    "objectID": "pacotes/readxl.html#instalação-e-citação",
+    "href": "pacotes/readxl.html#instalação-e-citação",
+    "title": "Pacote readxl no R: importação de planilhas Excel",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"readxl\")\ncitation(\"readxl\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/readxl.html#documentação-e-referências",
+    "href": "pacotes/readxl.html#documentação-e-referências",
+    "title": "Pacote readxl no R: importação de planilhas Excel",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca\n\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/glmmtmb.html",
+    "href": "pacotes/glmmtmb.html",
+    "title": "Pacote glmmTMB no R: modelos lineares generalizados mistos",
+    "section": "",
+    "text": "Catálogo de pacotes R\nAjusta modelos lineares generalizados mistos com diferentes distribuições.\nAjuste modelos com efeitos aleatórios e diferentes distribuições, incluindo estruturas de dispersão e inflação de zeros quando justificadas."
+  },
+  {
+    "objectID": "pacotes/glmmtmb.html#instalação-e-citação",
+    "href": "pacotes/glmmtmb.html#instalação-e-citação",
+    "title": "Pacote glmmTMB no R: modelos lineares generalizados mistos",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"glmmTMB\")\ncitation(\"glmmTMB\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/glmmtmb.html#documentação-e-referências",
+    "href": "pacotes/glmmtmb.html#documentação-e-referências",
+    "title": "Pacote glmmTMB no R: modelos lineares generalizados mistos",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/glmmtmb.html#continue-aprendendo",
+    "href": "pacotes/glmmtmb.html#continue-aprendendo",
+    "title": "Pacote glmmTMB no R: modelos lineares generalizados mistos",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
     "objectID": "conheca-iris.html",
     "href": "conheca-iris.html",
     "title": "Iris | Análise estatística sem programação",
@@ -823,7 +1012,7 @@
     "href": "materiais/pacotes-r.html",
     "title": "Pacotes R",
     "section": "",
-    "text": "Consulte todos os pacotes R da biblioteca em ordem alfabética, independentemente da área do conhecimento. Pesquise pelo nome ou finalidade e use os filtros opcionais para explorar temas e ecossistemas.\nExplore as extensões do ggplot2: Galeria de extensões · Assistir à videoaula do Manual do Cientista.\nVoltar à biblioteca"
+    "text": "Consulte todos os pacotes R da biblioteca em ordem alfabética, independentemente da área do conhecimento. Pesquise pelo nome ou finalidade e use os filtros opcionais para explorar temas e ecossistemas.\nExplore as extensões do ggplot2: Galeria de extensões · Assistir à videoaula do Manual do Cientista.\nVoltar à biblioteca\nGuias individuais de pacotes Rggplot2 · dplyr · vegan · performance · lme4 · DHARMa · effectsize · mgcv · emmeans · FactoMineR · tidyr · readxl · sf · glmmTMB"
   },
   {
     "objectID": "criterios-editoriais.html",
@@ -1818,5 +2007,180 @@
     "title": "Sobre a biblioteca",
     "section": "",
     "text": "A plataforma Iris apoia a aprendizagem e a autonomia na pesquisa. A consulta ao catálogo da Biblioteca Científica Iris é gratuita. Cada ficha indica as condições de acesso à obra quando verificadas.\nA Biblioteca Científica Iris é uma iniciativa do Manual do Cientista, dedicada à educação científica e à autonomia de estudantes e pesquisadores. Nosso objetivo é facilitar a aprendizagem da ciência, desde a formulação de perguntas até a interpretação e comunicação de resultados, valorizando a ciência aberta e a reprodutibilidade. Reúne referências, livros, artigos, documentação de pacotes R e conteúdos educativos sobre metodologia científica, estatística, análise de dados e escrita científica.\nExplore gratuitamente o catálogo de referências e os conteúdos educativos.\nProduzido por Manual do Cientista.\nCritérios editoriais"
+  },
+  {
+    "objectID": "pacotes/effectsize.html",
+    "href": "pacotes/effectsize.html",
+    "title": "Pacote effectsize no R: magnitude do efeito",
+    "section": "",
+    "text": "Catálogo de pacotes R\nCalcula medidas de tamanho de efeito.\nQuantifique diferenças e associações em escalas originais ou padronizadas, interpretando a magnitude no contexto científico."
+  },
+  {
+    "objectID": "pacotes/effectsize.html#instalação-e-citação",
+    "href": "pacotes/effectsize.html#instalação-e-citação",
+    "title": "Pacote effectsize no R: magnitude do efeito",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"effectsize\")\ncitation(\"effectsize\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/effectsize.html#documentação-e-referências",
+    "href": "pacotes/effectsize.html#documentação-e-referências",
+    "title": "Pacote effectsize no R: magnitude do efeito",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/effectsize.html#continue-aprendendo",
+    "href": "pacotes/effectsize.html#continue-aprendendo",
+    "title": "Pacote effectsize no R: magnitude do efeito",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/factominer.html",
+    "href": "pacotes/factominer.html",
+    "title": "Pacote FactoMineR no R: análise multivariada e PCA",
+    "section": "",
+    "text": "Catálogo de pacotes R\nImplementa análises exploratórias multivariadas, incluindo PCA e análises de correspondência.\nExplore estruturas multivariadas com métodos como análise de componentes principais e análise de correspondência. A escala das variáveis influencia a interpretação."
+  },
+  {
+    "objectID": "pacotes/factominer.html#instalação-e-citação",
+    "href": "pacotes/factominer.html#instalação-e-citação",
+    "title": "Pacote FactoMineR no R: análise multivariada e PCA",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"FactoMineR\")\ncitation(\"FactoMineR\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/factominer.html#documentação-e-referências",
+    "href": "pacotes/factominer.html#documentação-e-referências",
+    "title": "Pacote FactoMineR no R: análise multivariada e PCA",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/factominer.html#continue-aprendendo",
+    "href": "pacotes/factominer.html#continue-aprendendo",
+    "title": "Pacote FactoMineR no R: análise multivariada e PCA",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/sf.html",
+    "href": "pacotes/sf.html",
+    "title": "Pacote sf no R: dados espaciais vetoriais",
+    "section": "",
+    "text": "Catálogo de pacotes R\nManipula dados espaciais vetoriais no padrão Simple Features.\nTrabalhe com geometrias e atributos espaciais. Confira o sistema de referência de coordenadas antes de operações espaciais."
+  },
+  {
+    "objectID": "pacotes/sf.html#instalação-e-citação",
+    "href": "pacotes/sf.html#instalação-e-citação",
+    "title": "Pacote sf no R: dados espaciais vetoriais",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"sf\")\ncitation(\"sf\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/sf.html#documentação-e-referências",
+    "href": "pacotes/sf.html#documentação-e-referências",
+    "title": "Pacote sf no R: dados espaciais vetoriais",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca\n\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/dplyr.html",
+    "href": "pacotes/dplyr.html",
+    "title": "Pacote dplyr no R: manipulação de dados",
+    "section": "",
+    "text": "Catálogo de pacotes R\nFiltra, transforma, agrega e combina tabelas de dados.\nOrganize tabelas, selecione variáveis, filtre observações e calcule resumos por grupos antes da análise estatística."
+  },
+  {
+    "objectID": "pacotes/dplyr.html#instalação-e-citação",
+    "href": "pacotes/dplyr.html#instalação-e-citação",
+    "title": "Pacote dplyr no R: manipulação de dados",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"dplyr\")\ncitation(\"dplyr\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/dplyr.html#documentação-e-referências",
+    "href": "pacotes/dplyr.html#documentação-e-referências",
+    "title": "Pacote dplyr no R: manipulação de dados",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca\n\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/tidyr.html",
+    "href": "pacotes/tidyr.html",
+    "title": "Pacote tidyr no R: organização de dados tabulares",
+    "section": "",
+    "text": "Catálogo de pacotes R\nOrganiza e reestrutura dados tabulares.\nReestruture tabelas entre formatos longo e largo e organize variáveis para facilitar análises reproduzíveis."
+  },
+  {
+    "objectID": "pacotes/tidyr.html#instalação-e-citação",
+    "href": "pacotes/tidyr.html#instalação-e-citação",
+    "title": "Pacote tidyr no R: organização de dados tabulares",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"tidyr\")\ncitation(\"tidyr\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/tidyr.html#documentação-e-referências",
+    "href": "pacotes/tidyr.html#documentação-e-referências",
+    "title": "Pacote tidyr no R: organização de dados tabulares",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca\n\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/ggplot2.html",
+    "href": "pacotes/ggplot2.html",
+    "title": "Pacote ggplot2 no R: visualização de dados e gráficos",
+    "section": "",
+    "text": "Catálogo de pacotes R\nConstrói gráficos por meio de uma gramática de camadas e mapeamentos estéticos.\nCrie gráficos por camadas, mapeando variáveis a eixos, cores e outras propriedades visuais. A escolha do gráfico depende da pergunta e do tipo de variável."
+  },
+  {
+    "objectID": "pacotes/ggplot2.html#instalação-e-citação",
+    "href": "pacotes/ggplot2.html#instalação-e-citação",
+    "title": "Pacote ggplot2 no R: visualização de dados e gráficos",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"ggplot2\")\ncitation(\"ggplot2\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/ggplot2.html#documentação-e-referências",
+    "href": "pacotes/ggplot2.html#documentação-e-referências",
+    "title": "Pacote ggplot2 no R: visualização de dados e gráficos",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/ggplot2.html#continue-aprendendo",
+    "href": "pacotes/ggplot2.html#continue-aprendendo",
+    "title": "Pacote ggplot2 no R: visualização de dados e gráficos",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
+  },
+  {
+    "objectID": "pacotes/lme4.html",
+    "href": "pacotes/lme4.html",
+    "title": "Pacote lme4 no R: modelos de efeitos mistos",
+    "section": "",
+    "text": "Catálogo de pacotes R\nAjusta modelos lineares e lineares generalizados de efeitos mistos.\nModele estruturas de agrupamento e dependência com efeitos fixos e aleatórios. A estrutura deve refletir o delineamento."
+  },
+  {
+    "objectID": "pacotes/lme4.html#instalação-e-citação",
+    "href": "pacotes/lme4.html#instalação-e-citação",
+    "title": "Pacote lme4 no R: modelos de efeitos mistos",
+    "section": "Instalação e citação",
+    "text": "Instalação e citação\ninstall.packages(\"lme4\")\ncitation(\"lme4\")\nUse a referência retornada pela versão instalada do pacote em seu trabalho."
+  },
+  {
+    "objectID": "pacotes/lme4.html#documentação-e-referências",
+    "href": "pacotes/lme4.html#documentação-e-referências",
+    "title": "Pacote lme4 no R: modelos de efeitos mistos",
+    "section": "Documentação e referências",
+    "text": "Documentação e referências\n\nPágina oficial no CRAN\nFicha e materiais no catálogo da biblioteca"
+  },
+  {
+    "objectID": "pacotes/lme4.html#continue-aprendendo",
+    "href": "pacotes/lme4.html#continue-aprendendo",
+    "title": "Pacote lme4 no R: modelos de efeitos mistos",
+    "section": "Continue aprendendo",
+    "text": "Continue aprendendo\nConteúdo educativo relacionado\nBiblioteca Científica Iris — Manual do Cientista."
   }
 ]

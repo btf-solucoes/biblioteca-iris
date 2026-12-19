@@ -4,6 +4,27 @@
     <loc>https://biblioteca.manualdocientista.com/</loc>
   </url>
   <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/emmeans.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/vegan.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/mgcv.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/performance.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/dharma.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/readxl.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/glmmtmb.html</loc>
+  </url>
+  <url>
     <loc>https://biblioteca.manualdocientista.com/conheca-iris.html</loc>
   </url>
   <url>
@@ -191,5 +212,26 @@
   </url>
   <url>
     <loc>https://biblioteca.manualdocientista.com/sobre.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/effectsize.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/factominer.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/sf.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/dplyr.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/tidyr.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/ggplot2.html</loc>
+  </url>
+  <url>
+    <loc>https://biblioteca.manualdocientista.com/pacotes/lme4.html</loc>
   </url>
 </urlset>
