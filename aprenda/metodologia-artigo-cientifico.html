@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Como escrever a metodologia de um artigo científico? | Iris</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../identidade/iris.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1b637a4abe116614800b1c0d1e4859b0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../identidade/styles.css">
+<!-- iris-seo:start -->
+<meta name="description" content="Organize o delineamento, a coleta e a análise dos dados com clareza e reprodutibilidade.">
+<link rel="canonical" href="https://btf-solucoes.github.io/biblioteca-iris/aprenda/metodologia-artigo-cientifico.html">
+<meta property="og:title" content="Como escrever a metodologia de um artigo científico? | Iris">
+<meta property="og:description" content="Organize o delineamento, a coleta e a análise dos dados com clareza e reprodutibilidade.">
+<meta property="og:url" content="https://btf-solucoes.github.io/biblioteca-iris/aprenda/metodologia-artigo-cientifico.html">
+<meta property="og:site_name" content="Biblioteca Científica Iris">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Biblioteca Científica Iris — A ciência começa com uma pergunta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Como escrever a metodologia de um artigo científico? | Iris">
+<meta name="twitter:description" content="Organize o delineamento, a coleta e a análise dos dados com clareza e reprodutibilidade.">
+<meta name="twitter:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta name="twitter:image:alt" content="Biblioteca Científica Iris">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization", "name": "Manual do Cientista", "url": "https://btf-solucoes.github.io/biblioteca-iris/"}, {"@type": "WebSite", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#website", "name": "Biblioteca Científica Iris", "url": "https://btf-solucoes.github.io/biblioteca-iris/", "inLanguage": "pt-BR", "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}}, {"@type": "Article", "@id": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/metodologia-artigo-cientifico.html#page", "url": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/metodologia-artigo-cientifico.html", "name": "Como escrever a metodologia de um artigo científico? | Iris", "description": "Organize o delineamento, a coleta e a análise dos dados com clareza e reprodutibilidade.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#website"}, "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}, "headline": "Como escrever a metodologia de um artigo científico?"}]}</script>
+<!-- iris-seo:end -->
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo light-content">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Iris</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../materiais/pacotes-r.html"> 
+<span class="menu-text">Pacotes R</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<header class="learn-header"><nav aria-label="Localização"><a href="../index.html">Início</a> / <a href="../aprenda.html">Comece a aprender</a></nav><div class="learn-kicker">ESCRITA CIENTÍFICA</div><h1>Como escrever a metodologia de um artigo científico?</h1><p>Manual do Cientista</p></header>
+<div class="learn-article">
+<p>Você já leu a metodologia de um artigo científico e, mesmo depois de terminar a leitura, não conseguiu compreender exatamente como a pesquisa foi realizada?</p>
+<p>Uma metodologia bem escrita permite compreender como o pesquisador transformou suas perguntas científicas em uma investigação. Mais do que descrever procedimentos, ela demonstra a coerência entre planejamento, obtenção dos dados e análise.</p>
+<section id="qual-é-a-função-da-metodologia" class="level2">
+<h2 class="anchored" data-anchor-id="qual-é-a-função-da-metodologia">1. Qual é a função da metodologia?</h2>
+<p>A metodologia permite avaliar a adequação dos procedimentos, compreender as decisões tomadas e, quando aplicável, reproduzir análises ou replicar a investigação com novos dados.</p>
+<section class="learn-diagram"><h3 class="anchored">Da pergunta à evidência</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Introdução</strong><p>O que queremos compreender e por quê?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Metodologia</strong><p>Como investigamos o problema?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Resultados</strong><p>Quais evidências encontramos?</p></div></section>
+</section>
+<section id="como-estruturar-a-metodologia" class="level2">
+<h2 class="anchored" data-anchor-id="como-estruturar-a-metodologia">2. Como estruturar a metodologia?</h2>
+<p>Mensh e Kording (2017) apresentam princípios gerais de organização lógica e coerência do manuscrito. Aplicamos esses princípios à metodologia, sem pressupor uma estrutura única para todas as pesquisas. Kotz e Cals (2013) são uma referência complementar específica sobre métodos em pesquisas quantitativas.</p>
+<section class="learn-diagram"><h3 class="anchored">Componentes fundamentais da metodologia</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Contextualização</strong><p>Onde, em quais condições e com o que a pesquisa foi realizada?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Delineamento</strong><p>Como a investigação foi organizada?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Obtenção dos dados</strong><p>Como as informações foram produzidas ou obtidas?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Processamento</strong><p>Como as informações foram preparadas?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Análise</strong><p>Como as perguntas foram investigadas?</p></div></section>
+<p>Esses componentes não são títulos obrigatórios. Adapte-os à natureza da pesquisa e às normas da revista.</p>
+<section id="o-método-ccc-na-metodologia" class="level3">
+<h3 class="anchored" data-anchor-id="o-método-ccc-na-metodologia">O método CCC na metodologia</h3>
+<section class="learn-diagram"><h3 class="anchored">Contexto, conteúdo e conclusão</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Contexto</strong><p>Apresente o procedimento e sua finalidade.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Conteúdo</strong><p>Descreva como foi realizado, com detalhes relevantes.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Conclusão</strong><p>Quando pertinente, explique como as informações foram utilizadas ou conecte ao próximo procedimento.</p></div></section>
+<p>A conclusão de um parágrafo metodológico não precisa apresentar interpretação dos resultados.</p>
+</section>
+</section>
+<section id="diferentes-pesquisas-diferentes-metodologias" class="level2">
+<h2 class="anchored" data-anchor-id="diferentes-pesquisas-diferentes-metodologias">3. Diferentes pesquisas, diferentes metodologias</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Área ou abordagem</th>
+<th>Possíveis componentes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ecologia</td>
+<td>Área, organismos, desenho amostral e coleta</td>
+</tr>
+<tr class="even">
+<td>Laboratório</td>
+<td>Materiais, condições experimentais, tratamentos e controles</td>
+</tr>
+<tr class="odd">
+<td>Saúde</td>
+<td>População, critérios de elegibilidade e procedimentos clínicos</td>
+</tr>
+<tr class="even">
+<td>Educação</td>
+<td>Contexto educacional, participantes, intervenções e avaliações</td>
+</tr>
+<tr class="odd">
+<td>Ciências sociais</td>
+<td>Participantes, entrevistas, questionários e análise qualitativa ou quantitativa</td>
+</tr>
+<tr class="even">
+<td>Computação</td>
+<td>Dados, algoritmos, ambiente computacional e protocolos de avaliação</td>
+</tr>
+<tr class="odd">
+<td>Engenharia</td>
+<td>Materiais, equipamentos, condições operacionais e ensaios</td>
+</tr>
+<tr class="even">
+<td>Revisão sistemática</td>
+<td>Protocolo, busca, elegibilidade, extração e síntese</td>
+</tr>
+</tbody>
+</table>
+<p>A área de estudo não é uma subseção obrigatória. O mesmo vale para desenho amostral e análises estatísticas: sua pertinência depende da investigação.</p>
+</section>
+<section id="contextualização-da-pesquisa" class="level2">
+<h2 class="anchored" data-anchor-id="contextualização-da-pesquisa">4. Contextualização da pesquisa</h2>
+<p>Apresente as informações necessárias para compreender o contexto geográfico, experimental, clínico, social, educacional ou computacional da investigação. Caracterize o modelo de estudo, os materiais ou a população quando pertinente, sem repetir toda a fundamentação teórica.</p>
+<section class="learn-diagram"><h3 class="anchored">Ecologia</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">O estudo foi realizado em riachos tropicais localizados em uma bacia hidrográfica no sudeste do Brasil.</span> <span style="background:#DCE9D5">A região apresenta sazonalidade climática, com períodos chuvoso e seco, e uma paisagem composta por áreas de vegetação nativa, pastagens e áreas urbanizadas.</span> <span style="background:#F4E3C3">Para reduzir a influência da sazonalidade sobre as comparações entre os riachos, as amostragens foram realizadas durante o período seco.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<section class="learn-diagram"><h3 class="anchored">Laboratório</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">O experimento foi conduzido em condições controladas para investigar a influência da temperatura sobre a atividade de uma enzima.</span> <span style="background:#DCE9D5">As reações utilizaram soluções com a mesma concentração de substrato e pH, submetidas a diferentes temperaturas. Volume e tempo de reação foram padronizados.</span> <span style="background:#F4E3C3">Essa padronização buscou reduzir a influência de outras condições experimentais.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<section class="learn-diagram"><h3 class="anchored">Educação</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">O estudo investigou estratégias de aprendizagem e desempenho acadêmico em estudantes do ensino médio.</span> <span style="background:#DCE9D5">Participaram estudantes do segundo ano de escolas públicas, com estrutura curricular equivalente. As avaliações ocorreram no mesmo período letivo.</span> <span style="background:#F4E3C3">A delimitação buscou reduzir diferenças relacionadas à etapa de formação escolar.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<section class="learn-diagram"><h3 class="anchored">Computação</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">O estudo comparou algoritmos de classificação.</span> <span style="background:#DCE9D5">Os algoritmos foram avaliados com os mesmos conjuntos de dados, pré-processamento e partições de treinamento e teste, sob configurações equivalentes de hardware e software.</span> <span style="background:#F4E3C3">A padronização permitiu uma comparação sob protocolo comum.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+</section>
+<section id="delineamento-da-pesquisa" class="level2">
+<h2 class="anchored" data-anchor-id="delineamento-da-pesquisa">5. Delineamento da pesquisa</h2>
+<p>O delineamento conecta as perguntas científicas aos procedimentos de investigação. Nos Cadernos de Ativação do Manual do Cientista, o desenho amostral é um dos seis pilares do planejamento científico.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tipo de investigação</th>
+<th>Informações relevantes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Observacional</td>
+<td>Seleção de unidades, amostragem e mensuração</td>
+</tr>
+<tr class="even">
+<td>Experimental</td>
+<td>Tratamentos, controles, aleatorização e replicação</td>
+</tr>
+<tr class="odd">
+<td>Qualitativa</td>
+<td>Seleção de participantes, contexto e produção de informações</td>
+</tr>
+<tr class="even">
+<td>Dados secundários</td>
+<td>Origem, abrangência, seleção e qualidade dos dados</td>
+</tr>
+<tr class="odd">
+<td>Computacional</td>
+<td>Cenários, simulações, parâmetros e avaliação</td>
+</tr>
+<tr class="even">
+<td>Revisão sistemática</td>
+<td>Protocolo, busca, seleção e síntese</td>
+</tr>
+</tbody>
+</table>
+<p>Essas categorias podem se sobrepor. Informe critérios de seleção, tamanho da amostra e sua justificativa, distribuição espacial ou temporal e esforço, quando aplicáveis.</p>
+</section>
+<section id="unidades-amostrais-experimentais-e-de-análise" class="level2">
+<h2 class="anchored" data-anchor-id="unidades-amostrais-experimentais-e-de-análise">6. Unidades amostrais, experimentais e de análise</h2>
+<p>A unidade amostral é a entidade selecionada para observação; a unidade experimental é a entidade à qual um tratamento é atribuído independentemente; a unidade de análise é aquela representada na análise. Elas podem coincidir ou não.</p>
+<section class="learn-diagram"><h3 class="anchored">Exemplo: riachos tropicais</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>30 riachos</strong><p>Unidades amostrais na escala da investigação.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>5 subamostras por riacho</strong><p>150 subamostras ao todo.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>30 unidades de análise</strong><p>Após reunir as subamostras por riacho; a independência espacial ainda deve ser avaliada.</p></div></section>
+<p>Em laboratório, várias leituras do mesmo recipiente não equivalem necessariamente a réplicas experimentais independentes. Na educação, estudantes da mesma turma podem apresentar dependência. Confundir essas estruturas pode gerar pseudorreplicação.</p>
+<section class="learn-diagram"><h3 class="anchored">Desenho amostral</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Adotamos um delineamento observacional, utilizando os riachos como unidades amostrais.</span> <span style="background:#DCE9D5">Selecionamos 30 riachos representando diferentes condições ambientais. Em cada riacho, delimitamos um trecho de 100 metros e coletamos cinco subamostras de macroinvertebrados, padronizando o esforço amostral.</span> <span style="background:#F4E3C3">As cinco subamostras foram reunidas para representar cada riacho, totalizando 30 unidades amostrais.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<p>Leia também <a href="independencia-amostral.html">O que é independência amostral?</a>.</p>
+</section>
+<section id="variáveis-teóricas-e-operacionais" class="level2">
+<h2 class="anchored" data-anchor-id="variáveis-teóricas-e-operacionais">7. Variáveis teóricas e operacionais</h2>
+<p>Nos Cadernos de Ativação, distinguimos os conceitos teóricos das formas utilizadas para representá-los nos dados.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Área</th>
+<th>Conceito teórico</th>
+<th>Possível representação operacional</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ecologia</td>
+<td>Biodiversidade</td>
+<td>Riqueza de espécies</td>
+</tr>
+<tr class="even">
+<td>Educação</td>
+<td>Aprendizagem</td>
+<td>Desempenho em avaliação</td>
+</tr>
+<tr class="odd">
+<td>Psicologia</td>
+<td>Ansiedade</td>
+<td>Escore de escala validada</td>
+</tr>
+<tr class="even">
+<td>Saúde</td>
+<td>Qualidade de vida</td>
+<td>Escore de questionário validado</td>
+</tr>
+<tr class="odd">
+<td>Economia</td>
+<td>Condição socioeconômica</td>
+<td>Renda familiar</td>
+</tr>
+<tr class="even">
+<td>Bioquímica</td>
+<td>Atividade enzimática</td>
+<td>Produto formado por unidade de tempo</td>
+</tr>
+<tr class="odd">
+<td>Engenharia</td>
+<td>Resistência mecânica</td>
+<td>Tensão máxima (MPa)</td>
+</tr>
+<tr class="even">
+<td>Computação</td>
+<td>Desempenho preditivo</td>
+<td>F1-score em dados de teste</td>
+</tr>
+</tbody>
+</table>
+<p>Uma representação operacional não contempla necessariamente todas as dimensões do conceito. A escolha depende da pergunta científica.</p>
+</section>
+<section id="obtenção-dos-dados" class="level2">
+<h2 class="anchored" data-anchor-id="obtenção-dos-dados">8. Obtenção dos dados</h2>
+<p>Descreva o que foi obtido, como, com quais instrumentos, em quais condições, quando e com qual esforço. Informe protocolos, calibração, critérios e adaptações quando pertinentes.</p>
+<p>Dados podem ser coletados em campo, produzidos em laboratório, obtidos por entrevistas, extraídos de registros ou gerados por simulações.</p>
+<section class="learn-diagram"><h3 class="anchored">Coleta de macroinvertebrados</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Para caracterizar as comunidades, amostramos o substrato bentônico.</span> <span style="background:#DCE9D5">Em cada trecho, coletamos cinco subamostras com amostrador Surber de 0,09 m² e malha de 250 µm, totalizando 0,45 m² por riacho. O material foi preservado em etanol a 80%. Em laboratório, os organismos foram separados, identificados até família e contabilizados.</span> <span style="background:#F4E3C3">As abundâncias das cinco subamostras foram somadas por riacho.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<section class="learn-diagram"><h3 class="anchored">Mensuração ambiental</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Mensuramos as condições físico-químicas durante a coleta dos macroinvertebrados.</span> <span style="background:#DCE9D5">Oxigênio dissolvido (mg/L), temperatura (°C) e pH foram mensurados com sonda multiparamétrica calibrada, em três pontos por trecho, antes da movimentação do substrato.</span> <span style="background:#F4E3C3">A média das três mensurações representou cada variável por riacho.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+</section>
+<section id="organização-e-processamento-dos-dados" class="level2">
+<h2 class="anchored" data-anchor-id="organização-e-processamento-dos-dados">9. Organização e processamento dos dados</h2>
+<section class="learn-diagram"><h3 class="anchored">Dos dados brutos à análise</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Dados brutos</strong><p>Registros originais.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Validação</strong><p>Conferência de identificadores, unidades e consistência.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Processamento</strong><p>Tratamento documentado de dados ausentes, exclusões e transformações.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Organização</strong><p>Matrizes, variáveis derivadas ou corpus de análise.</p></div></section>
+<p>Em pesquisas qualitativas, descreva também transcrição, anonimização e preparação do material, quando aplicáveis.</p>
+<section class="learn-diagram"><h3 class="anchored">Processamento dos dados ecológicos</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Organizamos os dados em duas matrizes.</span> <span style="background:#DCE9D5">A matriz ambiental continha as variáveis mensuradas e a biológica, as abundâncias dos táxons. Conferimos os identificadores, registros duplicados, inconsistências taxonômicas e valores ausentes.</span> <span style="background:#F4E3C3">As matrizes foram alinhadas pelos identificadores dos riachos.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<p>Exemplo de matriz ambiental (valores fictícios):</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Riacho</th>
+<th style="text-align: right;">Oxigênio (mg/L)</th>
+<th style="text-align: right;">Temperatura (°C)</th>
+<th style="text-align: right;">pH</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R01</td>
+<td style="text-align: right;">7,2</td>
+<td style="text-align: right;">22,4</td>
+<td style="text-align: right;">6,8</td>
+</tr>
+<tr class="even">
+<td>R02</td>
+<td style="text-align: right;">4,1</td>
+<td style="text-align: right;">25,1</td>
+<td style="text-align: right;">6,5</td>
+</tr>
+<tr class="odd">
+<td>R03</td>
+<td style="text-align: right;">8,3</td>
+<td style="text-align: right;">21,2</td>
+<td style="text-align: right;">7,1</td>
+</tr>
+</tbody>
+</table>
+<p>Exemplo de matriz biológica:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Riacho</th>
+<th style="text-align: right;">Táxon A</th>
+<th style="text-align: right;">Táxon B</th>
+<th style="text-align: right;">Táxon C</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R01</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>R02</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="odd">
+<td>R03</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p>Os identificadores permitem integrar as informações das mesmas unidades.</p>
+</section>
+<section id="análise-dos-dados" class="level2">
+<h2 class="anchored" data-anchor-id="análise-dos-dados">10. Análise dos dados</h2>
+<p>A análise deve responder às perguntas científicas. Em estudos quantitativos, descreva métodos, respostas, variáveis explicativas, especificações, diagnósticos e critérios de interpretação. Em estudos qualitativos, descreva a abordagem interpretativa, codificação, construção de categorias e procedimentos de rigor pertinentes. Em métodos mistos, explique como as evidências foram integradas.</p>
+<section class="learn-diagram"><h3 class="anchored">Do planejamento à análise</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Pergunta</strong><p>O que queremos compreender?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Hipótese e predição, quando pertinentes</strong><p>Qual explicação e padrão esperamos?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Delineamento</strong><p>Como obteremos as informações?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Análise</strong><p>Como avaliaremos as evidências?</p></div></section>
+<section id="retomando-o-exemplo-da-introdução" class="level3">
+<h3 class="anchored" data-anchor-id="retomando-o-exemplo-da-introdução">Retomando o exemplo da introdução</h3>
+<p>Hipótese: a disponibilidade de oxigênio atua como filtro ambiental na estruturação das comunidades de macroinvertebrados.</p>
+<section class="learn-diagram"><h3 class="anchored">Predição 1</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Predição</strong><p>A composição estará associada ao oxigênio, considerando outras características ambientais.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Dados</strong><p>Matriz de abundâncias e variáveis ambientais.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Método proposto</strong><p>db-RDA.</p></div></section>
+<section class="learn-diagram"><h3 class="anchored">Descrição da primeira análise</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Para avaliar a primeira predição, propusemos uma análise de redundância baseada em distâncias (db-RDA).</span> <span style="background:#DCE9D5">Utilizaríamos a matriz de abundâncias transformada pela raiz quadrada e a dissimilaridade de Bray-Curtis. Oxigênio seria a variável de interesse, com temperatura e pH como covariáveis. Avaliaríamos colinearidade e a associação parcial por 9.999 permutações, respeitando a estrutura de permutabilidade.</span> <span style="background:#F4E3C3">Interpretaríamos a variação explicada e as evidências do teste de permutação.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<section class="learn-diagram"><h3 class="anchored">Predição 2</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Predição</strong><p>Maior oxigênio estará associado a maior abundância relativa de organismos sensíveis.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Dados</strong><p>Contagens de organismos sensíveis e demais organismos classificados.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Método proposto</strong><p>GLM binomial, com avaliação da adequação.</p></div></section>
+<section class="learn-diagram"><h3 class="anchored">Descrição da segunda análise</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Para avaliar a segunda predição, investigaríamos a associação entre oxigênio e proporção de organismos sensíveis.</span> <span style="background:#DCE9D5">Os táxons seriam classificados com critérios fundamentados na literatura. Propusemos um GLM binomial com ligação logit, utilizando as contagens de organismos sensíveis e demais organismos classificados, com temperatura e pH como covariáveis. Avaliaríamos resíduos e sobredispersão, considerando a beta-binomial se necessário.</span> <span style="background:#F4E3C3">Interpretaríamos a direção e magnitude da associação e os intervalos de confiança.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<p>A abundância relativa é calculada dividindo a contagem de organismos sensíveis pelo total de organismos classificados e multiplicando por 100. Por exemplo, 30 de 100 organismos correspondem a 30%. Informe como foram tratados organismos sem classificação e denominadores nulos.</p>
+<p>Em um estudo observacional, associações não demonstram isoladamente causalidade. Os métodos acima são propostas didáticas, não análises efetivamente executadas.</p>
+</section>
+</section>
+<section id="aspectos-éticos-e-legais" class="level2">
+<h2 class="anchored" data-anchor-id="aspectos-éticos-e-legais">11. Aspectos éticos e legais</h2>
+<p>Informe aprovações éticas, consentimento, autorizações de coleta, proteção de dados e licenças quando aplicáveis. Pesquisas com pessoas, animais, dados pessoais ou materiais protegidos podem exigir procedimentos específicos. Não invente números de aprovação nem presuma que toda pesquisa exige a mesma autorização.</p>
+</section>
+<section id="reprodutibilidade-científica" class="level2">
+<h2 class="anchored" data-anchor-id="reprodutibilidade-científica">12. Reprodutibilidade científica</h2>
+<section class="learn-diagram"><h3 class="anchored">Documentando a investigação</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Dados e materiais</strong><p>Dados, instrumentos, protocolos e descrição das variáveis.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Scripts e ambiente</strong><p>Código, versões, parâmetros e sementes aleatórias quando relevantes.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Documentação</strong><p>Decisões, restrições de acesso e instruções de reprodução.</p></div></section>
+<p>Disponibilize materiais quando possível, respeitando ética, privacidade e direitos de terceiros. Quando houver restrições, explique-as. Em pesquisas qualitativas, transparência não implica necessariamente divulgar entrevistas identificáveis.</p>
+</section>
+<section id="exemplo-completo-de-uma-metodologia" class="level2">
+<h2 class="anchored" data-anchor-id="exemplo-completo-de-uma-metodologia">13. Exemplo completo de uma metodologia</h2>
+<p>O exemplo fictício mantém a continuidade dos textos anteriores sobre macroinvertebrados em 30 riachos tropicais. Os procedimentos de coleta são ilustrativos e as análises representam planejamento, não resultados reais.</p>
+<section class="learn-diagram"><h3 class="anchored">Material e métodos</h3><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Área de estudo</strong><p>O estudo foi realizado em riachos tropicais localizados em uma bacia hidrográfica no sudeste do Brasil. A região apresenta sazonalidade climática, com períodos chuvoso e seco, e uma paisagem composta por áreas de vegetação nativa, pastagens e áreas urbanizadas. Para reduzir a influência da sazonalidade sobre as comparações entre os riachos, as amostragens foram realizadas durante o período seco.</p></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Desenho amostral</strong><p>Adotamos um delineamento observacional, utilizando os riachos como unidades amostrais. Selecionamos 30 riachos representando diferentes condições ambientais. Em cada riacho, delimitamos um trecho de 100 metros e coletamos cinco subamostras de macroinvertebrados, padronizando o esforço amostral. As cinco subamostras foram reunidas para representar cada riacho, totalizando 30 unidades amostrais.</p></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Coleta de macroinvertebrados</strong><p>Para caracterizar as comunidades, amostramos o substrato bentônico. Em cada trecho, coletamos cinco subamostras com amostrador Surber de 0,09 m² e malha de 250 µm, totalizando 0,45 m² por riacho. O material foi preservado em etanol a 80%. Em laboratório, os organismos foram separados, identificados até família e contabilizados. As abundâncias das cinco subamostras foram somadas por riacho.</p></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Mensuração ambiental</strong><p>Mensuramos as condições físico-químicas durante a coleta dos macroinvertebrados. Oxigênio dissolvido (mg/L), temperatura (°C) e pH foram mensurados com sonda multiparamétrica calibrada, em três pontos por trecho, antes da movimentação do substrato. A média das três mensurações representou cada variável por riacho.</p></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Organização dos dados</strong><p>Organizamos os dados em duas matrizes. A matriz ambiental continha as variáveis mensuradas e a biológica, as abundâncias dos táxons. Conferimos os identificadores, registros duplicados, inconsistências taxonômicas e valores ausentes. As matrizes foram alinhadas pelos identificadores dos riachos.</p></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Análises estatísticas — primeira predição</strong><p>Para avaliar a primeira predição, propusemos uma análise de redundância baseada em distâncias (db-RDA). Utilizaríamos a matriz de abundâncias transformada pela raiz quadrada e a dissimilaridade de Bray-Curtis. Oxigênio seria a variável de interesse, com temperatura e pH como covariáveis. Avaliaríamos colinearidade e a associação parcial por 9.999 permutações, respeitando a estrutura de permutabilidade. Interpretaríamos a variação explicada e as evidências do teste de permutação.</p></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Análises estatísticas — segunda predição</strong><p>Para avaliar a segunda predição, investigaríamos a associação entre oxigênio e proporção de organismos sensíveis. Os táxons seriam classificados com critérios fundamentados na literatura. Propusemos um GLM binomial com ligação logit, utilizando as contagens de organismos sensíveis e demais organismos classificados, com temperatura e pH como covariáveis. Avaliaríamos resíduos e sobredispersão, considerando a beta-binomial se necessário. Interpretaríamos a direção e magnitude da associação e os intervalos de confiança.</p></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Ambiente computacional</strong><p>As análises seriam realizadas em R, utilizando vegan para db-RDA e funções e pacotes adequados aos modelos e diagnósticos. Versões, configurações e scripts seriam registrados.</p></div></section>
+<p>Em um artigo real, informe coordenadas, datas, critérios de seleção, justificativa amostral, protocolos, chaves taxonômicas, critérios de sensibilidade, autorizações, tratamento efetivo de inconsistências e versões de software. Descreva no passado os procedimentos realmente executados e registre as decisões analíticas finais.</p>
+</section>
+<section id="metodologia-versus-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="metodologia-versus-resultados">14. Metodologia versus resultados</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Metodologia</th>
+<th>Resultados</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Como os dados foram obtidos</td>
+<td>Quais dados foram obtidos</td>
+</tr>
+<tr class="even">
+<td>Como as variáveis foram mensuradas</td>
+<td>Quais padrões foram observados</td>
+</tr>
+<tr class="odd">
+<td>Como as análises foram conduzidas</td>
+<td>Quais estimativas e evidências foram encontradas</td>
+</tr>
+<tr class="even">
+<td>Como a adequação foi avaliada</td>
+<td>Quais diagnósticos foram observados</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="erros-comuns" class="level2">
+<h2 class="anchored" data-anchor-id="erros-comuns">15. Erros comuns</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evite</th>
+<th>Procure fazer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Usar uma estrutura rígida para toda pesquisa</td>
+<td>Adaptar a organização à investigação</td>
+</tr>
+<tr class="even">
+<td>Omitir unidades e critérios de seleção</td>
+<td>Explicitar a estrutura do delineamento</td>
+</tr>
+<tr class="odd">
+<td>Confundir subamostras e réplicas</td>
+<td>Considerar dependência e hierarquia</td>
+</tr>
+<tr class="even">
+<td>Apenas listar testes</td>
+<td>Explicar finalidade e especificação</td>
+</tr>
+<tr class="odd">
+<td>Excluir dados sem justificativa</td>
+<td>Documentar decisões</td>
+</tr>
+<tr class="even">
+<td>Confundir análises planejadas e exploratórias</td>
+<td>Diferenciar ambas</td>
+</tr>
+<tr class="odd">
+<td>Omitir informações éticas ou computacionais</td>
+<td>Registrar informações pertinentes</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="revise-seu-manuscrito" class="level2">
+<h2 class="anchored" data-anchor-id="revise-seu-manuscrito">16. Revise seu manuscrito</h2>
+<section class="learn-diagram"><h3 class="anchored">Checklist da metodologia</h3><p><label><input type="checkbox"> Contextualizei a investigação com informações relevantes?</label></p><p><label><input type="checkbox"> Descrevi o delineamento e as unidades pertinentes?</label></p><p><label><input type="checkbox"> Expliquei os critérios de seleção e tamanho amostral, quando aplicáveis?</label></p><p><label><input type="checkbox"> Descrevi instrumentos, protocolos e obtenção dos dados?</label></p><p><label><input type="checkbox"> Documentei o processamento e as exclusões?</label></p><p><label><input type="checkbox"> As análises correspondem às perguntas e predições?</label></p><p><label><input type="checkbox"> Descrevi a avaliação da adequação dos métodos?</label></p><p><label><input type="checkbox"> Informei aspectos éticos e legais aplicáveis?</label></p><p><label><input type="checkbox"> Registrei materiais, versões e scripts quando pertinentes?</label></p><p><label><input type="checkbox"> Outro pesquisador conseguiria compreender os procedimentos?</label></p></section>
+<p><strong>Uma boa metodologia não apenas explica o que o pesquisador fez. Ela permite compreender por que os procedimentos utilizados são adequados para responder às perguntas científicas.</strong></p>
+</section>
+<section id="quer-saber-mais" class="level2">
+<h2 class="anchored" data-anchor-id="quer-saber-mais">Quer saber mais?</h2>
+<p><a href="../biblioteca.html?ref=ESC-4117cff873f6ea6e73e314421b1b140d">Mensh e Kording (2017)</a>. Ten simple rules for structuring papers. <em>PLOS Computational Biology</em>, 13(9), e1005619. <a href="https://doi.org/10.1371/journal.pcbi.1005619">Artigo original</a>.</p>
+<p><a href="../biblioteca.html?ref=ESC-b659c0615efb3daed6199230e0c13d54">Kotz e Cals (2013)</a>. Effective writing and publishing scientific papers, part IV: methods. <em>Journal of Clinical Epidemiology</em>. <a href="https://doi.org/10.1016/j.jclinepi.2013.01.003">Artigo original</a>.</p>
+<p>Manual do Cientista. Esboço de um artigo científico (2023) e Cadernos de Ativação.</p>
+<p>Leituras complementares sugeridas: <a href="https://doi.org/10.2307/1942661">Hurlbert (1984), pseudorreplicação</a>; <a href="https://doi.org/10.1371/journal.pcbi.1003285">Sandve et al.&nbsp;(2013), pesquisa computacional reproduzível</a>; <a href="https://doi.org/10.1890/0012-9615%281999%29069%5B0001%3ADBRATM%5D2.0.CO%3B2">Legendre e Anderson (1999), db-RDA</a>.</p>
+<p>Conheça também os <a href="../temas/escrita-cientifica.html">materiais de escrita científica</a>.</p>
+<nav class="learn-next"><a href="resultados-artigo-cientifico.html">Continue aprendendo: Como escrever os resultados de um artigo científico? →</a><a href="introducao-artigo-cientifico.html">Revise: Como escrever a introdução de um artigo científico? →</a></nav><section class="learn-footer"><img src="../identidade/logo_iris.svg" width="58" alt="Iris"><p class="learn-kicker" style="color:#526f91">EM BREVE · PLATAFORMA <i>IRIS</i></p><h2 class="anchored">Quer estar entre os primeiros a conhecer a <i>Iris</i>?</h2><p>Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.</p><p>Participe do lançamento. Cadastro gratuito e sem compromisso.</p><a class="iris-button" href="../conheca-iris.html" target="_blank" rel="noopener noreferrer">Quero participar do lançamento →</a></section>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<style>.iris-consent[hidden]{display:none!important}.iris-consent{position:fixed;bottom:1rem;right:1rem;z-index:9999;width:min(420px,calc(100% - 2rem));max-height:80vh;overflow:auto;background:#fff;color:#071D3C;border:1px solid #98BFCC;border-radius:12px;padding:1rem;box-shadow:0 4px 24px #071d3c33;font-size:.9rem}.iris-consent p{margin:.5rem 0}.iris-consent-actions{display:flex;gap:.75rem}.iris-consent-actions button{flex:1;background:#071D3C;color:white;border:1px solid #071D3C;border-radius:6px;padding:.55rem}.iris-consent-settings{background:transparent;color:inherit;border:0;text-decoration:underline;font-size:.85rem;padding:.5rem;display:block;margin:auto}</style>
+<script>(()=> {
+"use strict";
+const id="G-90KYHZPX35", key="iris.analytics.consent.v1";
+let active=false;
+const read=()=>{try{return localStorage.getItem(key)}catch{return null}};
+const save=v=>{try{localStorage.setItem(key,v)}catch{}};
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
+ window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+ window.gtag("js",new Date());
+ const url=new URL(location.href);
+ for(const k of [...url.searchParams.keys()])if(!["utm_source","utm_medium","utm_campaign"].includes(k))url.searchParams.delete(k);
+ url.hash="";
+ window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:url.href});
+ const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.append(s);
+}
+function choose(v){
+ save(v);panel.hidden=true;
+ if(v==="yes"){window["ga-disable-"+id]=false;start()}
+ else {window["ga-disable-"+id]=true;if(active){window.gtag("consent","update",{analytics_storage:"denied"});for(const c of document.cookie.split(";")){const n=c.split("=")[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const path of ["/","/biblioteca-iris/"])for(const domain of ["","; domain="+location.hostname])document.cookie=n+"=; Max-Age=0; path="+path+domain}}location.reload()}}
+}
+const panel=document.createElement("section");panel.className="iris-consent";panel.setAttribute("aria-label","Preferências de privacidade");panel.hidden=true;
+panel.innerHTML='<strong>Privacidade e cookies</strong><p>Com sua autorização, usamos o Google Analytics para entender os acessos e melhorar a biblioteca. A recusa não limita o acesso. Não usamos esta integração para publicidade. Você pode alterar sua escolha a qualquer momento.</p><p><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a></p><div class="iris-consent-actions"><button type="button" data-choice="no">Recusar</button><button type="button" data-choice="yes">Aceitar</button></div>';
+const settings=document.createElement("button");settings.type="button";settings.className="iris-consent-settings";settings.textContent="Preferências de cookies";settings.addEventListener("click",()=>{panel.hidden=!panel.hidden;if(!panel.hidden)panel.querySelector("button").focus()});
+document.body.append(panel);(document.querySelector("footer")||document.body).append(settings);
+panel.addEventListener("click",e=>{const v=e.target.dataset.choice;if(v){choose(v);settings.focus()}});
+const choice=read();if(choice==="yes")start();else if(choice!=="no")panel.hidden=false;
+document.addEventListener("click",e=>{if(!active||window["ga-disable-"+id])return;const a=e.target.closest?.("a[href]");if(!a)return;const u=new URL(a.href,location.href);if(u.origin===location.origin&&u.pathname.endsWith("/conheca-iris.html"))window.gtag("event","conhecer_iris");if(u.hostname==="forms.gle"&&u.pathname==="/2bnByKqguGA25pFb9")window.gtag("event","pre_lancamento_click")});
+})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/btf-solucoes\.github\.io\/biblioteca-iris\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Produzido por Manual do Cientista · Rigor científico · Aprendizagem · Autonomia <br><small>A Biblioteca Científica <i>Iris</i> realiza a curadoria de recursos científicos e educacionais disponíveis na internet. Não hospeda nem redistribui obras de terceiros, direcionando os usuários às fontes externas. Os direitos autorais dos materiais referenciados pertencem aos seus respectivos titulares.</small></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

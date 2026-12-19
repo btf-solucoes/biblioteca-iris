@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Como escrever a discussão de um artigo científico? | Iris</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../identidade/iris.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1b637a4abe116614800b1c0d1e4859b0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../identidade/styles.css">
+<!-- iris-seo:start -->
+<meta name="description" content="Interprete resultados, relacione evidências à literatura e discuta limitações e implicações.">
+<link rel="canonical" href="https://btf-solucoes.github.io/biblioteca-iris/aprenda/discussao-artigo-cientifico.html">
+<meta property="og:title" content="Como escrever a discussão de um artigo científico? | Iris">
+<meta property="og:description" content="Interprete resultados, relacione evidências à literatura e discuta limitações e implicações.">
+<meta property="og:url" content="https://btf-solucoes.github.io/biblioteca-iris/aprenda/discussao-artigo-cientifico.html">
+<meta property="og:site_name" content="Biblioteca Científica Iris">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Biblioteca Científica Iris — A ciência começa com uma pergunta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Como escrever a discussão de um artigo científico? | Iris">
+<meta name="twitter:description" content="Interprete resultados, relacione evidências à literatura e discuta limitações e implicações.">
+<meta name="twitter:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta name="twitter:image:alt" content="Biblioteca Científica Iris">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization", "name": "Manual do Cientista", "url": "https://btf-solucoes.github.io/biblioteca-iris/"}, {"@type": "WebSite", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#website", "name": "Biblioteca Científica Iris", "url": "https://btf-solucoes.github.io/biblioteca-iris/", "inLanguage": "pt-BR", "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}}, {"@type": "Article", "@id": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/discussao-artigo-cientifico.html#page", "url": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/discussao-artigo-cientifico.html", "name": "Como escrever a discussão de um artigo científico? | Iris", "description": "Interprete resultados, relacione evidências à literatura e discuta limitações e implicações.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#website"}, "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}, "headline": "Como escrever a discussão de um artigo científico?"}]}</script>
+<!-- iris-seo:end -->
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo light-content">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Iris</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../materiais/pacotes-r.html"> 
+<span class="menu-text">Pacotes R</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<header class="learn-header"><nav aria-label="Localização"><a href="../index.html">Início</a> / <a href="../aprenda.html">Comece a aprender</a></nav><div class="learn-kicker">ESCRITA CIENTÍFICA</div><h1>Como escrever a discussão de um artigo científico?</h1><p>Manual do Cientista</p></header>
+<div class="learn-article">
+<p>Você terminou as análises, escreveu os resultados e chegou à discussão. Mas como transformar os resultados de uma pesquisa em uma contribuição para o conhecimento científico?</p>
+<p>Discutir não significa apenas comparar resultados com outros estudos. É interpretar evidências, avaliar possíveis explicações, reconhecer limitações e compreender como os achados contribuem para o conhecimento científico.</p>
+<section id="qual-é-a-função-da-discussão" class="level2">
+<h2 class="anchored" data-anchor-id="qual-é-a-função-da-discussão">1. Qual é a função da discussão?</h2>
+<p>Na introdução, apresentamos uma lacuna do conhecimento. Na discussão, retomamos essa lacuna e avaliamos em que medida os resultados contribuíram para compreendê-la.</p>
+<section class="learn-diagram"><h3 class="anchored">Da lacuna à contribuição científica</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Conhecimento existente</strong><p>O que sabíamos antes da pesquisa?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Lacuna</strong><p>O que ainda não compreendíamos?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Evidências</strong><p>O que nossa investigação revelou?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Contribuição</strong><p>O que podemos compreender agora?</p></div></section>
+</section>
+<section id="como-estruturar-a-discussão" class="level2">
+<h2 class="anchored" data-anchor-id="como-estruturar-a-discussão">2. Como estruturar a discussão?</h2>
+<p>A regra 8 de Mensh e Kording (2017) orienta a discussão para a contribuição do estudo, suas limitações e implicações. Podemos aplicar o método CCC como orientação flexível.</p>
+<section class="learn-diagram"><h3 class="anchored">Contexto, conteúdo e conclusão</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Contexto — primeiro parágrafo</strong><p>Retome o problema, sintetize os principais achados e destaque a contribuição.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Conteúdo — segundo ao penúltimo parágrafo</strong><p>Interprete as evidências, avalie predições, desenvolva explicações fundamentadas, considere alternativas e limitações.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Conclusão — último parágrafo</strong><p>Sintetize a contribuição, suas implicações e questões futuras, quando pertinentes.</p></div></section>
+</section>
+<section id="a-relação-entre-introdução-e-discussão" class="level2">
+<h2 class="anchored" data-anchor-id="a-relação-entre-introdução-e-discussão">3. A relação entre introdução e discussão</h2>
+<p>Na introdução, partimos do contexto amplo para a questão específica. Na discussão, partimos dos achados específicos para suas implicações científicas.</p>
+<section class="learn-diagram"><h3 class="anchored">Introdução e discussão</h3><svg viewbox="0 0 340 365" style="width:100%;max-width:480px" role="img" aria-label="Introdução converge para a pergunta; discussão amplia os achados"><path d="M20 30 H320 L222 145 H118 Z" fill="#171B32"></path><g fill="white" text-anchor="middle" font-size="11"><text x="170" y="55" font-weight="bold">INTRODUÇÃO</text><text x="170" y="80">Contexto científico</text><text x="170" y="105">Lacuna do conhecimento</text><text x="170" y="130">Pergunta científica</text></g><rect x="118" y="151" width="104" height="32" rx="4" fill="#98BFCC"></rect><rect x="118" y="189" width="104" height="32" rx="4" fill="#98BFCC"></rect><path d="M118 227 H222 L320 350 H20 Z" fill="#EAF1F4" stroke="#98BFCC"></path><g fill="#171B32" text-anchor="middle" font-size="11"><text x="170" y="171">Metodologia</text><text x="170" y="209">Resultados</text><text x="170" y="246">Principais achados</text><text x="170" y="271">Interpretação científica</text><text x="170" y="298">Contribuições e implicações</text><text x="170" y="332" font-weight="bold">DISCUSSÃO</text></g></svg></section>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Introdução</th>
+<th>Discussão</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contexto científico</td>
+<td>Contexto à luz das novas evidências</td>
+</tr>
+<tr class="even">
+<td>Lacuna</td>
+<td>Contribuição para a lacuna</td>
+</tr>
+<tr class="odd">
+<td>Fundamentos teóricos</td>
+<td>Interpretação fundamentada</td>
+</tr>
+<tr class="even">
+<td>Hipóteses</td>
+<td>Compatibilidade das evidências</td>
+</tr>
+<tr class="odd">
+<td>Predições</td>
+<td>Padrões observados em relação aos esperados</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="como-escrever-o-primeiro-parágrafo" class="level2">
+<h2 class="anchored" data-anchor-id="como-escrever-o-primeiro-parágrafo">4. Como escrever o primeiro parágrafo?</h2>
+<p>Retome o problema, apresente os principais achados e destaque a contribuição. Não repita todos os valores estatísticos.</p>
+<section class="learn-diagram"><h3 class="anchored">Primeiro parágrafo</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Compreender a contribuição relativa das características ambientais para a estruturação das comunidades biológicas representa um importante desafio para a ecologia de comunidades, especialmente porque diferentes fatores ambientais atuam simultaneamente nos ecossistemas naturais.</span> <span style="background:#DCE9D5">Nossos resultados indicaram que a concentração de oxigênio dissolvido esteve associada à composição das comunidades de macroinvertebrados aquáticos, mesmo considerando a variação da temperatura e do pH da água. Além disso, riachos com maiores concentrações de oxigênio apresentaram maior proporção estimada de organismos sensíveis à redução de sua disponibilidade.</span> <span style="background:#F4E3C3">Em conjunto, esses resultados são compatíveis com a hipótese de que diferenças na tolerância dos organismos às condições de oxigenação podem contribuir para a estruturação das comunidades de macroinvertebrados em riachos tropicais.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<p>O exemplo retoma a pesquisa fictícia dos textos anteriores sobre macroinvertebrados em 30 riachos tropicais.</p>
+</section>
+<section id="discutir-não-é-apenas-comparar-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="discutir-não-é-apenas-comparar-resultados">5. Discutir não é apenas comparar resultados</h2>
+<p>Uma sequência de frases como “Nossos resultados foram semelhantes aos de outros autores, mas diferentes dos encontrados em outro estudo” não explica o fenômeno. As referências devem sustentar um raciocínio.</p>
+<section class="learn-diagram"><h3 class="anchored">Da comparação à interpretação</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Resultado</strong><p>Qual padrão encontramos?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Explicação</strong><p>Quais processos podem explicar o padrão?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Fundamentação</strong><p>Quais conhecimentos sustentam a explicação?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Contribuição</strong><p>O que nosso estudo acrescenta?</p></div></section>
+<p>O protagonista da discussão deve ser o raciocínio científico, e não a sequência de autores citados.</p>
+</section>
+<section id="como-interpretar-os-resultados-no-mundo-real" class="level2">
+<h2 class="anchored" data-anchor-id="como-interpretar-os-resultados-no-mundo-real">6. Como interpretar os resultados no mundo real?</h2>
+<section class="learn-diagram"><h3 class="anchored">Dos números ao fenômeno</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Resultado estatístico</strong><p>β = 0,42; IC 95%: 0,16–0,68; p = 0,002.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Resultado científico</strong><p>Proporção estimada de organismos sensíveis de 20% a 4 mg/L e aproximadamente 57% a 8 mg/L, mantendo temperatura e pH constantes.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Interpretação</strong><p>Diferenças de tolerância fisiológica podem contribuir para explicar a composição das comunidades.</p></div></section>
+<section class="learn-diagram"><h3 class="anchored">Possível processo de filtragem ambiental</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px"><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;text-align:center"><strong>4 mg/L</strong><svg viewbox="0 0 150 150" style="width:100%;max-width:180px" role="img" aria-label="20% de organismos sensíveis"><circle cx="8" cy="8" r="5.3" fill="#171B32"></circle><circle cx="23" cy="8" r="5.3" fill="#171B32"></circle><circle cx="38" cy="8" r="5.3" fill="#171B32"></circle><circle cx="53" cy="8" r="5.3" fill="#171B32"></circle><circle cx="68" cy="8" r="5.3" fill="#171B32"></circle><circle cx="83" cy="8" r="5.3" fill="#171B32"></circle><circle cx="98" cy="8" r="5.3" fill="#171B32"></circle><circle cx="113" cy="8" r="5.3" fill="#171B32"></circle><circle cx="128" cy="8" r="5.3" fill="#171B32"></circle><circle cx="143" cy="8" r="5.3" fill="#171B32"></circle><circle cx="8" cy="23" r="5.3" fill="#171B32"></circle><circle cx="23" cy="23" r="5.3" fill="#171B32"></circle><circle cx="38" cy="23" r="5.3" fill="#171B32"></circle><circle cx="53" cy="23" r="5.3" fill="#171B32"></circle><circle cx="68" cy="23" r="5.3" fill="#171B32"></circle><circle cx="83" cy="23" r="5.3" fill="#171B32"></circle><circle cx="98" cy="23" r="5.3" fill="#171B32"></circle><circle cx="113" cy="23" r="5.3" fill="#171B32"></circle><circle cx="128" cy="23" r="5.3" fill="#171B32"></circle><circle cx="143" cy="23" r="5.3" fill="#171B32"></circle><circle cx="8" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="143" r="5.3" fill="#98BFCC"></circle></svg><h3 class="anchored">20%</h3></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;text-align:center"><strong>8 mg/L</strong><svg viewbox="0 0 150 150" style="width:100%;max-width:180px" role="img" aria-label="57% de organismos sensíveis"><circle cx="8" cy="8" r="5.3" fill="#171B32"></circle><circle cx="23" cy="8" r="5.3" fill="#171B32"></circle><circle cx="38" cy="8" r="5.3" fill="#171B32"></circle><circle cx="53" cy="8" r="5.3" fill="#171B32"></circle><circle cx="68" cy="8" r="5.3" fill="#171B32"></circle><circle cx="83" cy="8" r="5.3" fill="#171B32"></circle><circle cx="98" cy="8" r="5.3" fill="#171B32"></circle><circle cx="113" cy="8" r="5.3" fill="#171B32"></circle><circle cx="128" cy="8" r="5.3" fill="#171B32"></circle><circle cx="143" cy="8" r="5.3" fill="#171B32"></circle><circle cx="8" cy="23" r="5.3" fill="#171B32"></circle><circle cx="23" cy="23" r="5.3" fill="#171B32"></circle><circle cx="38" cy="23" r="5.3" fill="#171B32"></circle><circle cx="53" cy="23" r="5.3" fill="#171B32"></circle><circle cx="68" cy="23" r="5.3" fill="#171B32"></circle><circle cx="83" cy="23" r="5.3" fill="#171B32"></circle><circle cx="98" cy="23" r="5.3" fill="#171B32"></circle><circle cx="113" cy="23" r="5.3" fill="#171B32"></circle><circle cx="128" cy="23" r="5.3" fill="#171B32"></circle><circle cx="143" cy="23" r="5.3" fill="#171B32"></circle><circle cx="8" cy="38" r="5.3" fill="#171B32"></circle><circle cx="23" cy="38" r="5.3" fill="#171B32"></circle><circle cx="38" cy="38" r="5.3" fill="#171B32"></circle><circle cx="53" cy="38" r="5.3" fill="#171B32"></circle><circle cx="68" cy="38" r="5.3" fill="#171B32"></circle><circle cx="83" cy="38" r="5.3" fill="#171B32"></circle><circle cx="98" cy="38" r="5.3" fill="#171B32"></circle><circle cx="113" cy="38" r="5.3" fill="#171B32"></circle><circle cx="128" cy="38" r="5.3" fill="#171B32"></circle><circle cx="143" cy="38" r="5.3" fill="#171B32"></circle><circle cx="8" cy="53" r="5.3" fill="#171B32"></circle><circle cx="23" cy="53" r="5.3" fill="#171B32"></circle><circle cx="38" cy="53" r="5.3" fill="#171B32"></circle><circle cx="53" cy="53" r="5.3" fill="#171B32"></circle><circle cx="68" cy="53" r="5.3" fill="#171B32"></circle><circle cx="83" cy="53" r="5.3" fill="#171B32"></circle><circle cx="98" cy="53" r="5.3" fill="#171B32"></circle><circle cx="113" cy="53" r="5.3" fill="#171B32"></circle><circle cx="128" cy="53" r="5.3" fill="#171B32"></circle><circle cx="143" cy="53" r="5.3" fill="#171B32"></circle><circle cx="8" cy="68" r="5.3" fill="#171B32"></circle><circle cx="23" cy="68" r="5.3" fill="#171B32"></circle><circle cx="38" cy="68" r="5.3" fill="#171B32"></circle><circle cx="53" cy="68" r="5.3" fill="#171B32"></circle><circle cx="68" cy="68" r="5.3" fill="#171B32"></circle><circle cx="83" cy="68" r="5.3" fill="#171B32"></circle><circle cx="98" cy="68" r="5.3" fill="#171B32"></circle><circle cx="113" cy="68" r="5.3" fill="#171B32"></circle><circle cx="128" cy="68" r="5.3" fill="#171B32"></circle><circle cx="143" cy="68" r="5.3" fill="#171B32"></circle><circle cx="8" cy="83" r="5.3" fill="#171B32"></circle><circle cx="23" cy="83" r="5.3" fill="#171B32"></circle><circle cx="38" cy="83" r="5.3" fill="#171B32"></circle><circle cx="53" cy="83" r="5.3" fill="#171B32"></circle><circle cx="68" cy="83" r="5.3" fill="#171B32"></circle><circle cx="83" cy="83" r="5.3" fill="#171B32"></circle><circle cx="98" cy="83" r="5.3" fill="#171B32"></circle><circle cx="113" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="143" r="5.3" fill="#98BFCC"></circle></svg><h3 class="anchored">57%</h3></div></div><p>Azul-marinho: organismos sensíveis; azul-claro: demais organismos classificados. Proporções fictícias. O mecanismo não foi diretamente testado.</p></section>
+</section>
+<section id="como-construir-os-parágrafos-de-conteúdo" class="level2">
+<h2 class="anchored" data-anchor-id="como-construir-os-parágrafos-de-conteúdo">7. Como construir os parágrafos de conteúdo?</h2>
+<p>Cada parágrafo desenvolve uma ideia central: apresente o resultado, desenvolva possíveis explicações com fundamentos teóricos e evidências, e sintetize a interpretação.</p>
+<section class="learn-diagram"><h3 class="anchored">Primeira predição</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">A associação entre a concentração de oxigênio dissolvido e a composição das comunidades de macroinvertebrados aquáticos pode estar relacionada às diferenças nas exigências fisiológicas dos organismos.</span> <span style="background:#DCE9D5">A disponibilidade de oxigênio influencia processos metabólicos fundamentais para os organismos aeróbios. Entretanto, características como a presença de estruturas respiratórias especializadas, a capacidade de obter oxigênio atmosférico e as diferenças nas demandas metabólicas podem conferir diferentes níveis de tolerância às condições de oxigenação. Dessa forma, ambientes com menor disponibilidade de oxigênio podem apresentar condições menos favoráveis à ocorrência de determinados organismos, enquanto outros conseguem persistir nessas condições.</span> <span style="background:#F4E3C3">Essas diferenças de tolerância representam um possível mecanismo associado à variação na composição das comunidades ao longo do gradiente de oxigênio dissolvido.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<section class="learn-diagram"><h3 class="anchored">Segunda predição</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">A maior proporção estimada de macroinvertebrados sensíveis nos riachos com maiores concentrações de oxigênio é compatível com a interpretação de que diferenças de tolerância podem contribuir para a estruturação das comunidades.</span> <span style="background:#DCE9D5">Organismos sensíveis à redução da disponibilidade de oxigênio podem apresentar limitações fisiológicas que dificultam sua permanência em ambientes com baixa oxigenação. Por outro lado, organismos mais tolerantes podem manter suas atividades sob uma amplitude maior de condições ambientais. A diferença observada na proporção desses grupos sugere que a variação na disponibilidade de oxigênio está associada não apenas à composição taxonômica, mas também à representação de organismos com diferentes características de tolerância.</span> <span style="background:#F4E3C3">Essa associação pode contribuir para compreender a utilização dos macroinvertebrados aquáticos como indicadores das condições ambientais dos riachos.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<p>Em um artigo real, as afirmações fisiológicas e ecológicas precisam de referências pertinentes. Os exemplos não constituem uma revisão da literatura sobre macroinvertebrados.</p>
+</section>
+<section id="e-quando-os-resultados-são-diferentes-dos-esperados" class="level2">
+<h2 class="anchored" data-anchor-id="e-quando-os-resultados-são-diferentes-dos-esperados">8. E quando os resultados são diferentes dos esperados?</h2>
+<section class="learn-diagram"><h3 class="anchored">Avaliando predições</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Predição</strong><p>Qual padrão esperamos?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Evidências compatíveis</strong><p>Quais processos podem sustentar o padrão?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Evidências inconclusivas ou contrárias</strong><p>Quais limitações ou explicações alternativas precisam ser consideradas?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Contribuição</strong><p>Todas essas situações podem gerar conhecimento.</p></div></section>
+<p>Se a composição estivesse associada ao oxigênio, mas as evidências sobre organismos sensíveis fossem inconclusivas, poderíamos considerar diferenças de habitat, limitações da classificação de tolerância ou incerteza das estimativas. Essas possibilidades não são resultados demonstrados. Não modifique retrospectivamente a hipótese inicial para acomodar os achados.</p>
+</section>
+<section id="como-utilizar-referências-científicas" class="level2">
+<h2 class="anchored" data-anchor-id="como-utilizar-referências-científicas">9. Como utilizar referências científicas?</h2>
+<p>Utilize referências para fundamentar mecanismos, contextualizar evidências, explorar divergências, considerar explicações alternativas e delimitar contribuições. Avalie se estudos divergentes investigaram fenômenos comparáveis, considerando escalas, populações, delineamentos, instrumentos e métodos.</p>
+</section>
+<section id="evidência-interpretação-e-especulação" class="level2">
+<h2 class="anchored" data-anchor-id="evidência-interpretação-e-especulação">10. Evidência, interpretação e especulação</h2>
+<section class="learn-diagram"><h3 class="anchored">Até onde podemos avançar?</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Evidência</strong><p>Oxigênio esteve associado à composição das comunidades.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Interpretação fundamentada</strong><p>O padrão é compatível com filtragem ambiental associada à tolerância.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Possibilidade a investigar</strong><p>Alterações metabólicas podem contribuir para explicar as diferenças.</p></div></section>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evite quando não sustentado</th>
+<th>Prefira</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Demonstramos o mecanismo</td>
+<td>O padrão é compatível com esse mecanismo</td>
+</tr>
+<tr class="even">
+<td>Comprovamos a hipótese</td>
+<td>As evidências sustentam a hipótese</td>
+</tr>
+<tr class="odd">
+<td>O fator causou a alteração</td>
+<td>O fator esteve associado à alteração</td>
+</tr>
+<tr class="even">
+<td>Não existe relação</td>
+<td>As evidências foram insuficientes para estabelecer a relação</td>
+</tr>
+<tr class="odd">
+<td>O padrão ocorre em todos os ambientes</td>
+<td>O padrão foi observado nas condições investigadas</td>
+</tr>
+</tbody>
+</table>
+<p>A força das afirmações deve ser proporcional à força das evidências.</p>
+</section>
+<section id="como-apresentar-limitações" class="level2">
+<h2 class="anchored" data-anchor-id="como-apresentar-limitações">11. Como apresentar limitações?</h2>
+<section class="learn-diagram"><h3 class="anchored">Discutindo uma limitação</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Identifique</strong><p>Qual aspecto apresenta uma limitação?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Explique</strong><p>Como pode afetar a interpretação?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Delimite</strong><p>Quais conclusões ainda são sustentadas?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Avance</strong><p>Como futuras pesquisas poderiam investigar a questão?</p></div></section>
+<section class="learn-diagram"><h3 class="anchored">Exemplo de limitações</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Embora nossos resultados indiquem uma associação entre a disponibilidade de oxigênio e a estruturação das comunidades de macroinvertebrados, algumas características do delineamento devem ser consideradas na interpretação desses padrões.</span> <span style="background:#DCE9D5">O caráter observacional da investigação limita a identificação de relações causais, uma vez que outras características ambientais não mensuradas podem estar associadas tanto à disponibilidade de oxigênio quanto à composição das comunidades. Além disso, a realização das amostragens durante o período seco limita a generalização dos resultados para outras condições sazonais.</span> <span style="background:#F4E3C3">Investigações experimentais e estudos que contemplem diferentes períodos hidrológicos poderiam contribuir para avaliar os mecanismos envolvidos e a consistência temporal das relações observadas.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<p>Considere também a identificação até família e a validade dos critérios de classificação da sensibilidade, pois diferenças dentro das famílias podem afetar a interpretação da segunda predição.</p>
+</section>
+<section id="como-apresentar-implicações" class="level2">
+<h2 class="anchored" data-anchor-id="como-apresentar-implicações">12. Como apresentar implicações?</h2>
+<p>Nem toda pesquisa precisa ter aplicação prática imediata. Ampliar a compreensão de um fenômeno é uma contribuição relevante.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Área</th>
+<th>Possível implicação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ecologia</td>
+<td>Aprimorar a interpretação de indicadores biológicos</td>
+</tr>
+<tr class="even">
+<td>Educação</td>
+<td>Orientar novas estratégias de aprendizagem</td>
+</tr>
+<tr class="odd">
+<td>Saúde</td>
+<td>Fundamentar investigações sobre intervenções</td>
+</tr>
+<tr class="even">
+<td>Engenharia</td>
+<td>Contribuir para desenvolver materiais</td>
+</tr>
+<tr class="odd">
+<td>Psicologia</td>
+<td>Ampliar a compreensão de processos comportamentais</td>
+</tr>
+<tr class="even">
+<td>Computação</td>
+<td>Orientar a escolha de algoritmos em determinados cenários</td>
+</tr>
+<tr class="odd">
+<td>Ciências sociais</td>
+<td>Compreender processos e desigualdades sociais</td>
+</tr>
+</tbody>
+</table>
+<p>As implicações podem ser teóricas, metodológicas, práticas ou novas perguntas. Respeite a abrangência das evidências.</p>
+</section>
+<section id="como-escrever-o-último-parágrafo" class="level2">
+<h2 class="anchored" data-anchor-id="como-escrever-o-último-parágrafo">13. Como escrever o último parágrafo?</h2>
+<p>Sintetize a contribuição, explique seu significado e apresente possíveis implicações. Algumas revistas solicitam conclusão separada.</p>
+<section class="learn-diagram"><h3 class="anchored">Último parágrafo</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Os resultados deste estudo indicam que a disponibilidade de oxigênio dissolvido está associada à estruturação das comunidades de macroinvertebrados aquáticos em riachos tropicais, mesmo considerando a variação de outras características ambientais mensuradas.</span> <span style="background:#DCE9D5">A associação entre as condições de oxigenação e a proporção de organismos sensíveis contribui para compreender como diferenças nas características de tolerância podem estar relacionadas à organização dessas comunidades.</span> <span style="background:#F4E3C3">Esse conhecimento pode auxiliar na interpretação de indicadores biológicos utilizados no monitoramento de ecossistemas aquáticos, destacando a importância de considerar as características dos organismos e as condições ambientais em conjunto.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+</section>
+<section id="uma-discussão-completa" class="level2">
+<h2 class="anchored" data-anchor-id="uma-discussão-completa">14. Uma discussão completa</h2>
+<section class="learn-diagram"><h3 class="anchored">Discussão — exemplo fictício</h3><div style="background:#C8DFEB;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Contexto</strong><p>Compreender a contribuição relativa das características ambientais para a estruturação das comunidades biológicas representa um importante desafio para a ecologia de comunidades, especialmente porque diferentes fatores ambientais atuam simultaneamente nos ecossistemas naturais. Nossos resultados indicaram que a concentração de oxigênio dissolvido esteve associada à composição das comunidades de macroinvertebrados aquáticos, mesmo considerando a variação da temperatura e do pH da água. Além disso, riachos com maiores concentrações de oxigênio apresentaram maior proporção estimada de organismos sensíveis à redução de sua disponibilidade. Em conjunto, esses resultados são compatíveis com a hipótese de que diferenças na tolerância dos organismos às condições de oxigenação podem contribuir para a estruturação das comunidades de macroinvertebrados em riachos tropicais.</p></div><div style="background:#DCE9D5;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Primeira predição</strong><p>A associação entre a concentração de oxigênio dissolvido e a composição das comunidades de macroinvertebrados aquáticos pode estar relacionada às diferenças nas exigências fisiológicas dos organismos. A disponibilidade de oxigênio influencia processos metabólicos fundamentais para os organismos aeróbios. Entretanto, características como a presença de estruturas respiratórias especializadas, a capacidade de obter oxigênio atmosférico e as diferenças nas demandas metabólicas podem conferir diferentes níveis de tolerância às condições de oxigenação. Dessa forma, ambientes com menor disponibilidade de oxigênio podem apresentar condições menos favoráveis à ocorrência de determinados organismos, enquanto outros conseguem persistir nessas condições. Essas diferenças de tolerância representam um possível mecanismo associado à variação na composição das comunidades ao longo do gradiente de oxigênio dissolvido.</p></div><div style="background:#DCE9D5;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Segunda predição</strong><p>A maior proporção estimada de macroinvertebrados sensíveis nos riachos com maiores concentrações de oxigênio é compatível com a interpretação de que diferenças de tolerância podem contribuir para a estruturação das comunidades. Organismos sensíveis à redução da disponibilidade de oxigênio podem apresentar limitações fisiológicas que dificultam sua permanência em ambientes com baixa oxigenação. Por outro lado, organismos mais tolerantes podem manter suas atividades sob uma amplitude maior de condições ambientais. A diferença observada na proporção desses grupos sugere que a variação na disponibilidade de oxigênio está associada não apenas à composição taxonômica, mas também à representação de organismos com diferentes características de tolerância. Essa associação pode contribuir para compreender a utilização dos macroinvertebrados aquáticos como indicadores das condições ambientais dos riachos.</p></div><div style="background:#DCE9D5;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Limitações</strong><p>Embora nossos resultados indiquem uma associação entre a disponibilidade de oxigênio e a estruturação das comunidades de macroinvertebrados, algumas características do delineamento devem ser consideradas na interpretação desses padrões. O caráter observacional da investigação limita a identificação de relações causais, uma vez que outras características ambientais não mensuradas podem estar associadas tanto à disponibilidade de oxigênio quanto à composição das comunidades. Além disso, a realização das amostragens durante o período seco limita a generalização dos resultados para outras condições sazonais. Investigações experimentais e estudos que contemplem diferentes períodos hidrológicos poderiam contribuir para avaliar os mecanismos envolvidos e a consistência temporal das relações observadas.</p></div><div style="background:#F4E3C3;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Conclusão</strong><p>Os resultados deste estudo indicam que a disponibilidade de oxigênio dissolvido está associada à estruturação das comunidades de macroinvertebrados aquáticos em riachos tropicais, mesmo considerando a variação de outras características ambientais mensuradas. A associação entre as condições de oxigenação e a proporção de organismos sensíveis contribui para compreender como diferenças nas características de tolerância podem estar relacionadas à organização dessas comunidades. Esse conhecimento pode auxiliar na interpretação de indicadores biológicos utilizados no monitoramento de ecossistemas aquáticos, destacando a importância de considerar as características dos organismos e as condições ambientais em conjunto.</p></div><p>Exemplo didático sem dados reais. As explicações ecológicas exigiriam referências específicas em um manuscrito científico.</p></section>
+<p>O número de parágrafos depende da complexidade da investigação, das perguntas e das evidências.</p>
+</section>
+<section id="erros-comuns" class="level2">
+<h2 class="anchored" data-anchor-id="erros-comuns">15. Erros comuns</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evite</th>
+<th>Procure fazer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Repetir integralmente os resultados</td>
+<td>Interpretar os achados</td>
+</tr>
+<tr class="even">
+<td>Apenas comparar estudos</td>
+<td>Construir explicações</td>
+</tr>
+<tr class="odd">
+<td>Discutir apenas resultados significativos</td>
+<td>Considerar todas as evidências relevantes</td>
+</tr>
+<tr class="even">
+<td>Apresentar especulações como fatos</td>
+<td>Diferenciar evidências e possibilidades</td>
+</tr>
+<tr class="odd">
+<td>Ignorar alternativas</td>
+<td>Considerar outros processos</td>
+</tr>
+<tr class="even">
+<td>Generalizar excessivamente</td>
+<td>Delimitar conclusões</td>
+</tr>
+<tr class="odd">
+<td>Apenas mencionar limitações</td>
+<td>Explicar suas consequências</td>
+</tr>
+<tr class="even">
+<td>Fazer recomendações sem sustentação</td>
+<td>Respeitar a força das evidências</td>
+</tr>
+<tr class="odd">
+<td>Esquecer a lacuna</td>
+<td>Retomar a contribuição</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="revise-seu-manuscrito" class="level2">
+<h2 class="anchored" data-anchor-id="revise-seu-manuscrito">16. Revise seu manuscrito</h2>
+<section class="learn-diagram"><h3 class="anchored">Checklist da discussão</h3><p><label><input type="checkbox"> Retomei a lacuna da introdução?</label></p><p><label><input type="checkbox"> Apresentei os principais achados no primeiro parágrafo?</label></p><p><label><input type="checkbox"> Mantive a sequência das perguntas ou predições?</label></p><p><label><input type="checkbox"> Interpretei o fenômeno investigado?</label></p><p><label><input type="checkbox"> Fundamentei possíveis mecanismos na literatura?</label></p><p><label><input type="checkbox"> Utilizei referências para construir um raciocínio?</label></p><p><label><input type="checkbox"> Considerei explicações alternativas?</label></p><p><label><input type="checkbox"> Discuti resultados inesperados ou inconclusivos?</label></p><p><label><input type="checkbox"> Diferenciei evidências, interpretações e especulações?</label></p><p><label><input type="checkbox"> Respeitei o delineamento?</label></p><p><label><input type="checkbox"> Expliquei as consequências das limitações?</label></p><p><label><input type="checkbox"> Apresentei implicações sustentadas?</label></p><p><label><input type="checkbox"> Deixei clara a contribuição científica?</label></p></section>
+<p>A ciência avança quando utilizamos as evidências para ampliar nossa compreensão dos fenômenos investigados.</p>
+<p><strong>Uma boa discussão não apenas explica os resultados de uma pesquisa. Ela mostra como esses resultados contribuem para compreender o mundo.</strong></p>
+</section>
+<section id="quer-saber-mais" class="level2">
+<h2 class="anchored" data-anchor-id="quer-saber-mais">Quer saber mais?</h2>
+<p><a href="../biblioteca.html?ref=ESC-4117cff873f6ea6e73e314421b1b140d">Mensh e Kording (2017)</a>. Ten simple rules for structuring papers. <a href="https://doi.org/10.1371/journal.pcbi.1005619">Artigo original</a>.</p>
+<p>Leitura complementar sugerida: <a href="https://doi.org/10.1136/bmj.318.7193.1224">Docherty e Smith (1999). The case for structuring the discussion of scientific papers</a>.</p>
+<p>Manual do Cientista. Esboço de um artigo científico (2023) e Cadernos de Ativação.</p>
+<nav class="learn-next"><a href="conclusao-artigo-cientifico.html">Continue aprendendo: Como escrever a conclusão de um artigo científico? →</a><a href="resultados-artigo-cientifico.html">Revise: Como escrever os resultados de um artigo científico? →</a></nav><section class="learn-footer"><img src="../identidade/logo_iris.svg" width="58" alt="Iris"><p class="learn-kicker" style="color:#526f91">EM BREVE · PLATAFORMA <i>IRIS</i></p><h2 class="anchored">Quer estar entre os primeiros a conhecer a <i>Iris</i>?</h2><p>Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.</p><p>Participe do lançamento. Cadastro gratuito e sem compromisso.</p><a class="iris-button" href="../conheca-iris.html" target="_blank" rel="noopener noreferrer">Quero participar do lançamento →</a></section>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<style>.iris-consent[hidden]{display:none!important}.iris-consent{position:fixed;bottom:1rem;right:1rem;z-index:9999;width:min(420px,calc(100% - 2rem));max-height:80vh;overflow:auto;background:#fff;color:#071D3C;border:1px solid #98BFCC;border-radius:12px;padding:1rem;box-shadow:0 4px 24px #071d3c33;font-size:.9rem}.iris-consent p{margin:.5rem 0}.iris-consent-actions{display:flex;gap:.75rem}.iris-consent-actions button{flex:1;background:#071D3C;color:white;border:1px solid #071D3C;border-radius:6px;padding:.55rem}.iris-consent-settings{background:transparent;color:inherit;border:0;text-decoration:underline;font-size:.85rem;padding:.5rem;display:block;margin:auto}</style>
+<script>(()=> {
+"use strict";
+const id="G-90KYHZPX35", key="iris.analytics.consent.v1";
+let active=false;
+const read=()=>{try{return localStorage.getItem(key)}catch{return null}};
+const save=v=>{try{localStorage.setItem(key,v)}catch{}};
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
+ window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+ window.gtag("js",new Date());
+ const url=new URL(location.href);
+ for(const k of [...url.searchParams.keys()])if(!["utm_source","utm_medium","utm_campaign"].includes(k))url.searchParams.delete(k);
+ url.hash="";
+ window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:url.href});
+ const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.append(s);
+}
+function choose(v){
+ save(v);panel.hidden=true;
+ if(v==="yes"){window["ga-disable-"+id]=false;start()}
+ else {window["ga-disable-"+id]=true;if(active){window.gtag("consent","update",{analytics_storage:"denied"});for(const c of document.cookie.split(";")){const n=c.split("=")[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const path of ["/","/biblioteca-iris/"])for(const domain of ["","; domain="+location.hostname])document.cookie=n+"=; Max-Age=0; path="+path+domain}}location.reload()}}
+}
+const panel=document.createElement("section");panel.className="iris-consent";panel.setAttribute("aria-label","Preferências de privacidade");panel.hidden=true;
+panel.innerHTML='<strong>Privacidade e cookies</strong><p>Com sua autorização, usamos o Google Analytics para entender os acessos e melhorar a biblioteca. A recusa não limita o acesso. Não usamos esta integração para publicidade. Você pode alterar sua escolha a qualquer momento.</p><p><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a></p><div class="iris-consent-actions"><button type="button" data-choice="no">Recusar</button><button type="button" data-choice="yes">Aceitar</button></div>';
+const settings=document.createElement("button");settings.type="button";settings.className="iris-consent-settings";settings.textContent="Preferências de cookies";settings.addEventListener("click",()=>{panel.hidden=!panel.hidden;if(!panel.hidden)panel.querySelector("button").focus()});
+document.body.append(panel);(document.querySelector("footer")||document.body).append(settings);
+panel.addEventListener("click",e=>{const v=e.target.dataset.choice;if(v){choose(v);settings.focus()}});
+const choice=read();if(choice==="yes")start();else if(choice!=="no")panel.hidden=false;
+document.addEventListener("click",e=>{if(!active||window["ga-disable-"+id])return;const a=e.target.closest?.("a[href]");if(!a)return;const u=new URL(a.href,location.href);if(u.origin===location.origin&&u.pathname.endsWith("/conheca-iris.html"))window.gtag("event","conhecer_iris");if(u.hostname==="forms.gle"&&u.pathname==="/2bnByKqguGA25pFb9")window.gtag("event","pre_lancamento_click")});
+})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/btf-solucoes\.github\.io\/biblioteca-iris\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Produzido por Manual do Cientista · Rigor científico · Aprendizagem · Autonomia <br><small>A Biblioteca Científica <i>Iris</i> realiza a curadoria de recursos científicos e educacionais disponíveis na internet. Não hospeda nem redistribui obras de terceiros, direcionando os usuários às fontes externas. Os direitos autorais dos materiais referenciados pertencem aos seus respectivos titulares.</small></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Como avaliar os pressupostos dos modelos estatísticos? | Iris</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../identidade/iris.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1b637a4abe116614800b1c0d1e4859b0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../identidade/styles.css">
+<!-- iris-seo:start -->
+<meta name="description" content="Aprenda a avaliar normalidade, homocedasticidade, heterocedasticidade e multicolinearidade em R.">
+<link rel="canonical" href="https://btf-solucoes.github.io/biblioteca-iris/aprenda/diagnosticos-pressupostos.html">
+<meta property="og:title" content="Como avaliar os pressupostos dos modelos estatísticos? | Iris">
+<meta property="og:description" content="Aprenda a avaliar normalidade, homocedasticidade, heterocedasticidade e multicolinearidade em R.">
+<meta property="og:url" content="https://btf-solucoes.github.io/biblioteca-iris/aprenda/diagnosticos-pressupostos.html">
+<meta property="og:site_name" content="Biblioteca Científica Iris">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Biblioteca Científica Iris — A ciência começa com uma pergunta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Como avaliar os pressupostos dos modelos estatísticos? | Iris">
+<meta name="twitter:description" content="Aprenda a avaliar normalidade, homocedasticidade, heterocedasticidade e multicolinearidade em R.">
+<meta name="twitter:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta name="twitter:image:alt" content="Biblioteca Científica Iris">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization", "name": "Manual do Cientista", "url": "https://btf-solucoes.github.io/biblioteca-iris/"}, {"@type": "WebSite", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#website", "name": "Biblioteca Científica Iris", "url": "https://btf-solucoes.github.io/biblioteca-iris/", "inLanguage": "pt-BR", "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}}, {"@type": "Article", "@id": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/diagnosticos-pressupostos.html#page", "url": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/diagnosticos-pressupostos.html", "name": "Como avaliar os pressupostos dos modelos estatísticos? | Iris", "description": "Aprenda a avaliar normalidade, homocedasticidade, heterocedasticidade e multicolinearidade em R.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#website"}, "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}, "headline": "Como avaliar os pressupostos dos modelos estatísticos?"}]}</script>
+<!-- iris-seo:end -->
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo light-content">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Iris</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../materiais/pacotes-r.html"> 
+<span class="menu-text">Pacotes R</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<header class="learn-header"><nav><a href="../index.html">Início</a> / <a href="../aprenda.html">Comece a aprender</a></nav><div class="learn-kicker">DIAGNÓSTICO DE MODELOS</div><h1>Como avaliar os pressupostos dos modelos estatísticos?</h1><p>Manual do Cientista</p></header>
+<div class="learn-article">
+<p>Imagine que você esteja investigando a relação entre a concentração de oxigênio dissolvido e a riqueza de espécies de macroinvertebrados aquáticos em riachos.</p>
+<p>Você ajustou um modelo estatístico e encontrou uma associação significativa. Mas será que o modelo representa adequadamente essa relação?</p>
+<p>Como vimos no texto <a href="pressupostos-estatisticos.html">O que são pressupostos estatísticos?</a>, avaliar as condições de aplicação dos métodos é uma etapa importante da análise.</p>
+<section id="o-que-é-normalidade-dos-resíduos" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-é-normalidade-dos-resíduos">1. O que é normalidade dos resíduos?</h2>
+<p>Em determinados modelos estatísticos, como os modelos lineares gaussianos clássicos, assume-se que os erros, condicionados às variáveis explicativas, seguem uma distribuição normal. Como os erros verdadeiros não são diretamente observáveis, utilizamos os resíduos para avaliar se essa condição é plausível. A normalidade é particularmente importante para a inferência clássica exata em amostras finitas (Faraway, 2002).</p>
+<p>Isso não significa que a variável resposta precisa apresentar distribuição normal.</p>
+<section id="como-avaliar-a-normalidade" class="level3">
+<h3 class="anchored" data-anchor-id="como-avaliar-a-normalidade">Como avaliar a normalidade?</h3>
+<p>O gráfico quantil-quantil (Q-Q) compara quantis observados com quantis teóricos. Pontos próximos à linha são compatíveis com a distribuição de referência; desvios sistemáticos podem indicar assimetria ou diferenças nas caudas.</p>
+<section class="learn-diagram"><h3 class="anchored">Gráfico Q-Q</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px"><div><svg viewbox="0 0 165 150" role="img" aria-label="Gráfico Q-Q: padrão de referência" style="width:100%"><path d="M24 8 V130 H158" stroke="currentColor" fill="none"></path><path d="M28 120 L152 20" stroke="#98BFCC" stroke-dasharray="4 3"></path><circle cx="28" cy="120" r="2" fill="#526F91"></circle><circle cx="30.81818181818182" cy="117.40253424481583" r="2" fill="#526F91"></circle><circle cx="33.63636363636364" cy="118.297241347968" r="2" fill="#526F91"></circle><circle cx="36.45454545454545" cy="114.25061178976155" r="2" fill="#526F91"></circle><circle cx="39.27272727272727" cy="110.58393085346421" r="2" fill="#526F91"></circle><circle cx="42.09090909090909" cy="109.87560513707669" r="2" fill="#526F91"></circle><circle cx="44.90909090909091" cy="104.66686602467864" r="2" fill="#526F91"></circle><circle cx="47.72727272727273" cy="101.79333889242585" r="2" fill="#526F91"></circle><circle cx="50.54545454545455" cy="102.05286465372575" r="2" fill="#526F91"></circle><circle cx="53.36363636363636" cy="98.17025388824658" r="2" fill="#526F91"></circle><circle cx="56.18181818181819" cy="97.21261710342212" r="2" fill="#526F91"></circle><circle cx="59" cy="97.70251304973083" r="2" fill="#526F91"></circle><circle cx="61.81818181818182" cy="93.12169248845294" r="2" fill="#526F91"></circle><circle cx="64.63636363636363" cy="91.34778673144694" r="2" fill="#526F91"></circle><circle cx="67.45454545454545" cy="89.81488029655593" r="2" fill="#526F91"></circle><circle cx="70.27272727272728" cy="83.9354097989342" r="2" fill="#526F91"></circle><circle cx="73.0909090909091" cy="82.35655224067045" r="2" fill="#526F91"></circle><circle cx="75.9090909090909" cy="81.09914975057288" r="2" fill="#526F91"></circle><circle cx="78.72727272727272" cy="76.72249996947383" r="2" fill="#526F91"></circle><circle cx="81.54545454545455" cy="77.16398507126735" r="2" fill="#526F91"></circle><circle cx="84.36363636363637" cy="76.42105191031796" r="2" fill="#526F91"></circle><circle cx="87.18181818181819" cy="72.22740840887118" r="2" fill="#526F91"></circle><circle cx="90" cy="72.06564022168428" r="2" fill="#526F91"></circle><circle cx="92.81818181818181" cy="69.21810602349638" r="2" fill="#526F91"></circle><circle cx="95.63636363636364" cy="63.761882997986" r="2" fill="#526F91"></circle><circle cx="98.45454545454545" cy="63.04862311542802" r="2" fill="#526F91"></circle><circle cx="101.27272727272727" cy="59.87131180073467" r="2" fill="#526F91"></circle><circle cx="104.0909090909091" cy="55.9119165725998" r="2" fill="#526F91"></circle><circle cx="106.9090909090909" cy="56.976917599061444" r="2" fill="#526F91"></circle><circle cx="109.72727272727273" cy="54.66944844254514" r="2" fill="#526F91"></circle><circle cx="112.54545454545455" cy="51.71725288935281" r="2" fill="#526F91"></circle><circle cx="115.36363636363636" cy="52.37094007246377" r="2" fill="#526F91"></circle><circle cx="118.18181818181819" cy="48.26029884845081" r="2" fill="#526F91"></circle><circle cx="121" cy="44.16641633380311" r="2" fill="#526F91"></circle><circle cx="123.81818181818181" cy="43.5183207336764" r="2" fill="#526F91"></circle><circle cx="126.63636363636364" cy="38.64951902982902" r="2" fill="#526F91"></circle><circle cx="129.45454545454544" cy="35.78538133156744" r="2" fill="#526F91"></circle><circle cx="132.27272727272725" cy="36.42425730651324" r="2" fill="#526F91"></circle><circle cx="135.0909090909091" cy="32.812446460106955" r="2" fill="#526F91"></circle><circle cx="137.9090909090909" cy="31.555289348653567" r="2" fill="#526F91"></circle><circle cx="140.72727272727275" cy="32.008967052345966" r="2" fill="#526F91"></circle><circle cx="143.54545454545456" cy="27.228058439752118" r="2" fill="#526F91"></circle><circle cx="146.36363636363637" cy="24.960421282181393" r="2" fill="#526F91"></circle><circle cx="149.1818181818182" cy="23.528662418496374" r="2" fill="#526F91"></circle><circle cx="152" cy="17.75591861863426" r="2" fill="#526F91"></circle><text x="90" y="145" text-anchor="middle" font-size="9" fill="currentColor">Quantis teóricos</text></svg><strong>Padrão de referência</strong></div><div><svg viewbox="0 0 165 150" role="img" aria-label="Gráfico Q-Q: possível desvio" style="width:100%"><path d="M24 8 V130 H158" stroke="currentColor" fill="none"></path><path d="M28 120 L152 20" stroke="#98BFCC" stroke-dasharray="4 3"></path><circle cx="28" cy="102" r="2" fill="#526F91"></circle><circle cx="30.81818181818182" cy="102.07193839218633" r="2" fill="#526F91"></circle><circle cx="33.63636363636364" cy="101.93087903831706" r="2" fill="#526F91"></circle><circle cx="36.45454545454545" cy="101.58696468820436" r="2" fill="#526F91"></circle><circle cx="39.27272727272727" cy="101.05033809166041" r="2" fill="#526F91"></circle><circle cx="42.09090909090909" cy="100.33114199849737" r="2" fill="#526F91"></circle><circle cx="44.90909090909091" cy="99.43951915852742" r="2" fill="#526F91"></circle><circle cx="47.72727272727273" cy="98.38561232156273" r="2" fill="#526F91"></circle><circle cx="50.54545454545455" cy="97.17956423741548" r="2" fill="#526F91"></circle><circle cx="53.36363636363636" cy="95.83151765589783" r="2" fill="#526F91"></circle><circle cx="56.18181818181819" cy="94.35161532682194" r="2" fill="#526F91"></circle><circle cx="59" cy="92.75" r="2" fill="#526F91"></circle><circle cx="61.81818181818182" cy="91.03681442524417" r="2" fill="#526F91"></circle><circle cx="64.63636363636363" cy="89.22220135236664" r="2" fill="#526F91"></circle><circle cx="67.45454545454545" cy="87.31630353117957" r="2" fill="#526F91"></circle><circle cx="70.27272727272728" cy="85.32926371149512" r="2" fill="#526F91"></circle><circle cx="73.0909090909091" cy="83.27122464312546" r="2" fill="#526F91"></circle><circle cx="75.9090909090909" cy="81.1523290758828" r="2" fill="#526F91"></circle><circle cx="78.72727272727272" cy="78.98271975957927" r="2" fill="#526F91"></circle><circle cx="81.54545454545455" cy="76.77253944402705" r="2" fill="#526F91"></circle><circle cx="84.36363636363637" cy="74.53193087903831" r="2" fill="#526F91"></circle><circle cx="87.18181818181819" cy="72.27103681442526" r="2" fill="#526F91"></circle><circle cx="90" cy="70" r="2" fill="#526F91"></circle><circle cx="92.81818181818181" cy="67.72896318557474" r="2" fill="#526F91"></circle><circle cx="95.63636363636364" cy="65.46806912096169" r="2" fill="#526F91"></circle><circle cx="98.45454545454545" cy="63.227460555972954" r="2" fill="#526F91"></circle><circle cx="101.27272727272727" cy="61.01728024042073" r="2" fill="#526F91"></circle><circle cx="104.0909090909091" cy="58.8476709241172" r="2" fill="#526F91"></circle><circle cx="106.9090909090909" cy="56.728775356874536" r="2" fill="#526F91"></circle><circle cx="109.72727272727273" cy="54.670736288504884" r="2" fill="#526F91"></circle><circle cx="112.54545454545455" cy="52.68369646882043" r="2" fill="#526F91"></circle><circle cx="115.36363636363636" cy="50.77779864763336" r="2" fill="#526F91"></circle><circle cx="118.18181818181819" cy="48.96318557475582" r="2" fill="#526F91"></circle><circle cx="121" cy="47.25" r="2" fill="#526F91"></circle><circle cx="123.81818181818181" cy="45.648384673178064" r="2" fill="#526F91"></circle><circle cx="126.63636363636364" cy="44.16848234410218" r="2" fill="#526F91"></circle><circle cx="129.45454545454544" cy="42.82043576258453" r="2" fill="#526F91"></circle><circle cx="132.27272727272725" cy="41.61438767843726" r="2" fill="#526F91"></circle><circle cx="135.0909090909091" cy="40.56048084147258" r="2" fill="#526F91"></circle><circle cx="137.9090909090909" cy="39.66885800150263" r="2" fill="#526F91"></circle><circle cx="140.72727272727275" cy="38.9496619083396" r="2" fill="#526F91"></circle><circle cx="143.54545454545456" cy="38.41303531179564" r="2" fill="#526F91"></circle><circle cx="146.36363636363637" cy="38.06912096168294" r="2" fill="#526F91"></circle><circle cx="149.1818181818182" cy="37.92806160781367" r="2" fill="#526F91"></circle><circle cx="152" cy="38" r="2" fill="#526F91"></circle><text x="90" y="145" text-anchor="middle" font-size="9" fill="currentColor">Quantis teóricos</text></svg><strong>Possível desvio</strong></div></div><p>Representações hipotéticas, não resultados do banco iris.</p></section>
+<p>Histogramas também ajudam a visualizar a distribuição, embora dependam da escolha das classes. O teste de Shapiro-Wilk (Shapiro e Wilk, 1965) investiga a hipótese de normalidade sob suas condições de aplicação. Um resultado não significativo não comprova normalidade, e um resultado significativo não implica automaticamente inadequação do modelo. Resíduos ajustados não são uma amostra independente de erros; interprete o teste como diagnóstico complementar.</p>
+<p>GLMs binomiais e de Poisson não exigem normalidade dos resíduos brutos. Para modelos compatíveis, podemos utilizar resíduos simulados com DHARMa.</p>
+</section>
+</section>
+<section id="o-que-é-homogeneidade-de-variâncias" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-é-homogeneidade-de-variâncias">2. O que é homogeneidade de variâncias?</h2>
+<p>A homogeneidade de variâncias, ou homocedasticidade, ocorre quando a variância condicional dos erros é constante entre grupos ou ao longo dos valores das variáveis explicativas. A dispersão em torno da média esperada pelo modelo é semelhante nas condições investigadas (Faraway, 2002, §7.6).</p>
+<p>Imagine três categorias de riachos. Elas podem ter médias diferentes de oxigênio dissolvido e variâncias iguais.</p>
+<section class="learn-diagram"><h3 class="anchored">Dispersão entre grupos</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px"><div><svg viewbox="0 0 165 150" style="width:100%" role="img" aria-label="Dispersões semelhantes"><path d="M20 8 V125 H160" stroke="currentColor" fill="none"></path><path d="M45 45 V105" stroke="#526F91"></path><rect x="32" y="60" width="26" height="30" fill="#98BFCC" stroke="#526F91"></rect><path d="M32 75 h26" stroke="#171B32"></path><text x="45" y="140" text-anchor="middle" font-size="10" fill="currentColor">A</text><path d="M90 37 V97" stroke="#526F91"></path><rect x="77" y="52" width="26" height="30" fill="#98BFCC" stroke="#526F91"></rect><path d="M77 67 h26" stroke="#171B32"></path><text x="90" y="140" text-anchor="middle" font-size="10" fill="currentColor">B</text><path d="M135 29 V89" stroke="#526F91"></path><rect x="122" y="44" width="26" height="30" fill="#98BFCC" stroke="#526F91"></rect><path d="M122 59 h26" stroke="#171B32"></path><text x="135" y="140" text-anchor="middle" font-size="10" fill="currentColor">C</text></svg><strong>Variabilidade semelhante</strong></div><div><svg viewbox="0 0 165 150" style="width:100%" role="img" aria-label="Dispersões diferentes"><path d="M20 8 V125 H160" stroke="currentColor" fill="none"></path><path d="M45 61 V89" stroke="#526F91"></path><rect x="32" y="68" width="26" height="14" fill="#98BFCC" stroke="#526F91"></rect><path d="M32 75 h26" stroke="#171B32"></path><text x="45" y="140" text-anchor="middle" font-size="10" fill="currentColor">A</text><path d="M90 35 V99" stroke="#526F91"></path><rect x="77" y="51" width="26" height="32" fill="#98BFCC" stroke="#526F91"></rect><path d="M77 67 h26" stroke="#171B32"></path><text x="90" y="140" text-anchor="middle" font-size="10" fill="currentColor">B</text><path d="M135 9 V109" stroke="#526F91"></path><rect x="122" y="34" width="26" height="50" fill="#98BFCC" stroke="#526F91"></rect><path d="M122 59 h26" stroke="#171B32"></path><text x="135" y="140" text-anchor="middle" font-size="10" fill="currentColor">C</text></svg><strong>Variabilidade diferente</strong></div></div><p>Boxplots esquemáticos de grupos hipotéticos.</p></section>
+<p>A homogeneidade não significa igualdade de médias. Em comparações entre grupos, boxplots, Levene, Bartlett e Fligner-Killeen são ferramentas úteis. Bartlett é sensível à não normalidade; a versão de Levene baseada na mediana (Brown e Forsythe, 1974) e Fligner-Killeen são alternativas menos sensíveis a certos desvios.</p>
+</section>
+<section id="o-que-é-heterocedasticidade" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-é-heterocedasticidade">3. O que é heterocedasticidade?</h2>
+<p>A heterocedasticidade ocorre quando a variância condicional dos erros não é constante, podendo variar entre grupos ou em função das variáveis explicativas.</p>
+<p>Na regressão linear por mínimos quadrados, pode reduzir a eficiência das estimativas e comprometer erros-padrão convencionais, intervalos de confiança e valores de p, sem necessariamente enviesar os coeficientes quando a média condicional dos erros é zero (Faraway, 2002, §7.6).</p>
+<section class="learn-diagram"><h3 class="anchored">Resíduos versus valores ajustados</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px"><div><svg viewbox="0 0 165 150" role="img" aria-label="Resíduos versus valores ajustados: padrão de referência" style="width:100%"><path d="M24 8 V130 H158" stroke="currentColor" fill="none"></path><path d="M24 70 H158" stroke="#98BFCC" stroke-dasharray="4 3"></path><circle cx="28" cy="70" r="2" fill="#526F91"></circle><circle cx="30.81818181818182" cy="66.75261517543095" r="2" fill="#526F91"></circle><circle cx="33.63636363636364" cy="98.42695893422547" r="2" fill="#526F91"></circle><circle cx="36.45454545454545" cy="80.68793607943358" r="2" fill="#526F91"></circle><circle cx="39.27272727272727" cy="66.748399443733" r="2" fill="#526F91"></circle><circle cx="42.09090909090909" cy="82.39241500713051" r="2" fill="#526F91"></circle><circle cx="44.90909090909091" cy="53.03229661042273" r="2" fill="#526F91"></circle><circle cx="47.72727272727273" cy="47.02429801516759" r="2" fill="#526F91"></circle><circle cx="50.54545454545455" cy="72.34682835543934" r="2" fill="#526F91"></circle><circle cx="53.36363636363636" cy="56.24799342792033" r="2" fill="#526F91"></circle><circle cx="56.18181818181819" cy="69.39889830694845" r="2" fill="#526F91"></circle><circle cx="59" cy="97.02513049730823" r="2" fill="#526F91"></circle><circle cx="61.81818181818182" cy="73.94419761180222" r="2" fill="#526F91"></circle><circle cx="64.63636363636363" cy="78.93241276901489" r="2" fill="#526F91"></circle><circle cx="67.45454545454545" cy="86.33062114737743" r="2" fill="#526F91"></circle><circle cx="70.27272727272728" cy="50.263188898432915" r="2" fill="#526F91"></circle><circle cx="73.0909090909091" cy="57.201886043068285" r="2" fill="#526F91"></circle><circle cx="75.9090909090909" cy="67.35513386936498" r="2" fill="#526F91"></circle><circle cx="78.72727272727272" cy="46.31590878564734" r="2" fill="#526F91"></circle><circle cx="81.54545454545455" cy="73.4580325308553" r="2" fill="#526F91"></circle><circle cx="84.36363636363637" cy="88.75597364863414" r="2" fill="#526F91"></circle><circle cx="87.18181818181819" cy="69.5468113614391" r="2" fill="#526F91"></circle><circle cx="90" cy="90.6564022168428" r="2" fill="#526F91"></circle><circle cx="92.81818181818181" cy="84.90833296223659" r="2" fill="#526F91"></circle><circle cx="95.63636363636364" cy="53.07337543440549" r="2" fill="#526F91"></circle><circle cx="98.45454545454545" cy="68.66804933609839" r="2" fill="#526F91"></circle><circle cx="101.27272727272727" cy="59.622208916437614" r="2" fill="#526F91"></circle><circle cx="104.0909090909091" cy="42.75552936236165" r="2" fill="#526F91"></circle><circle cx="106.9090909090909" cy="76.13281235425077" r="2" fill="#526F91"></circle><circle cx="109.72727272727273" cy="75.78539351636047" r="2" fill="#526F91"></circle><circle cx="112.54545454545455" cy="68.99071071170997" r="2" fill="#526F91"></circle><circle cx="115.36363636363636" cy="98.25485527009218" r="2" fill="#526F91"></circle><circle cx="118.18181818181819" cy="79.87571575723541" r="2" fill="#526F91"></circle><circle cx="121" cy="61.664163338031116" r="2" fill="#526F91"></circle><circle cx="123.81818181818181" cy="77.91048006403663" r="2" fill="#526F91"></circle><circle cx="126.63636363636364" cy="51.94973575283568" r="2" fill="#526F91"></circle><circle cx="129.45454545454544" cy="46.03563149749255" r="2" fill="#526F91"></circle><circle cx="132.27272727272725" cy="75.15166397422337" r="2" fill="#526F91"></circle><circle cx="135.0909090909091" cy="61.76082823743312" r="2" fill="#526F91"></circle><circle cx="137.9090909090909" cy="71.91652985017205" r="2" fill="#526F91"></circle><circle cx="140.72727272727275" cy="99.18057961436874" r="2" fill="#526F91"></circle><circle cx="143.54545454545456" cy="74.09876621570305" r="2" fill="#526F91"></circle><circle cx="146.36363636363637" cy="74.14966736726845" r="2" fill="#526F91"></circle><circle cx="149.1818181818182" cy="82.5593514576911" r="2" fill="#526F91"></circle><circle cx="152" cy="47.55918618634263" r="2" fill="#526F91"></circle><text x="90" y="145" text-anchor="middle" font-size="9" fill="currentColor">Valores ajustados</text></svg><strong>Padrão de referência</strong></div><div><svg viewbox="0 0 165 150" role="img" aria-label="Resíduos versus valores ajustados: possível desvio" style="width:100%"><path d="M24 8 V130 H158" stroke="currentColor" fill="none"></path><path d="M24 70 H158" stroke="#98BFCC" stroke-dasharray="4 3"></path><circle cx="28" cy="70" r="2" fill="#526F91"></circle><circle cx="30.81818181818182" cy="69.35052303508618" r="2" fill="#526F91"></circle><circle cx="33.63636363636364" cy="76.63295708465262" r="2" fill="#526F91"></circle><circle cx="36.45454545454545" cy="72.85011628784896" r="2" fill="#526F91"></circle><circle cx="39.27272727272727" cy="69.0245198331199" r="2" fill="#526F91"></circle><circle cx="42.09090909090909" cy="74.13080500237683" r="2" fill="#526F91"></circle><circle cx="44.90909090909091" cy="63.778508757155" r="2" fill="#526F91"></circle><circle cx="47.72727272727273" cy="60.80971920606704" r="2" fill="#526F91"></circle><circle cx="50.54545454545455" cy="71.01695895402372" r="2" fill="#526F91"></circle><circle cx="53.36363636363636" cy="63.582396933029486" r="2" fill="#526F91"></circle><circle cx="56.18181818181819" cy="69.69944915347422" r="2" fill="#526F91"></circle><circle cx="59" cy="84.41340293189772" r="2" fill="#526F91"></circle><circle cx="61.81818181818182" cy="72.23504531335459" r="2" fill="#526F91"></circle><circle cx="64.63636363636363" cy="75.35944766140894" r="2" fill="#526F91"></circle><circle cx="67.45454545454545" cy="80.34272672667237" r="2" fill="#526F91"></circle><circle cx="70.27272727272728" cy="56.84212593228861" r="2" fill="#526F91"></circle><circle cx="73.0909090909091" cy="61.0413202301478" r="2" fill="#526F91"></circle><circle cx="75.9090909090909" cy="68.06043150420098" r="2" fill="#526F91"></circle><circle cx="78.72727272727272" cy="51.84219673566297" r="2" fill="#526F91"></circle><circle cx="81.54545454545455" cy="72.76642602468424" r="2" fill="#526F91"></circle><circle cx="84.36363636363637" cy="85.62997804052846" r="2" fill="#526F91"></circle><circle cx="87.18181818181819" cy="69.60723651324722" r="2" fill="#526F91"></circle><circle cx="90" cy="88.59076199515852" r="2" fill="#526F91"></circle><circle cx="92.81818181818181" cy="83.91444409808747" r="2" fill="#526F91"></circle><circle cx="95.63636363636364" cy="53.637596253258636" r="2" fill="#526F91"></circle><circle cx="98.45454545454545" cy="68.66804933609839" r="2" fill="#526F91"></circle><circle cx="101.27272727272727" cy="59.276282546985534" r="2" fill="#526F91"></circle><circle cx="104.0909090909091" cy="40.939231319852425" r="2" fill="#526F91"></circle><circle cx="106.9090909090909" cy="76.74609358967585" r="2" fill="#526F91"></circle><circle cx="109.72727272727273" cy="76.55677931854186" r="2" fill="#526F91"></circle><circle cx="112.54545454545455" cy="68.8224958303283" r="2" fill="#526F91"></circle><circle cx="115.36363636363636" cy="103.9058263241106" r="2" fill="#526F91"></circle><circle cx="118.18181818181819" cy="82.18004943392367" r="2" fill="#526F91"></circle><circle cx="121" cy="59.44127356150608" r="2" fill="#526F91"></circle><circle cx="123.81818181818181" cy="80.28362408324762" r="2" fill="#526F91"></circle><circle cx="126.63636363636364" cy="45.93298100378091" r="2" fill="#526F91"></circle><circle cx="129.45454545454544" cy="37.24869637990649" r="2" fill="#526F91"></circle><circle cx="132.27272727272725" cy="77.21232956391272" r="2" fill="#526F91"></circle><circle cx="135.0909090909091" cy="58.19052047365413" r="2" fill="#526F91"></circle><circle cx="137.9090909090909" cy="72.81091044691901" r="2" fill="#526F91"></circle><circle cx="140.72727272727275" cy="113.7708694215531" r="2" fill="#526F91"></circle><circle cx="143.54545454545456" cy="76.28477486407802" r="2" fill="#526F91"></circle><circle cx="146.36363636363637" cy="76.5011455420539" r="2" fill="#526F91"></circle><circle cx="149.1818181818182" cy="90.09496233230576" r="2" fill="#526F91"></circle><circle cx="152" cy="33.34667077102629" r="2" fill="#526F91"></circle><text x="90" y="145" text-anchor="middle" font-size="9" fill="currentColor">Valores ajustados</text></svg><strong>Possível desvio</strong></div></div><p>Representações hipotéticas, não resultados do banco iris.</p></section>
+<p>O formato de funil é um possível sinal, não uma prova. Mesmo sob homocedasticidade, a variância dos resíduos brutos depende da alavancagem: no modelo linear usual, ela é dada por <span class="math inline">\(\sigma^2(1-h_{ii})\)</span>. Resíduos padronizados ajudam a considerar essa diferença, mas não corrigem heterocedasticidade dos erros.</p>
+<p>Podemos investigar a variância com o teste de Breusch-Pagan (1979). Dependendo do problema, podemos utilizar erros-padrão robustos, estruturas de variância ou transformações justificadas. Para comparações entre grupos, Welch é uma alternativa à hipótese de variância comum.</p>
+<p>Em GLMs, a relação média-variância depende da família: na Poisson, a variância condicional é igual à média condicional. Não aplique automaticamente os critérios gaussianos.</p>
+</section>
+<section id="o-que-é-multicolinearidade" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-é-multicolinearidade">4. O que é multicolinearidade?</h2>
+<p>A multicolinearidade ocorre quando uma variável explicativa pode ser representada, de forma exata ou aproximada, por uma combinação linear de outras variáveis explicativas. Quando essa relação é forte, torna-se difícil estimar separadamente as associações com a resposta. Na colinearidade perfeita, os coeficientes não são todos identificáveis de forma única por mínimos quadrados (Faraway, 2002, §9.4).</p>
+<section class="learn-diagram"><h3 class="anchored">Relações entre variáveis explicativas</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px"><div><svg viewbox="0 0 165 150" role="img" aria-label="Relações entre variáveis explicativas: padrão de referência" style="width:100%"><path d="M24 8 V130 H158" stroke="currentColor" fill="none"></path><circle cx="28" cy="20" r="2" fill="#526F91"></circle><circle cx="30.81818181818182" cy="73" r="2" fill="#526F91"></circle><circle cx="33.63636363636364" cy="26" r="2" fill="#526F91"></circle><circle cx="36.45454545454545" cy="79" r="2" fill="#526F91"></circle><circle cx="39.27272727272727" cy="32" r="2" fill="#526F91"></circle><circle cx="42.09090909090909" cy="85" r="2" fill="#526F91"></circle><circle cx="44.90909090909091" cy="38" r="2" fill="#526F91"></circle><circle cx="47.72727272727273" cy="91" r="2" fill="#526F91"></circle><circle cx="50.54545454545455" cy="44" r="2" fill="#526F91"></circle><circle cx="53.36363636363636" cy="97" r="2" fill="#526F91"></circle><circle cx="56.18181818181819" cy="50" r="2" fill="#526F91"></circle><circle cx="59" cy="103" r="2" fill="#526F91"></circle><circle cx="61.81818181818182" cy="56" r="2" fill="#526F91"></circle><circle cx="64.63636363636363" cy="109" r="2" fill="#526F91"></circle><circle cx="67.45454545454545" cy="62" r="2" fill="#526F91"></circle><circle cx="70.27272727272728" cy="115" r="2" fill="#526F91"></circle><circle cx="73.0909090909091" cy="68" r="2" fill="#526F91"></circle><circle cx="75.9090909090909" cy="21" r="2" fill="#526F91"></circle><circle cx="78.72727272727272" cy="74" r="2" fill="#526F91"></circle><circle cx="81.54545454545455" cy="27" r="2" fill="#526F91"></circle><circle cx="84.36363636363637" cy="80" r="2" fill="#526F91"></circle><circle cx="87.18181818181819" cy="33" r="2" fill="#526F91"></circle><circle cx="90" cy="86" r="2" fill="#526F91"></circle><circle cx="92.81818181818181" cy="39" r="2" fill="#526F91"></circle><circle cx="95.63636363636364" cy="92" r="2" fill="#526F91"></circle><circle cx="98.45454545454545" cy="45" r="2" fill="#526F91"></circle><circle cx="101.27272727272727" cy="98" r="2" fill="#526F91"></circle><circle cx="104.0909090909091" cy="51" r="2" fill="#526F91"></circle><circle cx="106.9090909090909" cy="104" r="2" fill="#526F91"></circle><circle cx="109.72727272727273" cy="57" r="2" fill="#526F91"></circle><circle cx="112.54545454545455" cy="110" r="2" fill="#526F91"></circle><circle cx="115.36363636363636" cy="63" r="2" fill="#526F91"></circle><circle cx="118.18181818181819" cy="116" r="2" fill="#526F91"></circle><circle cx="121" cy="69" r="2" fill="#526F91"></circle><circle cx="123.81818181818181" cy="22" r="2" fill="#526F91"></circle><circle cx="126.63636363636364" cy="75" r="2" fill="#526F91"></circle><circle cx="129.45454545454544" cy="28" r="2" fill="#526F91"></circle><circle cx="132.27272727272725" cy="81" r="2" fill="#526F91"></circle><circle cx="135.0909090909091" cy="34" r="2" fill="#526F91"></circle><circle cx="137.9090909090909" cy="87" r="2" fill="#526F91"></circle><circle cx="140.72727272727275" cy="40" r="2" fill="#526F91"></circle><circle cx="143.54545454545456" cy="93" r="2" fill="#526F91"></circle><circle cx="146.36363636363637" cy="46" r="2" fill="#526F91"></circle><circle cx="149.1818181818182" cy="99" r="2" fill="#526F91"></circle><circle cx="152" cy="52" r="2" fill="#526F91"></circle><text x="90" y="145" text-anchor="middle" font-size="9" fill="currentColor">Variável X₁</text></svg><strong>Baixa correlação</strong></div><div><svg viewbox="0 0 165 150" role="img" aria-label="Relações entre variáveis explicativas: possível desvio" style="width:100%"><path d="M24 8 V130 H158" stroke="currentColor" fill="none"></path><circle cx="28" cy="120" r="2" fill="#526F91"></circle><circle cx="30.81818181818182" cy="116.64481111908304" r="2" fill="#526F91"></circle><circle cx="33.63636363636364" cy="124.93019843262061" r="2" fill="#526F91"></circle><circle cx="36.45454545454545" cy="116.74446354162939" r="2" fill="#526F91"></circle><circle cx="39.27272727272727" cy="109.8252240570019" r="2" fill="#526F91"></circle><circle cx="42.09090909090909" cy="112.76716863874047" r="2" fill="#526F91"></circle><circle cx="44.90909090909091" cy="100.70773523377727" r="2" fill="#526F91"></circle><circle cx="47.72727272727273" cy="96.43234176263162" r="2" fill="#526F91"></circle><circle cx="50.54545454545455" cy="102.6004579366616" r="2" fill="#526F91"></circle><circle cx="53.36363636363636" cy="94.96145235476132" r="2" fill="#526F91"></circle><circle cx="56.18181818181819" cy="97.0723600417101" r="2" fill="#526F91"></circle><circle cx="59" cy="104.00837683243608" r="2" fill="#526F91"></circle><circle cx="61.81818181818182" cy="94.04200526454012" r="2" fill="#526F91"></circle><circle cx="64.63636363636363" cy="93.43201637755041" r="2" fill="#526F91"></circle><circle cx="67.45454545454545" cy="93.62535856427733" r="2" fill="#526F91"></circle><circle cx="70.27272727272728" cy="79.33015387523521" r="2" fill="#526F91"></circle><circle cx="73.0909090909091" cy="79.37032565071972" r="2" fill="#526F91"></circle><circle cx="75.9090909090909" cy="80.48201432009137" r="2" fill="#526F91"></circle><circle cx="78.72727272727272" cy="71.1962120194582" r="2" fill="#526F91"></circle><circle cx="81.54545454545455" cy="77.97085932846691" r="2" fill="#526F91"></circle><circle cx="84.36363636363637" cy="80.79744576166593" r="2" fill="#526F91"></circle><circle cx="87.18181818181819" cy="72.12166439320698" r="2" fill="#526F91"></circle><circle cx="90" cy="76.88546740561426" r="2" fill="#526F91"></circle><circle cx="92.81818181818181" cy="72.69671704801824" r="2" fill="#526F91"></circle><circle cx="95.63636363636364" cy="59.81233726601395" r="2" fill="#526F91"></circle><circle cx="98.45454545454545" cy="62.737834627184306" r="2" fill="#526F91"></circle><circle cx="101.27272727272727" cy="57.449827214570114" r="2" fill="#526F91"></circle><circle cx="104.0909090909091" cy="49.55487342381751" r="2" fill="#526F91"></circle><circle cx="106.9090909090909" cy="58.40790714838663" r="2" fill="#526F91"></circle><circle cx="109.72727272727273" cy="56.019373596362584" r="2" fill="#526F91"></circle><circle cx="112.54545454545455" cy="51.48175205541847" r="2" fill="#526F91"></circle><circle cx="115.36363636363636" cy="58.96373963548527" r="2" fill="#526F91"></circle><circle cx="118.18181818181819" cy="50.56463252513907" r="2" fill="#526F91"></circle><circle cx="121" cy="42.22138777934371" r="2" fill="#526F91"></circle><circle cx="123.81818181818181" cy="45.36409941528494" r="2" fill="#526F91"></circle><circle cx="126.63636363636364" cy="34.437790705490684" r="2" fill="#526F91"></circle><circle cx="129.45454545454544" cy="30.19369534764904" r="2" fill="#526F91"></circle><circle cx="132.27272727272725" cy="37.62631223383203" r="2" fill="#526F91"></circle><circle cx="135.0909090909091" cy="30.889973048841345" r="2" fill="#526F91"></circle><circle cx="137.9090909090909" cy="32.002479647027045" r="2" fill="#526F91"></circle><circle cx="140.72727272727275" cy="38.817768962365335" r="2" fill="#526F91"></circle><circle cx="143.54545454545456" cy="28.184437223416165" r="2" fill="#526F91"></circle><circle cx="146.36363636363637" cy="25.928677001210698" r="2" fill="#526F91"></circle><circle cx="149.1818181818182" cy="26.4591777586243" r="2" fill="#526F91"></circle><circle cx="152" cy="12.519728728780876" r="2" fill="#526F91"></circle><text x="90" y="145" text-anchor="middle" font-size="9" fill="currentColor">Variável X₁</text></svg><strong>Alta correlação</strong></div></div><p>Representações hipotéticas, não resultados do banco iris.</p></section>
+<p>Imagine temperatura, oxigênio, cobertura vegetal e condutividade como explicativas da riqueza. Algumas podem compartilhar informação. A multicolinearidade está na estrutura das explicativas, não na distribuição dos resíduos. Pode aumentar a incerteza dos coeficientes, embora a predição dentro das condições observadas ainda possa ser adequada.</p>
+<section id="fator-de-inflação-da-variância-vif" class="level3">
+<h3 class="anchored" data-anchor-id="fator-de-inflação-da-variância-vif">Fator de inflação da variância (VIF)</h3>
+<p>Para uma explicativa numérica no modelo linear usual com intercepto:</p>
+<p><span class="math display">\[VIF_j=\frac{1}{1-R_j^2}\]</span></p>
+<p>O <span class="math inline">\(R_j^2\)</span> vem da regressão auxiliar dessa explicativa sobre as demais. Mantidas as demais condições, o VIF expressa a inflação da variância do coeficiente em relação à ausência de colinearidade.</p>
+<section class="learn-diagram"><h3 class="anchored">Explore a relação entre R² e VIF</h3><label for="vif-r2">R² da regressão auxiliar: <output id="vif-r2-out">0,80</output></label><input id="vif-r2" type="range" min="0" max="0.99" step="0.01" value="0.8" style="width:100%"><p>VIF: <strong id="vif-value">5,00</strong></p><svg viewbox="0 0 330 185" style="width:100%;max-width:500px" role="img" aria-label="VIF cresce à medida que R² se aproxima de um"><path d="M35 10 V150 H315" stroke="currentColor" fill="none"></path><path d="M35 143.3 L37.8 143.23232323232324 L40.6 143.16326530612244 L43.4 143.09278350515464 L46.2 143.02083333333334 L49 142.94736842105263 L51.8 142.87234042553192 L54.599999999999994 142.79569892473117 L57.4 142.7173913043478 L60.2 142.63736263736263 L63 142.55555555555554 L65.8 142.47191011235955 L68.6 142.38636363636363 L71.4 142.29885057471265 L74.19999999999999 142.2093023255814 L77 142.11764705882354 L79.8 142.02380952380952 L82.6 141.9277108433735 L85.4 141.82926829268294 L88.19999999999999 141.7283950617284 L91 141.625 L93.8 141.51898734177215 L96.6 141.4102564102564 L99.39999999999999 141.2987012987013 L102.19999999999999 141.18421052631578 L105 141.06666666666666 L107.8 140.94594594594594 L110.6 140.82191780821918 L113.39999999999999 140.69444444444446 L116.19999999999999 140.56338028169014 L119 140.42857142857142 L121.8 140.28985507246378 L124.6 140.14705882352942 L127.39999999999999 140 L130.2 139.84848484848484 L133 139.69230769230768 L135.8 139.53125 L138.6 139.36507936507937 L141.39999999999998 139.19354838709677 L144.2 139.01639344262296 L147 138.83333333333334 L149.8 138.64406779661016 L152.6 138.44827586206895 L155.39999999999998 138.24561403508773 L158.2 138.03571428571428 L161 137.8181818181818 L163.79999999999998 137.59259259259258 L166.6 137.35849056603774 L169.39999999999998 137.1153846153846 L172.2 136.86274509803923 L175 136.6 L177.79999999999998 136.3265306122449 L180.6 136.04166666666666 L183.39999999999998 135.74468085106383 L186.2 135.43478260869566 L189 135.11111111111111 L191.79999999999998 134.77272727272728 L194.6 134.41860465116278 L197.39999999999998 134.04761904761904 L200.2 133.65853658536585 L203 133.25 L205.79999999999998 132.82051282051282 L208.6 132.3684210526316 L211.39999999999998 131.8918918918919 L214.2 131.38888888888889 L217 130.85714285714286 L219.79999999999998 130.2941176470588 L222.6 129.6969696969697 L225.39999999999998 129.0625 L228.2 128.38709677419354 L231 127.66666666666667 L233.79999999999998 126.89655172413794 L236.6 126.07142857142857 L239.39999999999998 125.18518518518519 L242.2 124.23076923076923 L245 123.2 L247.79999999999998 122.08333333333333 L250.6 120.8695652173913 L253.39999999999998 119.54545454545453 L256.2 118.09523809523809 L259 116.5 L261.79999999999995 114.73684210526315 L264.6 112.77777777777779 L267.4 110.58823529411765 L270.2 108.125 L273 105.33333333333334 L275.79999999999995 102.14285714285714 L278.6 98.46153846153845 L281.4 94.16666666666666 L284.2 89.09090909090908 L287 82.99999999999999 L289.79999999999995 75.55555555555553 L292.59999999999997 66.24999999999996 L295.4 54.28571428571422 L298.2 38.33333333333343 L301 16.000000000000114" fill="none" stroke="#526F91" stroke-width="2"></path><circle id="vif-dot" cx="259" cy="116.5" r="5" fill="#526F91"></circle><text x="175" y="175" text-anchor="middle" fill="currentColor">R² (0 a 1)</text><text x="10" y="15" font-size="10" fill="currentColor">VIF</text></svg><p id="vif-note">Valores acima de 20 ultrapassam a escala do gráfico.</p></section>
+<script>(function(){const s=document.getElementById("vif-r2");function update(){const r=Number(s.value),v=1/(1-r);document.getElementById("vif-r2-out").textContent=r.toFixed(2).replace(".",",");document.getElementById("vif-value").textContent=v.toFixed(2).replace(".",",");const d=document.getElementById("vif-dot");d.setAttribute("cx",35+280*r);d.setAttribute("cy",Math.max(10,150-6.7*v));d.style.visibility=v>20?"hidden":"visible";}s.addEventListener("input",update);update();})();</script>
+<p>VIF de 5 ou 10 pode servir de alerta, mas não constitui limite universal para excluir variáveis (O’Brien, 2007). Correlações entre pares não detectam todas as combinações lineares. Considere a pergunta científica e a precisão das estimativas.</p>
+</section>
+</section>
+<section id="como-interpretar-os-diagnósticos-em-conjunto" class="level2">
+<h2 class="anchored" data-anchor-id="como-interpretar-os-diagnósticos-em-conjunto">5. Como interpretar os diagnósticos em conjunto?</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Diagnóstico</th>
+<th>O que avaliamos?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Normalidade</td>
+<td>Distribuição dos erros, quando exigida.</td>
+</tr>
+<tr class="even">
+<td>Homogeneidade</td>
+<td>Constância da variância condicional.</td>
+</tr>
+<tr class="odd">
+<td>Heterocedasticidade</td>
+<td>Variância condicional não constante.</td>
+</tr>
+<tr class="even">
+<td>Multicolinearidade</td>
+<td>Dependência linear entre explicativas.</td>
+</tr>
+</tbody>
+</table>
+<p>Resíduos sem padrão evidente, em funil, em curva ou com observações distantes podem sugerir condições distintas. Nenhum gráfico identifica automaticamente a causa. Considere delineamento e conhecimento científico (Kass et al., 2016).</p>
+</section>
+<section id="como-avaliar-esses-diagnósticos-no-r" class="level2">
+<h2 class="anchored" data-anchor-id="como-avaliar-esses-diagnósticos-no-r">6. Como avaliar esses diagnósticos no R?</h2>
+<p>Utilizamos o banco <em>Iris</em> para investigar a relação entre comprimento das pétalas e outras características morfológicas.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"car"</span>, <span class="st">"lmtest"</span>, <span class="st">"performance"</span>, <span class="st">"see"</span>))</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>modelo <span class="ot">&lt;-</span> <span class="fu">lm</span>(Petal.Length <span class="sc">~</span> Sepal.Length <span class="sc">+</span> Sepal.Width <span class="sc">+</span> Petal.Width,</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>             <span class="at">data =</span> iris)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>residuos <span class="ot">&lt;-</span> <span class="fu">residuals</span>(modelo)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(residuos)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">qqnorm</span>(residuos)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="fu">qqline</span>(residuos)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">shapiro.test</span>(residuos)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Complemento: resíduos padronizados</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="fu">qqnorm</span>(<span class="fu">rstandard</span>(modelo))</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="fu">qqline</span>(<span class="fu">rstandard</span>(modelo))</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(modelo, <span class="at">which =</span> <span class="dv">1</span>)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(modelo, <span class="at">which =</span> <span class="dv">3</span>)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Versão studentizada de Koenker (padrão)</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>lmtest<span class="sc">::</span><span class="fu">bptest</span>(modelo, <span class="at">studentize =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="co"># Comparação de variâncias entre espécies (outro modelo)</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>car<span class="sc">::</span><span class="fu">leveneTest</span>(Petal.Length <span class="sc">~</span> Species, <span class="at">data =</span> iris, <span class="at">center =</span> median)</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>car<span class="sc">::</span><span class="fu">vif</span>(modelo)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>performance<span class="sc">::</span><span class="fu">check_normality</span>(modelo)</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>performance<span class="sc">::</span><span class="fu">check_heteroscedasticity</span>(modelo)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>performance<span class="sc">::</span><span class="fu">check_collinearity</span>(modelo)</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>performance<span class="sc">::</span><span class="fu">check_model</span>(modelo)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<p>O teste de Levene acima avalia a dispersão entre espécies, não a heterocedasticidade da regressão anterior. A identidade das três espécies pode ser importante para a estrutura do modelo, e o banco não permite confirmar a independência amostral. O exemplo é didático.</p>
+</section>
+<section id="quais-pacotes-do-r-podemos-utilizar" class="level2">
+<h2 class="anchored" data-anchor-id="quais-pacotes-do-r-podemos-utilizar">7. Quais pacotes do R podemos utilizar?</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Pacote</th>
+<th>Aplicação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>stats</td>
+<td>Shapiro-Wilk, Bartlett, Fligner-Killeen e gráficos.</td>
+</tr>
+<tr class="even">
+<td>performance</td>
+<td>Diagnóstico integrado.</td>
+</tr>
+<tr class="odd">
+<td>see</td>
+<td>Visualização de diagnósticos.</td>
+</tr>
+<tr class="even">
+<td>car</td>
+<td>Levene e VIF.</td>
+</tr>
+<tr class="odd">
+<td>lmtest</td>
+<td>Breusch-Pagan e outros testes.</td>
+</tr>
+<tr class="even">
+<td>qqplotr</td>
+<td>Gráficos Q-Q com bandas.</td>
+</tr>
+<tr class="odd">
+<td>sandwich</td>
+<td>Estimadores robustos de covariância.</td>
+</tr>
+<tr class="even">
+<td>DHARMa</td>
+<td>Resíduos simulados.</td>
+</tr>
+<tr class="odd">
+<td>nlme</td>
+<td>Estruturas de variância e correlação.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="o-que-fazer-quando-encontramos-problemas" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-fazer-quando-encontramos-problemas">8. O que fazer quando encontramos problemas?</h2>
+<p>Investigue a origem do problema, revise a estrutura do modelo, considere alternativas justificadas e reavalie os diagnósticos. Nem todo desvio exige modificar o modelo. Não exclua dados ou variáveis apenas para obter valores de p satisfatórios.</p>
+<p><strong>O objetivo do diagnóstico não é fazer com que todos os testes apresentem valores de p superiores a 0,05, mas avaliar se o modelo é adequado à pergunta científica.</strong></p>
+</section>
+<section id="quer-saber-mais" class="level2">
+<h2 class="anchored" data-anchor-id="quer-saber-mais">Quer saber mais?</h2>
+<section id="referências-científicas" class="level3">
+<h3 class="anchored" data-anchor-id="referências-científicas">Referências científicas</h3>
+<p>Faraway, J. J. (2002). <a href="../biblioteca.html?ref=IRIS_CONS_000622">Practical Regression and ANOVA using R</a>.</p>
+<p>Thulin, M. (2024). <a href="../biblioteca.html?ref=OBRAS_EDUCACIONAIS%3A%3A000023">Modern Statistics with R</a>.</p>
+<p>Kass, R. E. et al.&nbsp;(2016). <a href="../biblioteca.html?ref=IRIS_CONS_000205">Ten Simple Rules for Effective Statistical Practice</a>.</p>
+<p>Shapiro, S. S.; Wilk, M. B. (1965). <a href="https://doi.org/10.1093/biomet/52.3-4.591">An Analysis of Variance Test for Normality (Complete Samples)</a>.</p>
+<p>Levene, H. (1960). Robust tests for equality of variances. In: Olkin, I. et al.&nbsp;(eds.). Contributions to Probability and Statistics, pp.&nbsp;278–292. Stanford University Press.</p>
+<p>Brown, M. B.; Forsythe, A. B. (1974). <a href="https://doi.org/10.1080/01621459.1974.10482955">Robust Tests for the Equality of Variances</a>.</p>
+<p>Breusch, T. S.; Pagan, A. R. (1979). <a href="https://doi.org/10.2307/1911963">A Simple Test for Heteroscedasticity and Random Coefficient Variation</a>.</p>
+<p>Koenker, R. (1981). <a href="https://doi.org/10.1016/0304-4076(81)90062-2">A note on studentizing a test for heteroscedasticity</a>.</p>
+<p>O’Brien, R. M. (2007). <a href="https://doi.org/10.1007/s11135-006-9018-6">A Caution Regarding Rules of Thumb for Variance Inflation Factors</a>.</p>
+</section>
+<section id="referências-computacionais" class="level3">
+<h3 class="anchored">Referências computacionais</h3>
+<p>R Core Team. <a href="https://www.r-project.org/">R</a>.</p>
+<p>Lüdecke et al.&nbsp;(2021). <a href="../biblioteca.html?ref=IRIS_PLAT_ART_0002">performance</a>.</p>
+<p>Lüdecke et al.&nbsp;(2021). <a href="../biblioteca.html?ref=IRIS_PLAT_R2_0064">see</a>.</p>
+<p>Fox e Weisberg. <a href="https://cran.r-project.org/package=car">car</a>.</p>
+<p>Zeileis e Hothorn (2002). <a href="https://doi.org/10.18637/jss.v007.i02">lmtest</a>.</p>
+<p><a href="https://cran.r-project.org/package=qqplotr">qqplotr</a>.</p>
+<p>Zeileis (2004). <a href="https://doi.org/10.18637/jss.v011.i10">sandwich</a>.</p>
+<p><a href="https://cran.r-project.org/package=DHARMa">DHARMa</a>.</p>
+<p><a href="https://cran.r-project.org/package=nlme">nlme</a>.</p>
+<p>Para obter a referência da versão instalada, utilize citation(“nome_do_pacote”).</p>
+<nav class="learn-next"><a href="pressupostos-estatisticos.html">Revise: O que são pressupostos estatísticos?</a></nav><section class="learn-footer"><img src="../identidade/logo_iris.svg" width="58" alt="Iris"><p class="learn-kicker" style="color:#526f91">EM BREVE · PLATAFORMA <i>IRIS</i></p><h2 class="anchored" data-anchor-id="referências-computacionais">Quer estar entre os primeiros a conhecer a <i>Iris</i>?</h2><p>Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.</p><p>Participe do lançamento. Cadastro gratuito e sem compromisso.</p><a class="iris-button" href="../conheca-iris.html" target="_blank" rel="noopener noreferrer">Quero participar do lançamento →</a></section>
+</section>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<style>.iris-consent[hidden]{display:none!important}.iris-consent{position:fixed;bottom:1rem;right:1rem;z-index:9999;width:min(420px,calc(100% - 2rem));max-height:80vh;overflow:auto;background:#fff;color:#071D3C;border:1px solid #98BFCC;border-radius:12px;padding:1rem;box-shadow:0 4px 24px #071d3c33;font-size:.9rem}.iris-consent p{margin:.5rem 0}.iris-consent-actions{display:flex;gap:.75rem}.iris-consent-actions button{flex:1;background:#071D3C;color:white;border:1px solid #071D3C;border-radius:6px;padding:.55rem}.iris-consent-settings{background:transparent;color:inherit;border:0;text-decoration:underline;font-size:.85rem;padding:.5rem;display:block;margin:auto}</style>
+<script>(()=> {
+"use strict";
+const id="G-90KYHZPX35", key="iris.analytics.consent.v1";
+let active=false;
+const read=()=>{try{return localStorage.getItem(key)}catch{return null}};
+const save=v=>{try{localStorage.setItem(key,v)}catch{}};
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
+ window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+ window.gtag("js",new Date());
+ const url=new URL(location.href);
+ for(const k of [...url.searchParams.keys()])if(!["utm_source","utm_medium","utm_campaign"].includes(k))url.searchParams.delete(k);
+ url.hash="";
+ window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:url.href});
+ const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.append(s);
+}
+function choose(v){
+ save(v);panel.hidden=true;
+ if(v==="yes"){window["ga-disable-"+id]=false;start()}
+ else {window["ga-disable-"+id]=true;if(active){window.gtag("consent","update",{analytics_storage:"denied"});for(const c of document.cookie.split(";")){const n=c.split("=")[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const path of ["/","/biblioteca-iris/"])for(const domain of ["","; domain="+location.hostname])document.cookie=n+"=; Max-Age=0; path="+path+domain}}location.reload()}}
+}
+const panel=document.createElement("section");panel.className="iris-consent";panel.setAttribute("aria-label","Preferências de privacidade");panel.hidden=true;
+panel.innerHTML='<strong>Privacidade e cookies</strong><p>Com sua autorização, usamos o Google Analytics para entender os acessos e melhorar a biblioteca. A recusa não limita o acesso. Não usamos esta integração para publicidade. Você pode alterar sua escolha a qualquer momento.</p><p><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a></p><div class="iris-consent-actions"><button type="button" data-choice="no">Recusar</button><button type="button" data-choice="yes">Aceitar</button></div>';
+const settings=document.createElement("button");settings.type="button";settings.className="iris-consent-settings";settings.textContent="Preferências de cookies";settings.addEventListener("click",()=>{panel.hidden=!panel.hidden;if(!panel.hidden)panel.querySelector("button").focus()});
+document.body.append(panel);(document.querySelector("footer")||document.body).append(settings);
+panel.addEventListener("click",e=>{const v=e.target.dataset.choice;if(v){choose(v);settings.focus()}});
+const choice=read();if(choice==="yes")start();else if(choice!=="no")panel.hidden=false;
+document.addEventListener("click",e=>{if(!active||window["ga-disable-"+id])return;const a=e.target.closest?.("a[href]");if(!a)return;const u=new URL(a.href,location.href);if(u.origin===location.origin&&u.pathname.endsWith("/conheca-iris.html"))window.gtag("event","conhecer_iris");if(u.hostname==="forms.gle"&&u.pathname==="/2bnByKqguGA25pFb9")window.gtag("event","pre_lancamento_click")});
+})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/btf-solucoes\.github\.io\/biblioteca-iris\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Produzido por Manual do Cientista · Rigor científico · Aprendizagem · Autonomia <br><small>A Biblioteca Científica <i>Iris</i> realiza a curadoria de recursos científicos e educacionais disponíveis na internet. Não hospeda nem redistribui obras de terceiros, direcionando os usuários às fontes externas. Os direitos autorais dos materiais referenciados pertencem aos seus respectivos titulares.</small></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Como escrever os resultados de um artigo científico? | Iris</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../identidade/iris.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1b637a4abe116614800b1c0d1e4859b0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../identidade/styles.css">
+<!-- iris-seo:start -->
+<meta name="description" content="Aprenda a comunicar resultados, estimativas, incerteza e gráficos de forma científica.">
+<link rel="canonical" href="https://btf-solucoes.github.io/biblioteca-iris/aprenda/resultados-artigo-cientifico.html">
+<meta property="og:title" content="Como escrever os resultados de um artigo científico? | Iris">
+<meta property="og:description" content="Aprenda a comunicar resultados, estimativas, incerteza e gráficos de forma científica.">
+<meta property="og:url" content="https://btf-solucoes.github.io/biblioteca-iris/aprenda/resultados-artigo-cientifico.html">
+<meta property="og:site_name" content="Biblioteca Científica Iris">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Biblioteca Científica Iris — A ciência começa com uma pergunta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Como escrever os resultados de um artigo científico? | Iris">
+<meta name="twitter:description" content="Aprenda a comunicar resultados, estimativas, incerteza e gráficos de forma científica.">
+<meta name="twitter:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta name="twitter:image:alt" content="Biblioteca Científica Iris">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization", "name": "Manual do Cientista", "url": "https://btf-solucoes.github.io/biblioteca-iris/"}, {"@type": "WebSite", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#website", "name": "Biblioteca Científica Iris", "url": "https://btf-solucoes.github.io/biblioteca-iris/", "inLanguage": "pt-BR", "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}}, {"@type": "Article", "@id": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/resultados-artigo-cientifico.html#page", "url": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/resultados-artigo-cientifico.html", "name": "Como escrever os resultados de um artigo científico? | Iris", "description": "Aprenda a comunicar resultados, estimativas, incerteza e gráficos de forma científica.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#website"}, "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}, "headline": "Como escrever os resultados de um artigo científico?"}]}</script>
+<!-- iris-seo:end -->
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo light-content">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Iris</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../materiais/pacotes-r.html"> 
+<span class="menu-text">Pacotes R</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<header class="learn-header"><nav aria-label="Localização"><a href="../index.html">Início</a> / <a href="../aprenda.html">Comece a aprender</a></nav><div class="learn-kicker">ESCRITA CIENTÍFICA</div><h1>Como escrever os resultados de um artigo científico?</h1><p>Manual do Cientista</p></header>
+<div class="learn-article">
+<p>Você já terminou as análises de uma pesquisa, gerou tabelas e gráficos, mas não sabia por onde começar a escrever os resultados?</p>
+<p>Realizar análises e comunicar evidências científicas são habilidades diferentes. Uma seção de resultados não é simplesmente uma sequência de gráficos, tabelas e valores de p.</p>
+<p><strong>O objeto de uma pesquisa científica é o fenômeno investigado, e não o teste estatístico utilizado para investigá-lo.</strong></p>
+<section id="qual-é-a-função-dos-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="qual-é-a-função-dos-resultados">1. Qual é a função dos resultados?</h2>
+<p>Apresentar as evidências obtidas de maneira clara, coerente e transparente, permitindo compreender os achados relacionados às perguntas científicas.</p>
+<section class="learn-diagram"><h3 class="anchored">A construção do raciocínio científico</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Introdução</strong><p>O que queremos compreender e por quê?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Metodologia</strong><p>Como investigamos?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Resultados</strong><p>Quais evidências encontramos?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Discussão</strong><p>O que essas evidências significam?</p></div></section>
+</section>
+<section id="como-organizar-os-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="como-organizar-os-resultados">2. Como organizar os resultados?</h2>
+<p>Mensh e Kording (2017), na regra 7 de Ten simple rules for structuring papers, recomendam apresentar os resultados como uma sequência lógica de evidências. No Manual do Cientista, mantemos a ordem das hipóteses e predições ao longo do manuscrito. Em estudos sem hipóteses formais, a organização pode seguir perguntas, objetivos ou temas.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Introdução</th>
+<th>Metodologia</th>
+<th>Resultados</th>
+<th>Discussão</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Predição 1</td>
+<td>Análise 1</td>
+<td>Evidência 1</td>
+<td>Interpretação 1</td>
+</tr>
+<tr class="even">
+<td>Predição 2</td>
+<td>Análise 2</td>
+<td>Evidência 2</td>
+<td>Interpretação 2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="o-método-ccc-nos-resultados" class="level2">
+<h2 class="anchored" data-anchor-id="o-método-ccc-nos-resultados">3. O método CCC nos resultados</h2>
+<section class="learn-diagram"><h3 class="anchored">Contexto, conteúdo e conclusão</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Contexto</strong><p>Apresente o achado principal ou o aspecto investigado.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Conteúdo</strong><p>Apresente as evidências, estimativas e padrões que sustentam o achado.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Conclusão</strong><p>Sintetize o padrão ou conecte ao próximo resultado, quando pertinente.</p></div></section>
+<p>A conclusão não precisa explicar os mecanismos responsáveis pelo padrão. Essa interpretação geralmente pertence à discussão.</p>
+</section>
+<section id="por-onde-começar" class="level2">
+<h2 class="anchored" data-anchor-id="por-onde-começar">4. Por onde começar?</h2>
+<p>Quando pertinente, caracterize os dados: participantes, amostras, organismos, experimentos, conjuntos de dados ou estudos selecionados. Apresente somente informações relevantes.</p>
+<section class="learn-diagram"><h3 class="anchored">Exemplo: caracterização geral</h3><div style="background:white;color:#171B32;padding:16px;line-height:1.8"><span style="background:#C8DFEB">Nos 30 riachos amostrados, foram registrados 4.850 indivíduos de macroinvertebrados aquáticos, distribuídos em 32 famílias.</span> <span style="background:#DCE9D5">Chironomidae, Baetidae e Hydropsychidae representaram conjuntamente 58% dos indivíduos. A riqueza variou entre 8 e 21 famílias por riacho, e o oxigênio dissolvido entre 3,2 e 9,1 mg/L.</span> <span style="background:#F4E3C3">Os riachos apresentaram variação tanto nas comunidades quanto nas condições de oxigenação.</span></div><p>Contexto · Conteúdo · Conclusão</p></section>
+<p>Todos os dados e resultados deste exemplo são fictícios.</p>
+</section>
+<section id="não-comece-pelo-teste-estatístico" class="level2">
+<h2 class="anchored" data-anchor-id="não-comece-pelo-teste-estatístico">5. Não comece pelo teste estatístico</h2>
+<p>Em vez de escrever “O GLM apresentou resultado significativo (p = 0,002)”, comunique o achado: “A proporção de macroinvertebrados sensíveis foi positivamente associada à concentração de oxigênio dissolvido, considerando a temperatura e o pH”.</p>
+</section>
+<section id="dos-resultados-estatísticos-ao-mundo-real" class="level2">
+<h2 class="anchored" data-anchor-id="dos-resultados-estatísticos-ao-mundo-real">6. Dos resultados estatísticos ao mundo real</h2>
+<section class="learn-diagram"><h3 class="anchored">Transformando números em informação científica</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Resultado estatístico</strong><p>Coeficiente = 0,42; IC 95%: 0,16–0,68; p = 0,002.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Compreensão estatística</strong><p>Associação positiva, considerando as demais variáveis do modelo.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Comunicação científica</strong><p>Riachos com maior concentração de oxigênio apresentaram maior proporção estimada de organismos sensíveis.</p></div></section>
+<p>Informe direção, magnitude, incerteza e evidências estatísticas quando pertinentes. Sempre que possível, apresente estimativas na escala original da resposta.</p>
+<p>Imagine um modelo binomial com ligação logit, coeficiente de oxigênio igual a 0,42 por mg/L e proporção estimada de 20% a 4 mg/L, mantendo temperatura e pH constantes.</p>
+<section class="learn-diagram"><h3 class="anchored">O que o modelo representa na natureza?</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px"><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;text-align:center"><strong>4 mg/L</strong><svg viewbox="0 0 150 150" style="width:100%;max-width:180px" role="img" aria-label="Proporção estimada de 20.0 por cento"><circle cx="8" cy="8" r="5.3" fill="#171B32"></circle><circle cx="23" cy="8" r="5.3" fill="#171B32"></circle><circle cx="38" cy="8" r="5.3" fill="#171B32"></circle><circle cx="53" cy="8" r="5.3" fill="#171B32"></circle><circle cx="68" cy="8" r="5.3" fill="#171B32"></circle><circle cx="83" cy="8" r="5.3" fill="#171B32"></circle><circle cx="98" cy="8" r="5.3" fill="#171B32"></circle><circle cx="113" cy="8" r="5.3" fill="#171B32"></circle><circle cx="128" cy="8" r="5.3" fill="#171B32"></circle><circle cx="143" cy="8" r="5.3" fill="#171B32"></circle><circle cx="8" cy="23" r="5.3" fill="#171B32"></circle><circle cx="23" cy="23" r="5.3" fill="#171B32"></circle><circle cx="38" cy="23" r="5.3" fill="#171B32"></circle><circle cx="53" cy="23" r="5.3" fill="#171B32"></circle><circle cx="68" cy="23" r="5.3" fill="#171B32"></circle><circle cx="83" cy="23" r="5.3" fill="#171B32"></circle><circle cx="98" cy="23" r="5.3" fill="#171B32"></circle><circle cx="113" cy="23" r="5.3" fill="#171B32"></circle><circle cx="128" cy="23" r="5.3" fill="#171B32"></circle><circle cx="143" cy="23" r="5.3" fill="#171B32"></circle><circle cx="8" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="38" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="53" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="68" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="143" r="5.3" fill="#98BFCC"></circle></svg><h3 class="anchored">20,0%</h3><p>Organismos sensíveis</p></div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;text-align:center"><strong>8 mg/L</strong><svg viewbox="0 0 150 150" style="width:100%;max-width:180px" role="img" aria-label="Proporção estimada de 57.3 por cento"><circle cx="8" cy="8" r="5.3" fill="#171B32"></circle><circle cx="23" cy="8" r="5.3" fill="#171B32"></circle><circle cx="38" cy="8" r="5.3" fill="#171B32"></circle><circle cx="53" cy="8" r="5.3" fill="#171B32"></circle><circle cx="68" cy="8" r="5.3" fill="#171B32"></circle><circle cx="83" cy="8" r="5.3" fill="#171B32"></circle><circle cx="98" cy="8" r="5.3" fill="#171B32"></circle><circle cx="113" cy="8" r="5.3" fill="#171B32"></circle><circle cx="128" cy="8" r="5.3" fill="#171B32"></circle><circle cx="143" cy="8" r="5.3" fill="#171B32"></circle><circle cx="8" cy="23" r="5.3" fill="#171B32"></circle><circle cx="23" cy="23" r="5.3" fill="#171B32"></circle><circle cx="38" cy="23" r="5.3" fill="#171B32"></circle><circle cx="53" cy="23" r="5.3" fill="#171B32"></circle><circle cx="68" cy="23" r="5.3" fill="#171B32"></circle><circle cx="83" cy="23" r="5.3" fill="#171B32"></circle><circle cx="98" cy="23" r="5.3" fill="#171B32"></circle><circle cx="113" cy="23" r="5.3" fill="#171B32"></circle><circle cx="128" cy="23" r="5.3" fill="#171B32"></circle><circle cx="143" cy="23" r="5.3" fill="#171B32"></circle><circle cx="8" cy="38" r="5.3" fill="#171B32"></circle><circle cx="23" cy="38" r="5.3" fill="#171B32"></circle><circle cx="38" cy="38" r="5.3" fill="#171B32"></circle><circle cx="53" cy="38" r="5.3" fill="#171B32"></circle><circle cx="68" cy="38" r="5.3" fill="#171B32"></circle><circle cx="83" cy="38" r="5.3" fill="#171B32"></circle><circle cx="98" cy="38" r="5.3" fill="#171B32"></circle><circle cx="113" cy="38" r="5.3" fill="#171B32"></circle><circle cx="128" cy="38" r="5.3" fill="#171B32"></circle><circle cx="143" cy="38" r="5.3" fill="#171B32"></circle><circle cx="8" cy="53" r="5.3" fill="#171B32"></circle><circle cx="23" cy="53" r="5.3" fill="#171B32"></circle><circle cx="38" cy="53" r="5.3" fill="#171B32"></circle><circle cx="53" cy="53" r="5.3" fill="#171B32"></circle><circle cx="68" cy="53" r="5.3" fill="#171B32"></circle><circle cx="83" cy="53" r="5.3" fill="#171B32"></circle><circle cx="98" cy="53" r="5.3" fill="#171B32"></circle><circle cx="113" cy="53" r="5.3" fill="#171B32"></circle><circle cx="128" cy="53" r="5.3" fill="#171B32"></circle><circle cx="143" cy="53" r="5.3" fill="#171B32"></circle><circle cx="8" cy="68" r="5.3" fill="#171B32"></circle><circle cx="23" cy="68" r="5.3" fill="#171B32"></circle><circle cx="38" cy="68" r="5.3" fill="#171B32"></circle><circle cx="53" cy="68" r="5.3" fill="#171B32"></circle><circle cx="68" cy="68" r="5.3" fill="#171B32"></circle><circle cx="83" cy="68" r="5.3" fill="#171B32"></circle><circle cx="98" cy="68" r="5.3" fill="#171B32"></circle><circle cx="113" cy="68" r="5.3" fill="#171B32"></circle><circle cx="128" cy="68" r="5.3" fill="#171B32"></circle><circle cx="143" cy="68" r="5.3" fill="#171B32"></circle><circle cx="8" cy="83" r="5.3" fill="#171B32"></circle><circle cx="23" cy="83" r="5.3" fill="#171B32"></circle><circle cx="38" cy="83" r="5.3" fill="#171B32"></circle><circle cx="53" cy="83" r="5.3" fill="#171B32"></circle><circle cx="68" cy="83" r="5.3" fill="#171B32"></circle><circle cx="83" cy="83" r="5.3" fill="#171B32"></circle><circle cx="98" cy="83" r="5.3" fill="#171B32"></circle><circle cx="113" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="83" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="98" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="113" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="128" r="5.3" fill="#98BFCC"></circle><circle cx="8" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="23" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="38" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="53" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="68" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="83" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="98" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="113" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="128" cy="143" r="5.3" fill="#98BFCC"></circle><circle cx="143" cy="143" r="5.3" fill="#98BFCC"></circle></svg><h3 class="anchored">57,3%</h3><p>Organismos sensíveis</p></div></div><p>Azul-marinho: sensíveis; azul-claro: demais organismos classificados. Proporções ilustrativas, não contagens observadas.</p></section>
+<p>Mantendo temperatura e pH constantes, a proporção estimada passa de 20% a aproximadamente 57%, uma diferença de 37 pontos percentuais. Isso não significa que aumentar experimentalmente o oxigênio produziria necessariamente essa mudança: o estudo é observacional.</p>
+<p>Em um estudo real, apresente também a incerteza das estimativas na escala original. A informação disponível neste exemplo não permite calcular corretamente esses intervalos, pois falta a matriz de covariância dos parâmetros.</p>
+<section id="escreva-sobre-o-fenômeno-não-sobre-as-variáveis" class="level3">
+<h3 class="anchored" data-anchor-id="escreva-sobre-o-fenômeno-não-sobre-as-variáveis">Escreva sobre o fenômeno, não sobre as variáveis</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evite</th>
+<th>Prefira</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A variável resposta aumentou</td>
+<td>A produtividade das plantas aumentou</td>
+</tr>
+<tr class="even">
+<td>X esteve associado a Y</td>
+<td>A temperatura esteve associada à atividade enzimática</td>
+</tr>
+<tr class="odd">
+<td>O grupo A apresentou valores superiores</td>
+<td>Os estudantes que utilizaram aprendizagem ativa apresentaram maior desempenho</td>
+</tr>
+<tr class="even">
+<td>O tratamento 1 diferiu do tratamento 2</td>
+<td>As plantas irrigadas diariamente apresentaram maior crescimento</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="exemplos-de-diferentes-áreas" class="level3">
+<h3 class="anchored" data-anchor-id="exemplos-de-diferentes-áreas">Exemplos de diferentes áreas</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Área</th>
+<th>Comunicação da magnitude no mundo real</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Educação</td>
+<td>Desempenho médio oito pontos superior na avaliação</td>
+</tr>
+<tr class="even">
+<td>Saúde</td>
+<td>Pressão arterial sistólica média 6 mmHg menor no grupo de intervenção</td>
+</tr>
+<tr class="odd">
+<td>Agricultura</td>
+<td>Produtividade 15% maior</td>
+</tr>
+<tr class="even">
+<td>Engenharia</td>
+<td>Resistência mecânica 12 MPa superior</td>
+</tr>
+<tr class="odd">
+<td>Economia</td>
+<td>Renda mensal estimada R$ 350 maior</td>
+</tr>
+<tr class="even">
+<td>Computação</td>
+<td>Tempo de processamento 30% menor</td>
+</tr>
+</tbody>
+</table>
+<p>Esses exemplos são fictícios. Em artigos reais, explicite comparadores, unidades, incerteza e condições da estimativa.</p>
+</section>
+</section>
+<section id="resultados-significativos-e-não-significativos" class="level2">
+<h2 class="anchored" data-anchor-id="resultados-significativos-e-não-significativos">7. Resultados significativos e não significativos</h2>
+<section class="learn-diagram"><h3 class="anchored">Comunique todas as evidências relevantes</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Predição científica</strong><p>Qual padrão esperamos?</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Evidências</strong><p>Podem ser compatíveis, inconclusivas ou contrárias à predição.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Transparência</strong><p>Comunique os achados relevantes independentemente de favorecerem a expectativa inicial.</p></div></section>
+<p>Um valor de p superior a 0,05 não demonstra necessariamente ausência de efeito. Um valor inferior a 0,05 não comprova uma hipótese científica. Magnitude e relevância prática não são sinônimos de significância estatística.</p>
+</section>
+<section id="textos-tabelas-e-figuras" class="level2">
+<h2 class="anchored" data-anchor-id="textos-tabelas-e-figuras">8. Textos, tabelas e figuras</h2>
+<p>O texto destaca os achados, a tabela apresenta valores detalhados e a figura facilita a compreensão de padrões. Evite repetir todas as informações.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Variável</th>
+<th style="text-align: right;">Coeficiente (logit)</th>
+<th style="text-align: right;">IC 95%</th>
+<th style="text-align: right;">p</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Oxigênio dissolvido</td>
+<td style="text-align: right;">0,42</td>
+<td style="text-align: right;">0,16 a 0,68</td>
+<td style="text-align: right;">0,002</td>
+</tr>
+<tr class="even">
+<td>Temperatura</td>
+<td style="text-align: right;">−0,08</td>
+<td style="text-align: right;">−0,23 a 0,07</td>
+<td style="text-align: right;">0,296</td>
+</tr>
+<tr class="odd">
+<td>pH</td>
+<td style="text-align: right;">0,11</td>
+<td style="text-align: right;">−0,19 a 0,41</td>
+<td style="text-align: right;">0,472</td>
+</tr>
+</tbody>
+</table>
+<p>Tabela ilustrativa de um modelo binomial fictício.</p>
+<section class="learn-diagram"><h3 class="anchored">Proporção estimada de organismos sensíveis</h3><svg viewbox="0 0 340 245" style="width:100%;max-width:600px" role="img" aria-label="Curva logística ilustrativa crescente"><rect x="55" y="15" width="267" height="185" fill="#EAF1F4"></rect><line x1="55" x2="322" y1="200" y2="200" stroke="#CCD9DF"></line><text x="47" y="204" text-anchor="end" font-size="10" fill="currentColor">0</text><line x1="55" x2="322" y1="153.75" y2="153.75" stroke="#CCD9DF"></line><text x="47" y="157.75" text-anchor="end" font-size="10" fill="currentColor">25</text><line x1="55" x2="322" y1="107.5" y2="107.5" stroke="#CCD9DF"></line><text x="47" y="111.5" text-anchor="end" font-size="10" fill="currentColor">50</text><line x1="55" x2="322" y1="61.25" y2="61.25" stroke="#CCD9DF"></line><text x="47" y="65.25" text-anchor="end" font-size="10" fill="currentColor">75</text><line x1="55" x2="322" y1="15" y2="15" stroke="#CCD9DF"></line><text x="47" y="19" text-anchor="end" font-size="10" fill="currentColor">100</text><polyline points="55,171.95846378199786 59.525423728813564,170.94454850720973 64.05084745762713,169.9010026853098 68.57627118644066,168.82746921434665 73.10169491525423,167.72362457883534 77.62711864406779,166.58918170031365 82.15254237288136,165.42389281955056 86.67796610169492,164.22755239492687 91.20338983050846,163 95.72881355932205,161.7411232017915 100.25423728813558,160.45086039992256 104.77966101694918,159.12920360539246 109.30508474576271,157.77620113658077 113.83050847457626,156.39196020897703 118.35593220338984,154.97664939424024 122.88135593220339,153.530500923486 127.40677966101697,152.05381280922856 131.9322033898305,150.54695076019152 136.45762711864404,149.01034986327366 140.98305084745763,147.4445160073404 145.50847457627117,145.8500270242261 150.03389830508476,144.2275335233942 154.5593220338983,142.5777593981271 159.08474576271186,140.90150198290618 163.61016949152543,139.19963184379853 168.135593220339,137.47309218618534 172.66101694915255,135.72289786702572 177.18644067796612,133.95013400203842 181.71186440677963,132.1559541616618 186.23728813559322,130.34157815339162 190.76271186440678,128.50828939204504 195.28813559322035,126.65743186361202 199.8135593220339,124.7904066925706 204.33898305084745,122.90866832680187 208.864406779661,121.01372035847385 213.38983050847457,119.10711100340578 217.91525423728817,117.19042826540388 222.4406779661017,115.26529481580744 226.96610169491524,113.33336262193478 231.49152542372883,111.39630736120812 236.01694915254237,109.45582266040617 240.54237288135593,107.51361420169661 245.0677966101695,105.57139373879085 249.59322033898306,103.63087306771051 254.11864406779662,101.69375799723791 258.64406779661016,99.76174236412477 263.1694915254237,97.8365021375621 267.6949152542373,95.91968965627326 272.22033898305085,94.01292803990893 276.7457627118645,92.11780581422813 281.2711864406779,90.2358717868844 285.7966101694915,88.36863020755163 290.3220338983051,86.51753624268103 294.8474576271186,84.68399179143239 299.37288135593224,82.86934166534961 303.89830508474574,81.07487015020854 308.4237288135593,79.30179796423128 312.9491525423729,77.5512796226052 317.47457627118644,75.82440121402382 322.00000000000006,74.12217859085712" fill="none" stroke="#526f91" stroke-width="3"></polyline><path d="M55 15 V200 H322" stroke="currentColor" fill="none"></path><text x="91.20338983050846" y="215" text-anchor="middle" font-size="10" fill="currentColor">4</text><text x="136.45762711864404" y="215" text-anchor="middle" font-size="10" fill="currentColor">5</text><text x="181.71186440677963" y="215" text-anchor="middle" font-size="10" fill="currentColor">6</text><text x="226.96610169491524" y="215" text-anchor="middle" font-size="10" fill="currentColor">7</text><text x="272.22033898305085" y="215" text-anchor="middle" font-size="10" fill="currentColor">8</text><text x="317.47457627118644" y="215" text-anchor="middle" font-size="10" fill="currentColor">9</text><text x="188" y="235" text-anchor="middle" font-size="11" fill="currentColor">Oxigênio dissolvido (mg/L)</text><text transform="translate(13 108) rotate(-90)" text-anchor="middle" font-size="11" fill="currentColor">Organismos sensíveis (%)</text></svg><p>Curva calculada a partir dos parâmetros fictícios acima. Não representa dados observados nem inclui intervalo de confiança.</p></section>
+</section>
+<section id="títulos-e-legendas" class="level2">
+<h2 class="anchored" data-anchor-id="títulos-e-legendas">9. Títulos e legendas</h2>
+<p>Evite “Figura 1. Resultado do GLM”. Prefira uma legenda que identifique o fenômeno, as unidades, o significado dos elementos gráficos e as condições da estimativa. Informe o tipo de intervalo de incerteza quando apresentado.</p>
+</section>
+<section id="resultados-em-diferentes-áreas" class="level2">
+<h2 class="anchored" data-anchor-id="resultados-em-diferentes-áreas">10. Resultados em diferentes áreas</h2>
+<p>Em pesquisas qualitativas, os achados podem ser organizados por temas, categorias ou narrativas, sustentados por evidências pertinentes, como trechos de entrevistas anonimizados. Em métodos mistos, apresente a integração das evidências. Não é necessário utilizar testes estatísticos para produzir evidências científicas.</p>
+</section>
+<section id="resultados-versus-discussão" class="level2">
+<h2 class="anchored" data-anchor-id="resultados-versus-discussão">11. Resultados versus discussão</h2>
+<section class="learn-diagram"><h3 class="anchored">Diferenciando evidências e explicações</h3><div style="background:#171B32;color:white;padding:16px;border-radius:10px;margin:8px 0"><strong>Resultado estatístico</strong><p>Coeficiente positivo de 0,42.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#98BFCC;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Resultado científico</strong><p>Maior concentração de oxigênio esteve associada a maior proporção estimada de organismos sensíveis.</p></div><div aria-hidden="true" style="text-align:center;color:#526f91;font-size:1.5rem">↓</div><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Discussão</strong><p>Diferenças de tolerância fisiológica podem contribuir para explicar o padrão.</p></div></section>
+<p>Algumas revistas permitem resultados e discussão conjuntamente. Mesmo nesses casos, diferencie achados de explicações.</p>
+</section>
+<section id="exemplo-completo" class="level2">
+<h2 class="anchored" data-anchor-id="exemplo-completo">12. Exemplo completo</h2>
+<p>Retomamos a hipótese de filtragem ambiental pelo oxigênio e as duas predições dos textos anteriores.</p>
+<section class="learn-diagram"><h3 class="anchored">Resultados</h3><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px"><strong>Caracterização geral</strong><p>Nos 30 riachos amostrados, foram registrados 4.850 indivíduos, distribuídos em 32 famílias. Chironomidae, Baetidae e Hydropsychidae representaram 58% dos indivíduos. A riqueza variou entre 8 e 21 famílias por riacho e o oxigênio entre 3,2 e 9,1 mg/L.</p></div><div style="background:#C8DFEB;color:#171B32;padding:16px;border-radius:10px;margin:8px 0"><strong>Primeira predição — composição das comunidades</strong><p>A composição das comunidades esteve associada à concentração de oxigênio dissolvido, considerando temperatura e pH. A fração exclusiva de variação total explicada pelo oxigênio foi de 12% (teste de permutação: p = 0,003). A ordenação indicou diferenciação na composição taxonômica ao longo do gradiente de oxigênio.</p></div><div style="background:#DCE9D5;color:#171B32;padding:16px;border-radius:10px"><strong>Segunda predição — organismos sensíveis</strong><p>A proporção de macroinvertebrados sensíveis foi positivamente associada à concentração de oxigênio dissolvido (β = 0,42; IC 95%: 0,16–0,68; p = 0,002). Mantendo temperatura e pH constantes, a proporção estimada foi de 20% a 4 mg/L e aproximadamente 57% a 8 mg/L. A razão de chances por aumento de 1 mg/L foi de 1,52 (IC 95%: 1,17–1,97).</p></div><p>Resultados fictícios, não provenientes de análises executadas. Pressupõe-se, para fins didáticos, adequação do modelo binomial e do esquema de permutação.</p></section>
+</section>
+<section id="erros-comuns" class="level2">
+<h2 class="anchored" data-anchor-id="erros-comuns">13. Erros comuns</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evite</th>
+<th>Procure fazer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Listar testes</td>
+<td>Destacar achados científicos</td>
+</tr>
+<tr class="even">
+<td>Apresentar apenas p</td>
+<td>Comunicar magnitude e incerteza</td>
+</tr>
+<tr class="odd">
+<td>Omitir resultados desfavoráveis</td>
+<td>Comunicar evidências relevantes</td>
+</tr>
+<tr class="even">
+<td>Confundir associação com causalidade</td>
+<td>Respeitar o delineamento</td>
+</tr>
+<tr class="odd">
+<td>Repetir tabelas integralmente</td>
+<td>Destacar padrões</td>
+</tr>
+<tr class="even">
+<td>Apresentar números sem significado</td>
+<td>Utilizar unidades e escalas compreensíveis</td>
+</tr>
+<tr class="odd">
+<td>Antecipar mecanismos especulativos</td>
+<td>Distinguir evidências e interpretação</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="revise-seu-manuscrito" class="level2">
+<h2 class="anchored" data-anchor-id="revise-seu-manuscrito">14. Revise seu manuscrito</h2>
+<section class="learn-diagram"><h3 class="anchored">Checklist dos resultados</h3><p><label><input type="checkbox"> Organizei os achados conforme as perguntas e predições?</label></p><p><label><input type="checkbox"> Mantive coerência com a metodologia?</label></p><p><label><input type="checkbox"> Caracterizei os dados quando pertinente?</label></p><p><label><input type="checkbox"> Escrevi sobre o fenômeno investigado?</label></p><p><label><input type="checkbox"> Comuniquei magnitude em unidades compreensíveis?</label></p><p><label><input type="checkbox"> Apresentei incerteza quando aplicável?</label></p><p><label><input type="checkbox"> Comuniquei resultados favoráveis e desfavoráveis?</label></p><p><label><input type="checkbox"> Evitei inferências causais inadequadas?</label></p><p><label><input type="checkbox"> Usei texto, tabelas e figuras de forma complementar?</label></p><p><label><input type="checkbox"> Elaborei legendas informativas?</label></p><p><label><input type="checkbox"> Diferenciei análises planejadas e exploratórias?</label></p><p><label><input type="checkbox"> Diferenciei evidências de interpretações?</label></p></section>
+<p><strong>Uma boa seção de resultados não apresenta apenas números. Ela permite compreender o que a pesquisa encontrou no mundo real.</strong></p>
+</section>
+<section id="quer-saber-mais" class="level2">
+<h2 class="anchored" data-anchor-id="quer-saber-mais">Quer saber mais?</h2>
+<p><a href="../biblioteca.html?ref=ESC-4117cff873f6ea6e73e314421b1b140d">Mensh e Kording (2017)</a>. Ten simple rules for structuring papers. <a href="https://doi.org/10.1371/journal.pcbi.1005619">Artigo original</a>.</p>
+<p><a href="../biblioteca.html?ref=ESC-c5faa93c567a0bfc6fcd3c8071c70085">Kotz e Cals (2013)</a>. Effective writing and publishing scientific papers, part V: results. <a href="https://doi.org/10.1016/j.jclinepi.2013.04.003">Artigo original</a>.</p>
+<p>Leituras complementares: <a href="https://doi.org/10.1080/00031305.2016.1154108">Wasserstein e Lazar (2016), declaração da ASA sobre valores de p</a>; <a href="https://doi.org/10.1177/0956797613504966">Cumming (2014), estimativas e intervalos</a>.</p>
+<p>Manual do Cientista. Esboço de um artigo científico (2023) e Cadernos de Ativação.</p>
+<nav class="learn-next"><a href="discussao-artigo-cientifico.html">Continue aprendendo: Como escrever a discussão de um artigo científico? →</a><a href="metodologia-artigo-cientifico.html">Revise: Como escrever a metodologia de um artigo científico? →</a></nav><section class="learn-footer"><img src="../identidade/logo_iris.svg" width="58" alt="Iris"><p class="learn-kicker" style="color:#526f91">EM BREVE · PLATAFORMA <i>IRIS</i></p><h2 class="anchored">Quer estar entre os primeiros a conhecer a <i>Iris</i>?</h2><p>Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.</p><p>Participe do lançamento. Cadastro gratuito e sem compromisso.</p><a class="iris-button" href="../conheca-iris.html" target="_blank" rel="noopener noreferrer">Quero participar do lançamento →</a></section>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<style>.iris-consent[hidden]{display:none!important}.iris-consent{position:fixed;bottom:1rem;right:1rem;z-index:9999;width:min(420px,calc(100% - 2rem));max-height:80vh;overflow:auto;background:#fff;color:#071D3C;border:1px solid #98BFCC;border-radius:12px;padding:1rem;box-shadow:0 4px 24px #071d3c33;font-size:.9rem}.iris-consent p{margin:.5rem 0}.iris-consent-actions{display:flex;gap:.75rem}.iris-consent-actions button{flex:1;background:#071D3C;color:white;border:1px solid #071D3C;border-radius:6px;padding:.55rem}.iris-consent-settings{background:transparent;color:inherit;border:0;text-decoration:underline;font-size:.85rem;padding:.5rem;display:block;margin:auto}</style>
+<script>(()=> {
+"use strict";
+const id="G-90KYHZPX35", key="iris.analytics.consent.v1";
+let active=false;
+const read=()=>{try{return localStorage.getItem(key)}catch{return null}};
+const save=v=>{try{localStorage.setItem(key,v)}catch{}};
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
+ window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+ window.gtag("js",new Date());
+ const url=new URL(location.href);
+ for(const k of [...url.searchParams.keys()])if(!["utm_source","utm_medium","utm_campaign"].includes(k))url.searchParams.delete(k);
+ url.hash="";
+ window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:url.href});
+ const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.append(s);
+}
+function choose(v){
+ save(v);panel.hidden=true;
+ if(v==="yes"){window["ga-disable-"+id]=false;start()}
+ else {window["ga-disable-"+id]=true;if(active){window.gtag("consent","update",{analytics_storage:"denied"});for(const c of document.cookie.split(";")){const n=c.split("=")[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const path of ["/","/biblioteca-iris/"])for(const domain of ["","; domain="+location.hostname])document.cookie=n+"=; Max-Age=0; path="+path+domain}}location.reload()}}
+}
+const panel=document.createElement("section");panel.className="iris-consent";panel.setAttribute("aria-label","Preferências de privacidade");panel.hidden=true;
+panel.innerHTML='<strong>Privacidade e cookies</strong><p>Com sua autorização, usamos o Google Analytics para entender os acessos e melhorar a biblioteca. A recusa não limita o acesso. Não usamos esta integração para publicidade. Você pode alterar sua escolha a qualquer momento.</p><p><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a></p><div class="iris-consent-actions"><button type="button" data-choice="no">Recusar</button><button type="button" data-choice="yes">Aceitar</button></div>';
+const settings=document.createElement("button");settings.type="button";settings.className="iris-consent-settings";settings.textContent="Preferências de cookies";settings.addEventListener("click",()=>{panel.hidden=!panel.hidden;if(!panel.hidden)panel.querySelector("button").focus()});
+document.body.append(panel);(document.querySelector("footer")||document.body).append(settings);
+panel.addEventListener("click",e=>{const v=e.target.dataset.choice;if(v){choose(v);settings.focus()}});
+const choice=read();if(choice==="yes")start();else if(choice!=="no")panel.hidden=false;
+document.addEventListener("click",e=>{if(!active||window["ga-disable-"+id])return;const a=e.target.closest?.("a[href]");if(!a)return;const u=new URL(a.href,location.href);if(u.origin===location.origin&&u.pathname.endsWith("/conheca-iris.html"))window.gtag("event","conhecer_iris");if(u.hostname==="forms.gle"&&u.pathname==="/2bnByKqguGA25pFb9")window.gtag("event","pre_lancamento_click")});
+})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/btf-solucoes\.github\.io\/biblioteca-iris\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Produzido por Manual do Cientista · Rigor científico · Aprendizagem · Autonomia <br><small>A Biblioteca Científica <i>Iris</i> realiza a curadoria de recursos científicos e educacionais disponíveis na internet. Não hospeda nem redistribui obras de terceiros, direcionando os usuários às fontes externas. Os direitos autorais dos materiais referenciados pertencem aos seus respectivos titulares.</small></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

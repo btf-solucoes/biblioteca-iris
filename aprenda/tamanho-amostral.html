@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Como calcular o tamanho amostral de uma pesquisa científica? | Iris</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../identidade/iris.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1b637a4abe116614800b1c0d1e4859b0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../identidade/styles.css">
+<!-- iris-seo:start -->
+<meta name="description" content="Entenda o planejamento amostral, a precisão e o poder estatístico com exemplos em R.">
+<link rel="canonical" href="https://btf-solucoes.github.io/biblioteca-iris/aprenda/tamanho-amostral.html">
+<meta property="og:title" content="Como calcular o tamanho amostral de uma pesquisa científica? | Iris">
+<meta property="og:description" content="Entenda o planejamento amostral, a precisão e o poder estatístico com exemplos em R.">
+<meta property="og:url" content="https://btf-solucoes.github.io/biblioteca-iris/aprenda/tamanho-amostral.html">
+<meta property="og:site_name" content="Biblioteca Científica Iris">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Biblioteca Científica Iris — A ciência começa com uma pergunta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Como calcular o tamanho amostral de uma pesquisa científica? | Iris">
+<meta name="twitter:description" content="Entenda o planejamento amostral, a precisão e o poder estatístico com exemplos em R.">
+<meta name="twitter:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta name="twitter:image:alt" content="Biblioteca Científica Iris">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization", "name": "Manual do Cientista", "url": "https://btf-solucoes.github.io/biblioteca-iris/"}, {"@type": "WebSite", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#website", "name": "Biblioteca Científica Iris", "url": "https://btf-solucoes.github.io/biblioteca-iris/", "inLanguage": "pt-BR", "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}}, {"@type": "Article", "@id": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/tamanho-amostral.html#page", "url": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/tamanho-amostral.html", "name": "Como calcular o tamanho amostral de uma pesquisa científica? | Iris", "description": "Entenda o planejamento amostral, a precisão e o poder estatístico com exemplos em R.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#website"}, "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}, "headline": "Como calcular o tamanho amostral de uma pesquisa científica?"}]}</script>
+<!-- iris-seo:end -->
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo light-content">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Iris</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../materiais/pacotes-r.html"> 
+<span class="menu-text">Pacotes R</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<header class="learn-header"><nav aria-label="Localização"><a href="../index.html">Início</a> / <a href="../aprenda.html">Comece a aprender</a></nav><div class="learn-kicker">PLANEJAMENTO AMOSTRAL</div><h1>Como calcular o tamanho amostral de uma pesquisa científica?</h1><p>Manual do Cientista</p></header>
+<div class="learn-article">
+<p>Quantas amostras preciso coletar para responder à minha pergunta científica?</p>
+<p>Essa é uma das primeiras decisões do planejamento de uma pesquisa. Não existe um tamanho amostral ideal para todos os estudos: ele depende do objetivo, do delineamento, da variabilidade e do efeito de interesse.</p>
+<section id="qual-é-o-objetivo-da-sua-pesquisa" class="level2">
+<h2 class="anchored" data-anchor-id="qual-é-o-objetivo-da-sua-pesquisa">1. Qual é o objetivo da sua pesquisa?</h2>
+<section class="learn-diagram"><h3 class="anchored">Pergunta científica</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px"><div style="background:#EAF1F4;color:#171B32;padding:16px;border-radius:10px"><strong>Estimar uma característica</strong><p>Qual é a concentração média de oxigênio dissolvido nos riachos?</p><p>Foco: precisão da estimativa.</p></div><div style="background:#DCE9D5;color:#171B32;padding:16px;border-radius:10px"><strong>Testar uma hipótese</strong><p>A concentração de oxigênio difere entre riachos preservados e impactados?</p><p>Foco: capacidade de detectar um efeito.</p></div></div></section>
+<p>Esses objetivos exigem estratégias diferentes. Para estimar uma média ou proporção, por exemplo, podemos planejar a amostra com base na largura desejada do intervalo de confiança. Para testar hipóteses, podemos utilizar a análise de poder a priori (Lakens, 2022).</p>
+</section>
+<section id="quais-informações-são-necessárias" class="level2">
+<h2 class="anchored" data-anchor-id="quais-informações-são-necessárias">2. Quais informações são necessárias?</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemento</th>
+<th>O que representa?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Magnitude do efeito</td>
+<td>Diferença ou associação que desejamos detectar.</td>
+</tr>
+<tr class="even">
+<td>Variabilidade</td>
+<td>Quanto os valores variam entre unidades amostrais.</td>
+</tr>
+<tr class="odd">
+<td>Nível de significância (α)</td>
+<td>Probabilidade de rejeitar a hipótese nula quando verdadeira, sob as condições do teste.</td>
+</tr>
+<tr class="even">
+<td>Poder estatístico (1 − β)</td>
+<td>Probabilidade de rejeitar a hipótese nula sob um efeito especificado e as condições assumidas.</td>
+</tr>
+</tbody>
+</table>
+<p>Em geral, quanto menor o efeito de interesse e maior a variabilidade, maior será o tamanho amostral necessário. O cálculo também depende do método estatístico e do delineamento (Serdar et al., 2021; Kang, 2021).</p>
+</section>
+<section id="como-obter-essas-informações" class="level2">
+<h2 class="anchored" data-anchor-id="como-obter-essas-informações">3. Como obter essas informações?</h2>
+<p>Podemos utilizar pesquisas anteriores, estudos-piloto, bancos de dados disponíveis e conhecimento teórico. É importante definir a menor magnitude de efeito cientificamente relevante e justificar as estimativas de variabilidade. Não escolha arbitrariamente um efeito apenas para obter uma amostra conveniente.</p>
+</section>
+<section id="como-calcular-o-tamanho-amostral-utilizando-o-r" class="level2">
+<h2 class="anchored" data-anchor-id="como-calcular-o-tamanho-amostral-utilizando-o-r">4. Como calcular o tamanho amostral utilizando o R?</h2>
+<p>Imagine que desejamos comparar a concentração de oxigênio dissolvido entre riachos preservados e impactados. Para fins didáticos, consideramos uma diferença de 2 mg/L, desvio-padrão de 4 mg/L, significância de 5% e poder de 80%.</p>
+<p>Podemos utilizar a função <code>power.t.test()</code> do pacote <code>stats</code>, disponível no próprio R.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>resultado <span class="ot">&lt;-</span> <span class="fu">power.t.test</span>(</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">delta =</span> <span class="dv">2</span>,</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">sd =</span> <span class="dv">4</span>,</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig.level =</span> <span class="fl">0.05</span>,</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">power =</span> <span class="fl">0.80</span>,</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">type =</span> <span class="st">"two.sample"</span>,</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">alternative =</span> <span class="st">"two.sided"</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="fu">ceiling</span>(resultado<span class="sc">$</span>n)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<section class="learn-diagram"><h3 class="anchored">Resultado do planejamento amostral</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px"><div style="text-align:center"><strong style="font-size:2rem">64</strong><p>Riachos preservados</p><svg viewbox="0 0 144 100" role="img" aria-label="64 unidades amostrais" style="max-width:220px;width:100%"><circle cx="12" cy="8" r="4.3" fill="#526F91"></circle><circle cx="29" cy="8" r="4.3" fill="#526F91"></circle><circle cx="46" cy="8" r="4.3" fill="#526F91"></circle><circle cx="63" cy="8" r="4.3" fill="#526F91"></circle><circle cx="80" cy="8" r="4.3" fill="#526F91"></circle><circle cx="97" cy="8" r="4.3" fill="#526F91"></circle><circle cx="114" cy="8" r="4.3" fill="#526F91"></circle><circle cx="131" cy="8" r="4.3" fill="#526F91"></circle><circle cx="12" cy="20" r="4.3" fill="#526F91"></circle><circle cx="29" cy="20" r="4.3" fill="#526F91"></circle><circle cx="46" cy="20" r="4.3" fill="#526F91"></circle><circle cx="63" cy="20" r="4.3" fill="#526F91"></circle><circle cx="80" cy="20" r="4.3" fill="#526F91"></circle><circle cx="97" cy="20" r="4.3" fill="#526F91"></circle><circle cx="114" cy="20" r="4.3" fill="#526F91"></circle><circle cx="131" cy="20" r="4.3" fill="#526F91"></circle><circle cx="12" cy="32" r="4.3" fill="#526F91"></circle><circle cx="29" cy="32" r="4.3" fill="#526F91"></circle><circle cx="46" cy="32" r="4.3" fill="#526F91"></circle><circle cx="63" cy="32" r="4.3" fill="#526F91"></circle><circle cx="80" cy="32" r="4.3" fill="#526F91"></circle><circle cx="97" cy="32" r="4.3" fill="#526F91"></circle><circle cx="114" cy="32" r="4.3" fill="#526F91"></circle><circle cx="131" cy="32" r="4.3" fill="#526F91"></circle><circle cx="12" cy="44" r="4.3" fill="#526F91"></circle><circle cx="29" cy="44" r="4.3" fill="#526F91"></circle><circle cx="46" cy="44" r="4.3" fill="#526F91"></circle><circle cx="63" cy="44" r="4.3" fill="#526F91"></circle><circle cx="80" cy="44" r="4.3" fill="#526F91"></circle><circle cx="97" cy="44" r="4.3" fill="#526F91"></circle><circle cx="114" cy="44" r="4.3" fill="#526F91"></circle><circle cx="131" cy="44" r="4.3" fill="#526F91"></circle><circle cx="12" cy="56" r="4.3" fill="#526F91"></circle><circle cx="29" cy="56" r="4.3" fill="#526F91"></circle><circle cx="46" cy="56" r="4.3" fill="#526F91"></circle><circle cx="63" cy="56" r="4.3" fill="#526F91"></circle><circle cx="80" cy="56" r="4.3" fill="#526F91"></circle><circle cx="97" cy="56" r="4.3" fill="#526F91"></circle><circle cx="114" cy="56" r="4.3" fill="#526F91"></circle><circle cx="131" cy="56" r="4.3" fill="#526F91"></circle><circle cx="12" cy="68" r="4.3" fill="#526F91"></circle><circle cx="29" cy="68" r="4.3" fill="#526F91"></circle><circle cx="46" cy="68" r="4.3" fill="#526F91"></circle><circle cx="63" cy="68" r="4.3" fill="#526F91"></circle><circle cx="80" cy="68" r="4.3" fill="#526F91"></circle><circle cx="97" cy="68" r="4.3" fill="#526F91"></circle><circle cx="114" cy="68" r="4.3" fill="#526F91"></circle><circle cx="131" cy="68" r="4.3" fill="#526F91"></circle><circle cx="12" cy="80" r="4.3" fill="#526F91"></circle><circle cx="29" cy="80" r="4.3" fill="#526F91"></circle><circle cx="46" cy="80" r="4.3" fill="#526F91"></circle><circle cx="63" cy="80" r="4.3" fill="#526F91"></circle><circle cx="80" cy="80" r="4.3" fill="#526F91"></circle><circle cx="97" cy="80" r="4.3" fill="#526F91"></circle><circle cx="114" cy="80" r="4.3" fill="#526F91"></circle><circle cx="131" cy="80" r="4.3" fill="#526F91"></circle><circle cx="12" cy="92" r="4.3" fill="#526F91"></circle><circle cx="29" cy="92" r="4.3" fill="#526F91"></circle><circle cx="46" cy="92" r="4.3" fill="#526F91"></circle><circle cx="63" cy="92" r="4.3" fill="#526F91"></circle><circle cx="80" cy="92" r="4.3" fill="#526F91"></circle><circle cx="97" cy="92" r="4.3" fill="#526F91"></circle><circle cx="114" cy="92" r="4.3" fill="#526F91"></circle><circle cx="131" cy="92" r="4.3" fill="#526F91"></circle></svg></div><div style="text-align:center"><strong style="font-size:2rem">64</strong><p>Riachos impactados</p><svg viewbox="0 0 144 100" role="img" aria-label="64 unidades amostrais" style="max-width:220px;width:100%"><circle cx="12" cy="8" r="4.3" fill="#98BFCC"></circle><circle cx="29" cy="8" r="4.3" fill="#98BFCC"></circle><circle cx="46" cy="8" r="4.3" fill="#98BFCC"></circle><circle cx="63" cy="8" r="4.3" fill="#98BFCC"></circle><circle cx="80" cy="8" r="4.3" fill="#98BFCC"></circle><circle cx="97" cy="8" r="4.3" fill="#98BFCC"></circle><circle cx="114" cy="8" r="4.3" fill="#98BFCC"></circle><circle cx="131" cy="8" r="4.3" fill="#98BFCC"></circle><circle cx="12" cy="20" r="4.3" fill="#98BFCC"></circle><circle cx="29" cy="20" r="4.3" fill="#98BFCC"></circle><circle cx="46" cy="20" r="4.3" fill="#98BFCC"></circle><circle cx="63" cy="20" r="4.3" fill="#98BFCC"></circle><circle cx="80" cy="20" r="4.3" fill="#98BFCC"></circle><circle cx="97" cy="20" r="4.3" fill="#98BFCC"></circle><circle cx="114" cy="20" r="4.3" fill="#98BFCC"></circle><circle cx="131" cy="20" r="4.3" fill="#98BFCC"></circle><circle cx="12" cy="32" r="4.3" fill="#98BFCC"></circle><circle cx="29" cy="32" r="4.3" fill="#98BFCC"></circle><circle cx="46" cy="32" r="4.3" fill="#98BFCC"></circle><circle cx="63" cy="32" r="4.3" fill="#98BFCC"></circle><circle cx="80" cy="32" r="4.3" fill="#98BFCC"></circle><circle cx="97" cy="32" r="4.3" fill="#98BFCC"></circle><circle cx="114" cy="32" r="4.3" fill="#98BFCC"></circle><circle cx="131" cy="32" r="4.3" fill="#98BFCC"></circle><circle cx="12" cy="44" r="4.3" fill="#98BFCC"></circle><circle cx="29" cy="44" r="4.3" fill="#98BFCC"></circle><circle cx="46" cy="44" r="4.3" fill="#98BFCC"></circle><circle cx="63" cy="44" r="4.3" fill="#98BFCC"></circle><circle cx="80" cy="44" r="4.3" fill="#98BFCC"></circle><circle cx="97" cy="44" r="4.3" fill="#98BFCC"></circle><circle cx="114" cy="44" r="4.3" fill="#98BFCC"></circle><circle cx="131" cy="44" r="4.3" fill="#98BFCC"></circle><circle cx="12" cy="56" r="4.3" fill="#98BFCC"></circle><circle cx="29" cy="56" r="4.3" fill="#98BFCC"></circle><circle cx="46" cy="56" r="4.3" fill="#98BFCC"></circle><circle cx="63" cy="56" r="4.3" fill="#98BFCC"></circle><circle cx="80" cy="56" r="4.3" fill="#98BFCC"></circle><circle cx="97" cy="56" r="4.3" fill="#98BFCC"></circle><circle cx="114" cy="56" r="4.3" fill="#98BFCC"></circle><circle cx="131" cy="56" r="4.3" fill="#98BFCC"></circle><circle cx="12" cy="68" r="4.3" fill="#98BFCC"></circle><circle cx="29" cy="68" r="4.3" fill="#98BFCC"></circle><circle cx="46" cy="68" r="4.3" fill="#98BFCC"></circle><circle cx="63" cy="68" r="4.3" fill="#98BFCC"></circle><circle cx="80" cy="68" r="4.3" fill="#98BFCC"></circle><circle cx="97" cy="68" r="4.3" fill="#98BFCC"></circle><circle cx="114" cy="68" r="4.3" fill="#98BFCC"></circle><circle cx="131" cy="68" r="4.3" fill="#98BFCC"></circle><circle cx="12" cy="80" r="4.3" fill="#98BFCC"></circle><circle cx="29" cy="80" r="4.3" fill="#98BFCC"></circle><circle cx="46" cy="80" r="4.3" fill="#98BFCC"></circle><circle cx="63" cy="80" r="4.3" fill="#98BFCC"></circle><circle cx="80" cy="80" r="4.3" fill="#98BFCC"></circle><circle cx="97" cy="80" r="4.3" fill="#98BFCC"></circle><circle cx="114" cy="80" r="4.3" fill="#98BFCC"></circle><circle cx="131" cy="80" r="4.3" fill="#98BFCC"></circle><circle cx="12" cy="92" r="4.3" fill="#98BFCC"></circle><circle cx="29" cy="92" r="4.3" fill="#98BFCC"></circle><circle cx="46" cy="92" r="4.3" fill="#98BFCC"></circle><circle cx="63" cy="92" r="4.3" fill="#98BFCC"></circle><circle cx="80" cy="92" r="4.3" fill="#98BFCC"></circle><circle cx="97" cy="92" r="4.3" fill="#98BFCC"></circle><circle cx="114" cy="92" r="4.3" fill="#98BFCC"></circle><circle cx="131" cy="92" r="4.3" fill="#98BFCC"></circle></svg></div></div><p style="text-align:center"><strong>Total: 128 riachos</strong></p><p>Exemplo hipotético, com unidades independentes, grupos balanceados e variância comum.</p></section>
+</section>
+<section id="como-a-magnitude-do-efeito-influencia-o-tamanho-amostral" class="level2">
+<h2 class="anchored" data-anchor-id="como-a-magnitude-do-efeito-influencia-o-tamanho-amostral">5. Como a magnitude do efeito influencia o tamanho amostral?</h2>
+<p>Mantendo o poder em 80% e a significância em 5%, efeitos padronizados menores exigem mais unidades amostrais.</p>
+<section class="learn-diagram"><h3 class="anchored">Magnitude do efeito e tamanho amostral</h3><svg viewbox="0 0 500 280" role="img" aria-label="Curva decrescente do tamanho amostral por grupo conforme aumenta o d de Cohen" style="width:100%;max-width:600px"><path d="M55 15 V235 H475" fill="none" stroke="currentColor"></path><text x="48" y="239" text-anchor="end" font-size="12" fill="currentColor">0</text><text x="48" y="187" text-anchor="end" font-size="12" fill="currentColor">100</text><text x="48" y="135" text-anchor="end" font-size="12" fill="currentColor">200</text><text x="48" y="83" text-anchor="end" font-size="12" fill="currentColor">300</text><text x="48" y="31" text-anchor="end" font-size="12" fill="currentColor">400</text><polyline points="55,30.120000000000005 95,143.48 135,183 175,201.72 215,211.6 295,221.48 375,226.16 455,228.76" fill="none" stroke="#526F91" stroke-width="3"></polyline><circle cx="55" cy="30.120000000000005" r="4" fill="#526F91"></circle><text x="55" y="251" text-anchor="middle" font-size="11" fill="currentColor">0,2</text><circle cx="95" cy="143.48" r="4" fill="#526F91"></circle><text x="95" y="251" text-anchor="middle" font-size="11" fill="currentColor">0,3</text><circle cx="135" cy="183" r="4" fill="#526F91"></circle><text x="135" y="251" text-anchor="middle" font-size="11" fill="currentColor">0,4</text><circle cx="175" cy="201.72" r="4" fill="#526F91"></circle><text x="175" y="251" text-anchor="middle" font-size="11" fill="currentColor">0,5</text><circle cx="215" cy="211.6" r="4" fill="#526F91"></circle><text x="215" y="251" text-anchor="middle" font-size="11" fill="currentColor">0,6</text><circle cx="295" cy="221.48" r="4" fill="#526F91"></circle><text x="295" y="251" text-anchor="middle" font-size="11" fill="currentColor">0,8</text><circle cx="375" cy="226.16" r="4" fill="#526F91"></circle><text x="375" y="251" text-anchor="middle" font-size="11" fill="currentColor">1,0</text><circle cx="455" cy="228.76" r="4" fill="#526F91"></circle><text x="455" y="251" text-anchor="middle" font-size="11" fill="currentColor">1,2</text><text x="260" y="273" text-anchor="middle" font-size="12" fill="currentColor">Magnitude do efeito (d de Cohen)</text></svg><p>Unidades por grupo, teste t bilateral, grupos balanceados. Valores ilustrativos arredondados para cima.</p></section>
+</section>
+<section id="quais-pacotes-do-r-podemos-utilizar" class="level2">
+<h2 class="anchored" data-anchor-id="quais-pacotes-do-r-podemos-utilizar">6. Quais pacotes do R podemos utilizar?</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Pacote</th>
+<th>Aplicação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://stat.ethz.ch/R-manual/R-devel/library/stats/html/00Index.html">stats</a></td>
+<td>Médias, proporções e ANOVA balanceada.</td>
+</tr>
+<tr class="even">
+<td><a href="https://cran.r-project.org/package=pwr">pwr</a></td>
+<td>Testes t, ANOVA, correlação e outros testes.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://cran.r-project.org/package=pwrss">pwrss</a></td>
+<td>Diferentes testes e modelos estatísticos.</td>
+</tr>
+<tr class="even">
+<td><a href="https://cran.r-project.org/package=Superpower">Superpower</a></td>
+<td>ANOVA fatorial e medidas repetidas.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://cran.r-project.org/package=simr">simr</a></td>
+<td>Modelos mistos por simulação.</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/DejanDraschkow/mixedpower">mixedpower</a></td>
+<td>Modelos mistos por simulação.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://cran.r-project.org/package=mlpwr">mlpwr</a></td>
+<td>Delineamentos complexos por simulação.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="o-cálculo-amostral-garante-uma-boa-pesquisa" class="level2">
+<h2 class="anchored" data-anchor-id="o-cálculo-amostral-garante-uma-boa-pesquisa">7. O cálculo amostral garante uma boa pesquisa?</h2>
+<p>Não. Um tamanho amostral adequado não corrige vieses, pseudorreplicação ou problemas de <a href="independencia-amostral.html">independência amostral</a>. Considere também perdas previstas e as limitações do delineamento.</p>
+<p>A análise de poder não é a única maneira de justificar a amostra: critérios de precisão, restrições de recursos e outras estratégias podem ser pertinentes, desde que devidamente fundamentadas (Lakens, 2022).</p>
+<p><strong>O planejamento amostral não começa com uma fórmula. Começa com uma pergunta científica.</strong></p>
+</section>
+<section id="quer-saber-mais" class="level2">
+<h2 class="anchored" data-anchor-id="quer-saber-mais">Quer saber mais?</h2>
+<section id="referências-científicas" class="level3">
+<h3 class="anchored" data-anchor-id="referências-científicas">Referências científicas</h3>
+<ul>
+<li><a href="../biblioteca.html?ref=IRIS_PLAT_R2_0059">Lakens (2022) — Sample Size Justification</a>.</li>
+<li><a href="https://doi.org/10.11613/BM.2021.010502">Serdar et al.&nbsp;(2021) — Sample size, power and effect size revisited</a>.</li>
+<li><a href="https://doi.org/10.1002/jgf2.600">Althubaiti (2023) — Sample size determination: A practical guide for health researchers</a>.</li>
+<li><a href="https://doi.org/10.3352/jeehp.2021.18.17">Kang (2021) — Sample size determination and power analysis using the G*Power software</a>.</li>
+<li><a href="https://doi.org/10.3758/s13428-021-01546-0">Kumle et al.&nbsp;(2021) — Estimating power in (generalized) linear mixed models</a>.</li>
+<li><a href="https://doi.org/10.3758/s13428-023-02269-0">Zimmer et al.&nbsp;(2024) — Sample size planning for complex study designs</a>.</li>
+</ul>
+</section>
+<section id="referências-computacionais" class="level3">
+<h3 class="anchored">Referências computacionais</h3>
+<ul>
+<li>R Core Team. <a href="https://www.R-project.org/">R: A Language and Environment for Statistical Computing</a>. R Foundation for Statistical Computing, Viena. <a href="https://stat.ethz.ch/R-manual/R-devel/library/stats/html/00Index.html">Pacote stats</a>.</li>
+<li><a href="https://cran.r-project.org/web/packages/pwr/citation.html">pwr — referência oficial do pacote</a>.</li>
+<li><a href="https://cran.r-project.org/web/packages/pwrss/citation.html">pwrss — referência oficial do pacote</a>.</li>
+<li><a href="https://cran.r-project.org/web/packages/Superpower/citation.html">Superpower — referência oficial do pacote</a>.</li>
+<li>Green, P. &amp; MacLeod, C. J. (2016). <a href="https://doi.org/10.1111/2041-210X.12504">SIMR: an R package for power analysis of generalized linear mixed models by simulation</a>.</li>
+<li>Kumle, L. et al.&nbsp;(2021). <a href="https://doi.org/10.3758/s13428-021-01546-0">Estimating power in (generalized) linear mixed models: An open introduction and tutorial in R</a>. <a href="https://github.com/DejanDraschkow/mixedpower">mixedpower</a>.</li>
+<li>Zimmer et al.&nbsp;(2024). <a href="https://doi.org/10.3758/s13428-023-02269-0">Sample size planning for complex study designs: A tutorial for the mlpwr package</a>. <a href="https://cran.r-project.org/package=mlpwr">mlpwr</a>.</li>
+</ul>
+<p>Para citar a versão instalada do R, utilize <code>citation()</code>. Para os demais pacotes, utilize <code>citation("nome_do_pacote")</code>.</p>
+<nav class="learn-next"><a href="poder-estatistico.html">Continue aprendendo: O que é poder estatístico? →</a><a href="escolher-teste-estatistico.html">Continue aprendendo: Como escolher o teste estatístico? →</a><a href="intervalo-confianca.html">Revise: O que é um intervalo de confiança?</a></nav><section class="learn-footer"><img src="../identidade/logo_iris.svg" width="58" alt="Iris"><p class="learn-kicker" style="color:#526f91">EM BREVE · PLATAFORMA <i>IRIS</i></p><h2 class="anchored" data-anchor-id="referências-computacionais">Quer estar entre os primeiros a conhecer a <i>Iris</i>?</h2><p>Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.</p><p>Participe do lançamento. Cadastro gratuito e sem compromisso.</p><a class="iris-button" href="../conheca-iris.html" target="_blank" rel="noopener noreferrer">Quero participar do lançamento →</a></section>
+</section>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<style>.iris-consent[hidden]{display:none!important}.iris-consent{position:fixed;bottom:1rem;right:1rem;z-index:9999;width:min(420px,calc(100% - 2rem));max-height:80vh;overflow:auto;background:#fff;color:#071D3C;border:1px solid #98BFCC;border-radius:12px;padding:1rem;box-shadow:0 4px 24px #071d3c33;font-size:.9rem}.iris-consent p{margin:.5rem 0}.iris-consent-actions{display:flex;gap:.75rem}.iris-consent-actions button{flex:1;background:#071D3C;color:white;border:1px solid #071D3C;border-radius:6px;padding:.55rem}.iris-consent-settings{background:transparent;color:inherit;border:0;text-decoration:underline;font-size:.85rem;padding:.5rem;display:block;margin:auto}</style>
+<script>(()=> {
+"use strict";
+const id="G-90KYHZPX35", key="iris.analytics.consent.v1";
+let active=false;
+const read=()=>{try{return localStorage.getItem(key)}catch{return null}};
+const save=v=>{try{localStorage.setItem(key,v)}catch{}};
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
+ window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+ window.gtag("js",new Date());
+ const url=new URL(location.href);
+ for(const k of [...url.searchParams.keys()])if(!["utm_source","utm_medium","utm_campaign"].includes(k))url.searchParams.delete(k);
+ url.hash="";
+ window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:url.href});
+ const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.append(s);
+}
+function choose(v){
+ save(v);panel.hidden=true;
+ if(v==="yes"){window["ga-disable-"+id]=false;start()}
+ else {window["ga-disable-"+id]=true;if(active){window.gtag("consent","update",{analytics_storage:"denied"});for(const c of document.cookie.split(";")){const n=c.split("=")[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const path of ["/","/biblioteca-iris/"])for(const domain of ["","; domain="+location.hostname])document.cookie=n+"=; Max-Age=0; path="+path+domain}}location.reload()}}
+}
+const panel=document.createElement("section");panel.className="iris-consent";panel.setAttribute("aria-label","Preferências de privacidade");panel.hidden=true;
+panel.innerHTML='<strong>Privacidade e cookies</strong><p>Com sua autorização, usamos o Google Analytics para entender os acessos e melhorar a biblioteca. A recusa não limita o acesso. Não usamos esta integração para publicidade. Você pode alterar sua escolha a qualquer momento.</p><p><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a></p><div class="iris-consent-actions"><button type="button" data-choice="no">Recusar</button><button type="button" data-choice="yes">Aceitar</button></div>';
+const settings=document.createElement("button");settings.type="button";settings.className="iris-consent-settings";settings.textContent="Preferências de cookies";settings.addEventListener("click",()=>{panel.hidden=!panel.hidden;if(!panel.hidden)panel.querySelector("button").focus()});
+document.body.append(panel);(document.querySelector("footer")||document.body).append(settings);
+panel.addEventListener("click",e=>{const v=e.target.dataset.choice;if(v){choose(v);settings.focus()}});
+const choice=read();if(choice==="yes")start();else if(choice!=="no")panel.hidden=false;
+document.addEventListener("click",e=>{if(!active||window["ga-disable-"+id])return;const a=e.target.closest?.("a[href]");if(!a)return;const u=new URL(a.href,location.href);if(u.origin===location.origin&&u.pathname.endsWith("/conheca-iris.html"))window.gtag("event","conhecer_iris");if(u.hostname==="forms.gle"&&u.pathname==="/2bnByKqguGA25pFb9")window.gtag("event","pre_lancamento_click")});
+})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/btf-solucoes\.github\.io\/biblioteca-iris\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Produzido por Manual do Cientista · Rigor científico · Aprendizagem · Autonomia <br><small>A Biblioteca Científica <i>Iris</i> realiza a curadoria de recursos científicos e educacionais disponíveis na internet. Não hospeda nem redistribui obras de terceiros, direcionando os usuários às fontes externas. Os direitos autorais dos materiais referenciados pertencem aos seus respectivos titulares.</small></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
