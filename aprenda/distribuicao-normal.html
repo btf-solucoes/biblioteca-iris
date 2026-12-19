@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>O que é distribuição normal? Curva de Gauss | Iris</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../identidade/iris.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1b637a4abe116614800b1c0d1e4859b0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../identidade/styles.css">
+<!-- iris-seo:start -->
+<meta name="description" content="Entenda a distribuição normal, a curva de Gauss, a regra 68–95–99,7 e como avaliar a normalidade no R.">
+<link rel="canonical" href="https://btf-solucoes.github.io/biblioteca-iris/aprenda/distribuicao-normal.html">
+<meta property="og:title" content="O que é distribuição normal? Curva de Gauss | Iris">
+<meta property="og:description" content="Entenda a distribuição normal, a curva de Gauss, a regra 68–95–99,7 e como avaliar a normalidade no R.">
+<meta property="og:url" content="https://btf-solucoes.github.io/biblioteca-iris/aprenda/distribuicao-normal.html">
+<meta property="og:site_name" content="Biblioteca Científica Iris">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Biblioteca Científica Iris — A ciência começa com uma pergunta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="O que é distribuição normal? Curva de Gauss | Iris">
+<meta name="twitter:description" content="Entenda a distribuição normal, a curva de Gauss, a regra 68–95–99,7 e como avaliar a normalidade no R.">
+<meta name="twitter:image" content="https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png">
+<meta name="twitter:image:alt" content="Biblioteca Científica Iris">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization", "name": "Manual do Cientista", "url": "https://btf-solucoes.github.io/biblioteca-iris/"}, {"@type": "WebSite", "@id": "https://btf-solucoes.github.io/biblioteca-iris/#website", "name": "Biblioteca Científica Iris", "url": "https://btf-solucoes.github.io/biblioteca-iris/", "inLanguage": "pt-BR", "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}}, {"@type": "Article", "@id": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/distribuicao-normal.html#page", "url": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/distribuicao-normal.html", "name": "O que é distribuição normal? Curva de Gauss | Iris", "description": "Entenda a distribuição normal, a curva de Gauss, a regra 68–95–99,7 e como avaliar a normalidade no R.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#website"}, "publisher": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}, "author": {"@id": "https://btf-solucoes.github.io/biblioteca-iris/#organization"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://btf-solucoes.github.io/biblioteca-iris/aprenda/distribuicao-normal.html"}, "image": ["https://btf-solucoes.github.io/biblioteca-iris/identidade/social-iris.png"], "headline": "O que é distribuição normal? Entenda a curva de Gauss com exemplos"}]}</script>
+<!-- iris-seo:end -->
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo light-content">
+    <img src="../identidade/iris.svg" alt="Símbolo dos seis pilares da Iris" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Iris</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../biblioteca.html"> 
+<span class="menu-text">Biblioteca</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../materiais/pacotes-r.html"> 
+<span class="menu-text">Pacotes R</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../sobre.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<header class="learn-header"><nav aria-label="Localização"><a href="../index.html">Início</a> / <a href="../aprenda.html">Comece a aprender</a></nav><div class="learn-kicker">FUNDAMENTOS DE ESTATÍSTICA</div><h1>O que é distribuição normal? Entenda a curva de Gauss com exemplos</h1><p>Manual do Cientista</p></header>
+<div class="learn-article">
+<p>Você já percebeu que, em algumas situações, a maioria das observações apresenta valores próximos de um valor central, enquanto valores muito baixos ou muito altos são menos frequentes?</p>
+<p>Esse comportamento pode ser representado pela distribuição normal, também chamada de distribuição gaussiana. Ela desempenha um papel importante na análise de dados e na inferência estatística.</p>
+<section id="o-que-é-uma-distribuição-normal" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-é-uma-distribuição-normal">1. O que é uma distribuição normal?</h2>
+<p>É uma distribuição de probabilidade contínua, simétrica, com uma curva em formato de sino. Seus parâmetros são a média (<span class="math inline">\(\mu\)</span>), que determina o centro, e o desvio padrão (<span class="math inline">\(\sigma&gt;0\)</span>), que determina a dispersão. Média, mediana e moda coincidem na distribuição teórica. A altura da curva representa densidade; a área sob a curva em um intervalo representa probabilidade. A área total é igual a um.</p>
+</section>
+<section id="como-a-média-e-o-desvio-padrão-influenciam-a-distribuição" class="level2">
+<h2 class="anchored" data-anchor-id="como-a-média-e-o-desvio-padrão-influenciam-a-distribuição">2. Como a média e o desvio padrão influenciam a distribuição?</h2>
+<p>Imagine uma população hipotética de folhas cujo comprimento é aproximadamente normal, com média de 10 cm e desvio padrão de 2 cm. Não se trata de uma propriedade obrigatória das características biológicas.</p>
+<section class="learn-diagram" aria-label="Distribuição normal interativa">
+<h3 class="anchored">Explore a curva de Gauss</h3>
+<svg viewbox="0 0 340 220" width="100%" role="img" aria-label="Curva de densidade normal com média e desvio padrão ajustáveis">
+<polygon id="normal-area" points="30,180 30.00,180.00 31.56,180.00 33.11,180.00 34.67,180.00 36.22,180.00 37.78,180.00 39.33,180.00 40.89,180.00 42.44,180.00 44.00,180.00 45.56,180.00 47.11,179.99 48.67,179.99 50.22,179.99 51.78,179.99 53.33,179.99 54.89,179.98 56.44,179.98 58.00,179.97 59.56,179.97 61.11,179.96 62.67,179.95 64.22,179.94 65.78,179.92 67.33,179.91 68.89,179.89 70.44,179.86 72.00,179.83 73.56,179.79 75.11,179.75 76.67,179.70 78.22,179.64 79.78,179.57 81.33,179.48 82.89,179.38 84.44,179.27 86.00,179.14 87.56,178.98 89.11,178.80 90.67,178.59 92.22,178.36 93.78,178.09 95.33,177.78 96.89,177.43 98.44,177.03 100.00,176.58 101.56,176.08 103.11,175.52 104.67,174.89 106.22,174.19 107.78,173.41 109.33,172.56 110.89,171.62 112.44,170.59 114.00,169.47 115.56,168.25 117.11,166.93 118.67,165.51 120.22,163.98 121.78,162.34 123.33,160.60 124.89,158.75 126.44,156.80 128.00,154.74 129.56,152.59 131.11,150.35 132.67,148.02 134.22,145.61 135.78,143.14 137.33,140.61 138.89,138.04 140.44,135.43 142.00,132.82 143.56,130.20 145.11,127.60 146.67,125.03 148.22,122.51 149.78,120.07 151.33,117.71 152.89,115.46 154.44,113.33 156.00,111.35 157.56,109.52 159.11,107.87 160.67,106.41 162.22,105.15 163.78,104.10 165.33,103.28 166.89,102.68 168.44,102.33 170.00,102.21 171.56,102.33 173.11,102.68 174.67,103.28 176.22,104.10 177.78,105.15 179.33,106.41 180.89,107.87 182.44,109.52 184.00,111.35 185.56,113.33 187.11,115.46 188.67,117.71 190.22,120.07 191.78,122.51 193.33,125.03 194.89,127.60 196.44,130.20 198.00,132.82 199.56,135.43 201.11,138.04 202.67,140.61 204.22,143.14 205.78,145.61 207.33,148.02 208.89,150.35 210.44,152.59 212.00,154.74 213.56,156.80 215.11,158.75 216.67,160.60 218.22,162.34 219.78,163.98 221.33,165.51 222.89,166.93 224.44,168.25 226.00,169.47 227.56,170.59 229.11,171.62 230.67,172.56 232.22,173.41 233.78,174.19 235.33,174.89 236.89,175.52 238.44,176.08 240.00,176.58 241.56,177.03 243.11,177.43 244.67,177.78 246.22,178.09 247.78,178.36 249.33,178.59 250.89,178.80 252.44,178.98 254.00,179.14 255.56,179.27 257.11,179.38 258.67,179.48 260.22,179.57 261.78,179.64 263.33,179.70 264.89,179.75 266.44,179.79 268.00,179.83 269.56,179.86 271.11,179.89 272.67,179.91 274.22,179.92 275.78,179.94 277.33,179.95 278.89,179.96 280.44,179.97 282.00,179.97 283.56,179.98 285.11,179.98 286.67,179.99 288.22,179.99 289.78,179.99 291.33,179.99 292.89,179.99 294.44,180.00 296.00,180.00 297.56,180.00 299.11,180.00 300.67,180.00 302.22,180.00 303.78,180.00 305.33,180.00 306.89,180.00 308.44,180.00 310.00,180.00 310,180" fill="#98BFCC" opacity=".45"></polygon>
+<polyline id="normal-curve" points="30.00,180.00 31.56,180.00 33.11,180.00 34.67,180.00 36.22,180.00 37.78,180.00 39.33,180.00 40.89,180.00 42.44,180.00 44.00,180.00 45.56,180.00 47.11,179.99 48.67,179.99 50.22,179.99 51.78,179.99 53.33,179.99 54.89,179.98 56.44,179.98 58.00,179.97 59.56,179.97 61.11,179.96 62.67,179.95 64.22,179.94 65.78,179.92 67.33,179.91 68.89,179.89 70.44,179.86 72.00,179.83 73.56,179.79 75.11,179.75 76.67,179.70 78.22,179.64 79.78,179.57 81.33,179.48 82.89,179.38 84.44,179.27 86.00,179.14 87.56,178.98 89.11,178.80 90.67,178.59 92.22,178.36 93.78,178.09 95.33,177.78 96.89,177.43 98.44,177.03 100.00,176.58 101.56,176.08 103.11,175.52 104.67,174.89 106.22,174.19 107.78,173.41 109.33,172.56 110.89,171.62 112.44,170.59 114.00,169.47 115.56,168.25 117.11,166.93 118.67,165.51 120.22,163.98 121.78,162.34 123.33,160.60 124.89,158.75 126.44,156.80 128.00,154.74 129.56,152.59 131.11,150.35 132.67,148.02 134.22,145.61 135.78,143.14 137.33,140.61 138.89,138.04 140.44,135.43 142.00,132.82 143.56,130.20 145.11,127.60 146.67,125.03 148.22,122.51 149.78,120.07 151.33,117.71 152.89,115.46 154.44,113.33 156.00,111.35 157.56,109.52 159.11,107.87 160.67,106.41 162.22,105.15 163.78,104.10 165.33,103.28 166.89,102.68 168.44,102.33 170.00,102.21 171.56,102.33 173.11,102.68 174.67,103.28 176.22,104.10 177.78,105.15 179.33,106.41 180.89,107.87 182.44,109.52 184.00,111.35 185.56,113.33 187.11,115.46 188.67,117.71 190.22,120.07 191.78,122.51 193.33,125.03 194.89,127.60 196.44,130.20 198.00,132.82 199.56,135.43 201.11,138.04 202.67,140.61 204.22,143.14 205.78,145.61 207.33,148.02 208.89,150.35 210.44,152.59 212.00,154.74 213.56,156.80 215.11,158.75 216.67,160.60 218.22,162.34 219.78,163.98 221.33,165.51 222.89,166.93 224.44,168.25 226.00,169.47 227.56,170.59 229.11,171.62 230.67,172.56 232.22,173.41 233.78,174.19 235.33,174.89 236.89,175.52 238.44,176.08 240.00,176.58 241.56,177.03 243.11,177.43 244.67,177.78 246.22,178.09 247.78,178.36 249.33,178.59 250.89,178.80 252.44,178.98 254.00,179.14 255.56,179.27 257.11,179.38 258.67,179.48 260.22,179.57 261.78,179.64 263.33,179.70 264.89,179.75 266.44,179.79 268.00,179.83 269.56,179.86 271.11,179.89 272.67,179.91 274.22,179.92 275.78,179.94 277.33,179.95 278.89,179.96 280.44,179.97 282.00,179.97 283.56,179.98 285.11,179.98 286.67,179.99 288.22,179.99 289.78,179.99 291.33,179.99 292.89,179.99 294.44,180.00 296.00,180.00 297.56,180.00 299.11,180.00 300.67,180.00 302.22,180.00 303.78,180.00 305.33,180.00 306.89,180.00 308.44,180.00 310.00,180.00" fill="none" stroke="#526f91" stroke-width="2.5"></polyline>
+<line id="normal-mean" x1="170" x2="170" y1="102.2" y2="180" stroke="#526f91" stroke-dasharray="4 4"></line>
+<path d="M30 20 V180 H310" fill="none" stroke="currentColor"></path>
+<text x="30" y="197" text-anchor="middle" font-size="10" fill="currentColor">0</text><text x="100" y="197" text-anchor="middle" font-size="10" fill="currentColor">5</text><text x="170" y="197" text-anchor="middle" font-size="10" fill="currentColor">10</text><text x="240" y="197" text-anchor="middle" font-size="10" fill="currentColor">15</text><text x="310" y="197" text-anchor="middle" font-size="10" fill="currentColor">20</text>
+<text x="170" y="215" text-anchor="middle" font-size="11" fill="currentColor">Comprimento (cm)</text><text x="12" y="100" transform="rotate(-90 12 100)" text-anchor="middle" font-size="10" fill="currentColor">Densidade</text>
+</svg>
+<p><label for="normal-mu">Média: <output id="normal-mu-out">10,0</output> cm</label><br><input id="normal-mu" type="range" min="6" max="14" step=".5" value="10" style="width:100%"></p>
+<p><label for="normal-sd">Desvio padrão: <output id="normal-sd-out">2,0</output> cm</label><br><input id="normal-sd" type="range" min="1" max="3" step=".1" value="2" style="width:100%"></p>
+<p id="normal-interval" aria-live="polite">Cerca de 68% dos valores estão entre 8,0 e 12,0 cm.</p>
+<button type="button" id="normal-reset">Restaurar exemplo</button>
+<script>
+(function(){const get=id=>document.getElementById(id),mu=get("normal-mu"),sd=get("normal-sd"),fmt=x=>x.toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});function update(){const m=Number(mu.value),s=Number(sd.value),y=x=>180-390/(s*Math.sqrt(2*Math.PI))*Math.exp(-.5*((x-m)/s)**2),p=Array.from({length:281},(_,i)=>(30+i)+","+y(i/14)).join(" ");get("normal-curve").setAttribute("points",p);get("normal-area").setAttribute("points","30,180 "+p+" 310,180");const l=get("normal-mean");l.setAttribute("x1",30+m*14);l.setAttribute("x2",30+m*14);l.setAttribute("y1",y(m));get("normal-mu-out").textContent=fmt(m);get("normal-sd-out").textContent=fmt(s);get("normal-interval").textContent="Cerca de 68% dos valores estão entre "+fmt(m-s)+" e "+fmt(m+s)+" cm.";}mu.addEventListener("input",update);sd.addEventListener("input",update);get("normal-reset").addEventListener("click",()=>{mu.value=10;sd.value=2;update();});update();})();
+</script>
+<p>Curva teórica exibida no intervalo de 0 a 20 cm; as caudas podem se estender além dele.</p>
+</section>
+<p>A média desloca a curva. Um desvio padrão maior aumenta sua largura e reduz sua altura máxima.</p>
+</section>
+<section id="o-que-é-a-regra-6895997" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-é-a-regra-6895997">3. O que é a regra 68–95–99,7?</h2>
+<section class="learn-diagram" aria-label="Regra empírica da distribuição normal"><h3 class="anchored">Probabilidade em torno da média</h3><svg viewbox="0 0 340 260" width="100%" role="img" aria-label="Intervalos de um, dois e três desvios padrão">
+<polygon points="32,150 32,148.6113754327197 33,148.51814477419614 34,148.41940186741752 35,148.31487582213524 36,148.20428623390006 37,148.08734310219177 38,147.96374676656035 39,147.83318786214687 40,147.69534729597615 41,147.54989624543256 42,147.39649618034522 43,147.23479891011974 44,147.06444665735887 45,146.88507215941542 46,146.69629879931472 47,146.49774076747326 48,146.28900325562302 49,146.0696826843261 50,145.83936696543455 51,145.59763580081142 52,145.34406101858457 53,145.07820694815112 54,144.79963083509045 55,144.50788329707407 56,144.20250882178422 57,143.8830463077678 58,143.5490296490582 59,143.19998836429528 60,142.83544827096398 61,142.45493220525125 62,142.05796078789476 63,141.64405323625988 64,141.2127282227378 65,140.76350477940457 66,140.29590324872197 67,139.80944627989246 68,139.30365987030632 69,138.7780744513379 70,138.23222601755958 71,137.66565729824902 72,137.0779189698659 73,136.4685709079722 74,135.8371834768608 75,135.18333885494792 76,134.5066323937718 77,133.80667400822375 78,133.08308959542342 78,150" fill="#dce9ed"></polygon><polygon points="78,150 78,133.08308959542342 79,132.3355224794337 80,131.5636348787964 81,130.76710939365606 82,129.94565050903128 83,129.09898611058532 84,128.22686900904836 85,127.32907846924894 86,126.40542173952446 87,125.45573557710281 88,124.47988776487718 89,123.47777861483783 90,122.44934245327804 91,121.39454908275722 92,120.31340521568484 93,119.20595587428356 94,118.072285751602 95,116.91252052817515 96,115.7268281388782 97,114.51541998448408 98,113.27855208242124 99,112.0165261512338 100,110.72969062327405 101,109.41844158020629 102,108.08322360597361 103,106.72453055197369 104,105.34290620930824 105,103.93894488311346 106,102.51329186414392 107,101.06664379297281 108,99.599748912385 109,98.11340720377683 110,96.60847040363758 111,95.08584189647092 112,93.54647648082148 113,91.99138000539952 114,90.42160887264596 115,88.83826940744919 116,87.24251708911373 117,85.63555564508682 118,84.01863600537273 119,82.39305511700228 120,80.76015461837808 121,79.12131937377997 122,77.47797586879074 123,75.83159046788562 124,74.18366753592082 124,150" fill="#98BFCC"></polygon><polygon points="124,150 124,74.18366753592082 125,72.53574742575107 126,70.88940433470569 127,69.24624403315251 128,67.6079014688769 129,65.97603825149854 130,64.35234002163817 131,62.738513710028045 132,61.136284692231044 133,59.54739384509371 134,57.973594511501986 135,56.416649380437704 136,54.87832728974257 137,53.36039995938505 138,51.86463866339068 139,50.392810848937614 140,48.94667671143205 141,47.52798573466393 142,46.13847320539834 143,44.77985671198081 144,43.45383263672484 145,42.16207265200572 146,40.90622023010397 147,39.68788717692557 148,38.50865019977125 149,37.37004751933512 150,36.27357553608199 151,35.220685561082675 152,34.21278062127746 153,33.25121234899075 154,32.33727796533236 155,31.472217366896942 156,30.657210324909585 157,29.89337380566657 158,29.181759420785227 159,28.523351015405666 160,27.91906240208469 161,27.369735247685938 162,26.876137120105184 163,26.438959701174795 164,26.05881717157142 165,25.736244773005495 166,25.471697552404038 167,25.265549292210878 168,25.11809163032453 169,25.029533372573766 170,25 170,150" fill="#526f91"></polygon><polygon points="170,150 170,25 171,25.029533372573766 172,25.11809163032453 173,25.265549292210878 174,25.471697552404038 175,25.736244773005495 176,26.05881717157142 177,26.438959701174795 178,26.876137120105184 179,27.369735247685938 180,27.91906240208469 181,28.523351015405666 182,29.181759420785227 183,29.89337380566657 184,30.657210324909585 185,31.472217366896942 186,32.33727796533236 187,33.25121234899075 188,34.21278062127746 189,35.220685561082675 190,36.27357553608199 191,37.37004751933512 192,38.50865019977125 193,39.68788717692557 194,40.90622023010397 195,42.16207265200572 196,43.45383263672484 197,44.77985671198083 198,46.13847320539834 199,47.52798573466393 200,48.94667671143205 201,50.392810848937614 202,51.86463866339068 203,53.36039995938505 204,54.87832728974257 205,56.416649380437704 206,57.973594511501986 207,59.54739384509371 208,61.136284692231044 209,62.738513710028045 210,64.35234002163817 211,65.97603825149854 212,67.6079014688769 213,69.24624403315251 214,70.88940433470569 215,72.53574742575107 216,74.18366753592082 216,150" fill="#526f91"></polygon><polygon points="216,150 216,74.18366753592082 217,75.83159046788562 218,77.47797586879074 219,79.12131937378 220,80.76015461837808 221,82.39305511700228 222,84.01863600537271 223,85.63555564508682 224,87.24251708911373 225,88.83826940744919 226,90.42160887264596 227,91.99138000539952 228,93.54647648082148 229,95.08584189647092 230,96.60847040363758 231,98.11340720377683 232,99.599748912385 233,101.06664379297281 234,102.51329186414392 235,103.93894488311346 236,105.34290620930824 237,106.72453055197369 238,108.08322360597361 239,109.41844158020629 240,110.72969062327405 241,112.0165261512338 242,113.27855208242124 243,114.51541998448408 244,115.7268281388782 245,116.91252052817515 246,118.072285751602 247,119.20595587428356 248,120.31340521568484 249,121.39454908275722 250,122.44934245327804 251,123.47777861483783 252,124.47988776487718 253,125.45573557710281 254,126.40542173952446 255,127.32907846924894 256,128.22686900904836 257,129.09898611058532 258,129.94565050903128 259,130.76710939365609 260,131.5636348787964 261,132.3355224794337 262,133.08308959542342 262,150" fill="#98BFCC"></polygon><polygon points="262,150 262,133.08308959542342 263,133.80667400822375 264,134.5066323937718 265,135.18333885494792 266,135.8371834768608 267,136.4685709079722 268,137.0779189698659 269,137.66565729824902 270,138.23222601755958 271,138.7780744513379 272,139.30365987030632 273,139.80944627989246 274,140.29590324872197 275,140.76350477940457 276,141.2127282227378 277,141.64405323625988 278,142.05796078789476 279,142.45493220525125 280,142.83544827096398 281,143.19998836429528 282,143.5490296490582 283,143.8830463077678 284,144.20250882178422 285,144.50788329707407 286,144.79963083509045 287,145.07820694815112 288,145.34406101858457 289,145.59763580081142 290,145.83936696543455 291,146.0696826843261 292,146.28900325562302 293,146.49774076747326 294,146.69629879931472 295,146.88507215941542 296,147.06444665735884 297,147.23479891011974 298,147.39649618034522 299,147.54989624543256 300,147.69534729597615 301,147.83318786214687 302,147.96374676656035 303,148.08734310219177 304,148.20428623390006 305,148.31487582213524 306,148.41940186741752 307,148.51814477419614 308,148.6113754327197 308,150" fill="#dce9ed"></polygon>
+<polyline points="9,149.72656361022715 10,149.70501642467948 11,149.681921645654 12,149.65718078721446 13,149.6306901018236 14,149.60234037472978 15,149.57201671582305 16,149.5395983493786 17,149.5049584021431 18,149.46796369026103 19,149.4284745055799 20,149.3863444019153 21,149.34141998190097 22,149.2935406850943 23,149.24253857805073 24,149.18823814712897 25,149.13045609483314 26,149.06900114054488 27,149.00367382654522 28,148.9342663302713 29,148.8605622837992 30,148.78233660158958 31,148.699355317576 32,148.6113754327197 33,148.51814477419614 34,148.41940186741752 35,148.31487582213524 36,148.20428623390006 37,148.08734310219177 38,147.96374676656035 39,147.83318786214687 40,147.69534729597615 41,147.54989624543256 42,147.39649618034522 43,147.23479891011974 44,147.06444665735887 45,146.88507215941542 46,146.69629879931472 47,146.49774076747326 48,146.28900325562302 49,146.0696826843261 50,145.83936696543455 51,145.59763580081142 52,145.34406101858457 53,145.07820694815112 54,144.79963083509045 55,144.50788329707407 56,144.20250882178422 57,143.8830463077678 58,143.5490296490582 59,143.19998836429528 60,142.83544827096398 61,142.45493220525125 62,142.05796078789476 63,141.64405323625988 64,141.2127282227378 65,140.76350477940457 66,140.29590324872197 67,139.80944627989246 68,139.30365987030632 69,138.7780744513379 70,138.23222601755958 71,137.665657298249 72,137.0779189698659 73,136.4685709079722 74,135.8371834768608 75,135.18333885494792 76,134.5066323937718 77,133.80667400822375 78,133.08308959542342 79,132.3355224794337 80,131.5636348787964 81,130.76710939365606 82,129.94565050903128 83,129.09898611058532 84,128.22686900904836 85,127.32907846924894 86,126.40542173952446 87,125.45573557710281 88,124.47988776487718 89,123.47777861483783 90,122.44934245327804 91,121.39454908275722 92,120.31340521568484 93,119.20595587428357 94,118.072285751602 95,116.91252052817515 96,115.7268281388782 97,114.51541998448408 98,113.27855208242124 99,112.0165261512338 100,110.72969062327405 101,109.41844158020629 102,108.08322360597361 103,106.72453055197369 104,105.34290620930824 105,103.93894488311346 106,102.51329186414392 107,101.06664379297283 108,99.599748912385 109,98.11340720377683 110,96.60847040363758 111,95.08584189647092 112,93.54647648082148 113,91.99138000539952 114,90.42160887264596 115,88.83826940744919 116,87.24251708911373 117,85.63555564508682 118,84.01863600537271 119,82.39305511700228 120,80.76015461837808 121,79.12131937378 122,77.47797586879074 123,75.83159046788562 124,74.18366753592082 125,72.53574742575107 126,70.88940433470569 127,69.24624403315251 128,67.6079014688769 129,65.97603825149854 130,64.35234002163817 131,62.738513710028045 132,61.136284692231044 133,59.54739384509371 134,57.973594511501986 135,56.416649380437704 136,54.87832728974257 137,53.36039995938505 138,51.86463866339068 139,50.392810848937614 140,48.94667671143205 141,47.52798573466393 142,46.13847320539834 143,44.77985671198083 144,43.45383263672484 145,42.16207265200572 146,40.90622023010397 147,39.68788717692557 148,38.50865019977125 149,37.37004751933512 150,36.27357553608199 151,35.220685561082675 152,34.21278062127746 153,33.25121234899075 154,32.33727796533236 155,31.472217366896942 156,30.657210324909585 157,29.89337380566657 158,29.181759420785227 159,28.523351015405666 160,27.91906240208469 161,27.369735247685938 162,26.876137120105184 163,26.438959701174795 164,26.05881717157142 165,25.736244773005495 166,25.471697552404038 167,25.265549292210878 168,25.11809163032453 169,25.029533372573766 170,25 171,25.029533372573766 172,25.11809163032453 173,25.265549292210878 174,25.471697552404038 175,25.736244773005495 176,26.05881717157142 177,26.438959701174795 178,26.876137120105184 179,27.369735247685938 180,27.91906240208469 181,28.523351015405666 182,29.181759420785227 183,29.89337380566657 184,30.657210324909585 185,31.472217366896942 186,32.33727796533236 187,33.25121234899075 188,34.21278062127746 189,35.220685561082675 190,36.27357553608199 191,37.37004751933512 192,38.50865019977125 193,39.68788717692557 194,40.90622023010397 195,42.16207265200572 196,43.45383263672484 197,44.77985671198083 198,46.13847320539834 199,47.52798573466393 200,48.94667671143205 201,50.392810848937614 202,51.86463866339068 203,53.36039995938505 204,54.87832728974257 205,56.416649380437704 206,57.973594511501986 207,59.54739384509371 208,61.136284692231044 209,62.738513710028045 210,64.35234002163817 211,65.97603825149854 212,67.6079014688769 213,69.24624403315251 214,70.88940433470569 215,72.53574742575107 216,74.18366753592082 217,75.83159046788562 218,77.47797586879074 219,79.12131937378 220,80.76015461837808 221,82.39305511700228 222,84.01863600537271 223,85.63555564508682 224,87.24251708911373 225,88.83826940744919 226,90.42160887264596 227,91.99138000539952 228,93.54647648082148 229,95.08584189647092 230,96.60847040363758 231,98.11340720377683 232,99.599748912385 233,101.06664379297283 234,102.51329186414392 235,103.93894488311346 236,105.34290620930824 237,106.72453055197369 238,108.08322360597361 239,109.41844158020629 240,110.72969062327405 241,112.0165261512338 242,113.27855208242124 243,114.51541998448408 244,115.7268281388782 245,116.91252052817515 246,118.072285751602 247,119.20595587428357 248,120.31340521568484 249,121.39454908275722 250,122.44934245327804 251,123.47777861483783 252,124.47988776487718 253,125.45573557710281 254,126.40542173952446 255,127.32907846924894 256,128.22686900904836 257,129.09898611058532 258,129.94565050903128 259,130.76710939365606 260,131.5636348787964 261,132.3355224794337 262,133.08308959542342 263,133.80667400822375 264,134.5066323937718 265,135.18333885494792 266,135.8371834768608 267,136.4685709079722 268,137.0779189698659 269,137.665657298249 270,138.23222601755958 271,138.7780744513379 272,139.30365987030632 273,139.80944627989246 274,140.29590324872197 275,140.76350477940457 276,141.2127282227378 277,141.64405323625988 278,142.05796078789476 279,142.45493220525125 280,142.83544827096398 281,143.19998836429528 282,143.5490296490582 283,143.8830463077678 284,144.20250882178422 285,144.50788329707407 286,144.79963083509045 287,145.07820694815112 288,145.34406101858457 289,145.59763580081142 290,145.83936696543455 291,146.0696826843261 292,146.28900325562302 293,146.49774076747326 294,146.69629879931472 295,146.88507215941542 296,147.06444665735887 297,147.23479891011974 298,147.39649618034522 299,147.54989624543256 300,147.69534729597615 301,147.83318786214687 302,147.96374676656035 303,148.08734310219177 304,148.20428623390006 305,148.31487582213524 306,148.41940186741752 307,148.51814477419614 308,148.6113754327197 309,148.699355317576 310,148.78233660158958 311,148.8605622837992 312,148.9342663302713 313,149.00367382654522 314,149.06900114054488 315,149.13045609483314 316,149.18823814712897 317,149.24253857805073 318,149.2935406850943 319,149.34141998190097 320,149.3863444019153 321,149.4284745055799 322,149.46796369026103 323,149.5049584021431 324,149.5395983493786 325,149.57201671582305 326,149.60234037472978 327,149.6306901018236 328,149.65718078721446 329,149.681921645654 330,149.70501642467948 331,149.72656361022715" fill="none" stroke="#526f91" stroke-width="2"></polyline><path d="M9 150 H331" stroke="currentColor"></path>
+<text x="32" y="165" text-anchor="middle" font-size="10" fill="currentColor">-3σ</text><text x="78" y="165" text-anchor="middle" font-size="10" fill="currentColor">-2σ</text><text x="124" y="165" text-anchor="middle" font-size="10" fill="currentColor">-1σ</text><text x="170" y="165" text-anchor="middle" font-size="10" fill="currentColor">μ</text><text x="216" y="165" text-anchor="middle" font-size="10" fill="currentColor">1σ</text><text x="262" y="165" text-anchor="middle" font-size="10" fill="currentColor">2σ</text><text x="308" y="165" text-anchor="middle" font-size="10" fill="currentColor">3σ</text>
+<path d="M124 180 v5 H216 v-5" fill="none" stroke="#526f91"></path><text x="170" y="199" text-anchor="middle" font-size="12" fill="currentColor">68,27%</text><path d="M78 210 v5 H262 v-5" fill="none" stroke="#526f91"></path><text x="170" y="229" text-anchor="middle" font-size="12" fill="currentColor">95,45%</text><path d="M32 240 v5 H308 v-5" fill="none" stroke="#526f91"></path><text x="170" y="259" text-anchor="middle" font-size="12" fill="currentColor">99,73%</text>
+</svg></section>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Intervalo</th>
+<th>Comprimento</th>
+<th style="text-align: right;">Probabilidade aproximada</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\mu\pm\sigma\)</span></td>
+<td>8 a 12 cm</td>
+<td style="text-align: right;">68,27%</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\mu\pm2\sigma\)</span></td>
+<td>6 a 14 cm</td>
+<td style="text-align: right;">95,45%</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\mu\pm3\sigma\)</span></td>
+<td>4 a 16 cm</td>
+<td style="text-align: right;">99,73%</td>
+</tr>
+</tbody>
+</table>
+<p>São probabilidades teóricas, não percentuais obrigatórios de uma amostra real.</p>
+</section>
+<section id="o-que-é-distribuição-normal-padrão" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-é-distribuição-normal-padrão">4. O que é distribuição normal padrão?</h2>
+<p>A normal padrão tem média zero e desvio padrão um. O escore z expressa a distância de um valor à média em unidades de desvio padrão:</p>
+<p><span class="math display">\[z=\frac{x-\mu}{\sigma}\]</span></p>
+<p>Uma folha de 14 cm no exemplo tem <span class="math inline">\(z=(14-10)/2=2\)</span>. Está dois desvios padrão acima da média. Padronizar uma variável não normal não a torna normal.</p>
+</section>
+<section id="como-saber-se-os-dados-seguem-uma-distribuição-normal" class="level2">
+<h2 class="anchored" data-anchor-id="como-saber-se-os-dados-seguem-uma-distribuição-normal">5. Como saber se os dados seguem uma distribuição normal?</h2>
+<p>O histograma permite examinar a forma dos dados. O gráfico Q-Q compara quantis observados e teóricos: pontos aproximadamente alinhados são compatíveis com a normalidade, embora pequenas variações sejam esperadas.</p>
+<section class="learn-diagram"><h3 class="anchored">Histograma e gráfico Q-Q</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px"><div><svg viewbox="0 0 160 115" width="100%" role="img" aria-label="Histograma aproximadamente simétrico"><rect x="13" y="89" width="14" height="3" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><rect x="28" y="80" width="14" height="12" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><rect x="43" y="64" width="14" height="28" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><rect x="58" y="43" width="14" height="49" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><rect x="73" y="27" width="14" height="65" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><rect x="88" y="44" width="14" height="48" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><rect x="103" y="62" width="14" height="30" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><rect x="118" y="78" width="14" height="14" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><rect x="133" y="88" width="14" height="4" fill="#98BFCC" stroke="#526f91" stroke-width=".6"></rect><path d="M10 10 V92 H151" fill="none" stroke="currentColor"></path></svg><strong>Histograma</strong></div><div><svg viewbox="0 0 160 115" width="100%" role="img" aria-label="Quantis observados próximos à reta de referência"><path d="M15 10 V92 H151" fill="none" stroke="currentColor"></path><line x1="22" y1="87" x2="143" y2="15" stroke="#98BFCC" stroke-width="2"></line><circle cx="25" cy="85" r="2.5" fill="#526f91"></circle><circle cx="31" cy="83.51340407287715" r="2.5" fill="#526f91"></circle><circle cx="37" cy="75.31703429018964" r="2.5" fill="#526f91"></circle><circle cx="43" cy="76.06178736384814" r="2.5" fill="#526f91"></circle><circle cx="49" cy="71.60180276807067" r="2.5" fill="#526f91"></circle><circle cx="55" cy="65.13627912834124" r="2.5" fill="#526f91"></circle><circle cx="61" cy="66.54797830749908" r="2.5" fill="#526f91"></circle><circle cx="67" cy="59.46840717360318" r="2.5" fill="#526f91"></circle><circle cx="73" cy="55.826672820405875" r="2.5" fill="#526f91"></circle><circle cx="79" cy="56.09511235615572" r="2.5" fill="#526f91"></circle><circle cx="85" cy="47.71520490872704" r="2.5" fill="#526f91"></circle><circle cx="91" cy="46.94949600955032" r="2.5" fill="#526f91"></circle><circle cx="97" cy="44.68581826562426" r="2.5" fill="#526f91"></circle><circle cx="103" cy="36.8040634172077" r="2.5" fill="#526f91"></circle><circle cx="109" cy="37.90665753438689" r="2.5" fill="#526f91"></circle><circle cx="115" cy="32.655216190883294" r="2.5" fill="#526f91"></circle><circle cx="121" cy="26.886508813413233" r="2.5" fill="#526f91"></circle><circle cx="127" cy="28.161120806734708" r="2.5" fill="#526f91"></circle><circle cx="133" cy="20.56740922007445" r="2.5" fill="#526f91"></circle><circle cx="139" cy="17.747880963207194" r="2.5" fill="#526f91"></circle></svg><strong>Gráfico Q-Q</strong></div></div><p>Esquemas ilustrativos, não resultados de uma amostra real.</p></section>
+<p>O teste de Shapiro-Wilk avalia a hipótese nula de que uma amostra aleatória independente provém de uma distribuição normal. Um p-valor superior a 0,05 não comprova normalidade. Amostras pequenas podem ter baixo poder; amostras grandes podem detectar desvios pouco relevantes. Combine gráficos, contexto e conhecimento do método. Veja também <a href="valor-p.html">o que é o valor de p</a> e <a href="poder-estatistico.html">poder estatístico</a>.</p>
+</section>
+<section id="como-trabalhar-com-a-distribuição-normal-no-r" class="level2">
+<h2 class="anchored" data-anchor-id="como-trabalhar-com-a-distribuição-normal-no-r">6. Como trabalhar com a distribuição normal no R?</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Função do pacote stats</th>
+<th>Finalidade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>dnorm()</code></td>
+<td>Densidade</td>
+</tr>
+<tr class="even">
+<td><code>pnorm()</code></td>
+<td>Probabilidade acumulada</td>
+</tr>
+<tr class="odd">
+<td><code>qnorm()</code></td>
+<td>Quantis</td>
+</tr>
+<tr class="even">
+<td><code>rnorm()</code></td>
+<td>Simulação</td>
+</tr>
+</tbody>
+</table>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">123</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>comprimento <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="dv">100</span>, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">2</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(comprimento)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">qqnorm</span>(comprimento)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">qqline</span>(comprimento)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">shapiro.test</span>(comprimento)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">pnorm</span>(<span class="dv">12</span>, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">2</span>) <span class="sc">-</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pnorm</span>(<span class="dv">8</span>, <span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">2</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<p>A última expressão retorna aproximadamente 0,6827. Para visualizar a curva teórica com ggplot2:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>dados <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">comprimento =</span> <span class="fu">seq</span>(<span class="dv">2</span>, <span class="dv">18</span>, <span class="at">length.out =</span> <span class="dv">300</span>))</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dados, <span class="fu">aes</span>(<span class="at">x =</span> comprimento)) <span class="sc">+</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">stat_function</span>(<span class="at">fun =</span> dnorm,</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>                <span class="at">args =</span> <span class="fu">list</span>(<span class="at">mean =</span> <span class="dv">10</span>, <span class="at">sd =</span> <span class="dv">2</span>),</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>                <span class="at">colour =</span> <span class="st">"#526F91"</span>, <span class="at">linewidth =</span> <span class="fl">1.2</span>) <span class="sc">+</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Comprimento das folhas (cm)"</span>,</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>       <span class="at">y =</span> <span class="st">"Densidade de probabilidade"</span>) <span class="sc">+</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_classic</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="por-que-a-distribuição-normal-é-importante" class="level2">
+<h2 class="anchored" data-anchor-id="por-que-a-distribuição-normal-é-importante">7. Por que a distribuição normal é importante?</h2>
+<p>O teorema central do limite explica por que, sob condições como observações independentes e identicamente distribuídas com variância finita e positiva, a distribuição da média amostral padronizada se aproxima da normal à medida que o tamanho amostral cresce. Isso não significa que os dados originais se tornem normais. A qualidade da aproximação depende da distribuição e do tamanho amostral.</p>
+</section>
+<section id="todos-os-dados-precisam-apresentar-distribuição-normal" class="level2">
+<h2 class="anchored" data-anchor-id="todos-os-dados-precisam-apresentar-distribuição-normal">8. Todos os dados precisam apresentar distribuição normal?</h2>
+<p>Não. Na <a href="anova.html">ANOVA</a> e na regressão linear clássica, a normalidade para inferência exata usual diz respeito aos erros condicionais, juntamente com os demais pressupostos. Os resíduos são estimativas indiretas desses erros. A normalidade não é necessária para calcular estimativas por mínimos quadrados.</p>
+<p>Nos <a href="glm.html">modelos lineares generalizados</a>, outras distribuições podem ser apropriadas: Poisson ou binomial negativa para contagens, Bernoulli para respostas binárias, entre outras. A escolha depende também do processo gerador dos dados e do delineamento.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Instale performance e see se necessário</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>modelo <span class="ot">&lt;-</span> <span class="fu">lm</span>(Sepal.Width <span class="sc">~</span> Sepal.Length, <span class="at">data =</span> iris)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>performance<span class="sc">::</span><span class="fu">check_normality</span>(modelo)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>performance<span class="sc">::</span><span class="fu">check_model</span>(modelo)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<p>O pacote see oferece suporte à visualização dos diagnósticos. O exemplo com o banco <em>Iris</em> é didático: uma análise científica deve considerar as espécies e a independência amostral. Leia <a href="pressupostos-estatisticos.html">pressupostos estatísticos</a> e <a href="diagnosticos-pressupostos.html">diagnósticos de pressupostos</a>.</p>
+</section>
+<section id="o-que-fazer-quando-a-normalidade-não-é-atendida" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-fazer-quando-a-normalidade-não-é-atendida">9. O que fazer quando a normalidade não é atendida?</h2>
+<p>Investigue a natureza da variável, valores atípicos, mistura de populações e especificação do modelo. Pequenos desvios podem ser toleráveis, dependendo do método, do tamanho amostral e dos demais pressupostos. Não transforme dados nem substitua testes automaticamente com base em um p-valor. A escolha deve ser coerente com a pergunta científica e o delineamento.</p>
+</section>
+<section id="quer-saber-mais" class="level2">
+<h2 class="anchored" data-anchor-id="quer-saber-mais">Quer saber mais?</h2>
+<section id="referências-científicas" class="level3">
+<h3 class="anchored" data-anchor-id="referências-científicas">Referências científicas</h3>
+<p>Illowsky, B.; Dean, S. (2023). <a href="../biblioteca.html?ref=IRIS_CONS_000614">Introductory Statistics 2e</a>. OpenStax. <a href="https://openstax.org/books/introductory-statistics-2e/pages/6-1-the-standard-normal-distribution">Seção 6.1</a>.</p>
+<p>Çetinkaya-Rundel, M.; Hardin, J. (2024). <a href="../biblioteca.html?ref=OBRAS_EDUCACIONAIS%3A%3A000018">Introduction to Modern Statistics</a>. 2ª edição. Leitura complementar.</p>
+<p>Thulin, M. (2024). <a href="../biblioteca.html?ref=OBRAS_EDUCACIONAIS%3A%3A000023">Modern Statistics with R</a>. 2ª edição. Leitura complementar.</p>
+<p>Faraway, J. J. (2002). <a href="../biblioteca.html?ref=IRIS_CONS_000622">Practical Regression and ANOVA using R</a>.</p>
+<p>Shapiro, S. S.; Wilk, M. B. (1965). An analysis of variance test for normality (complete samples). Biometrika, 52, 591–611. <a href="https://doi.org/10.1093/biomet/52.3-4.591">DOI</a>.</p>
+</section>
+<section id="referências-computacionais" class="level3">
+<h3 class="anchored">Referências computacionais</h3>
+<p>R Core Team. <a href="../biblioteca.html?ref=IRIS_R_stats">R e pacote stats</a>. <a href="https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html">Documentação da distribuição normal</a>.</p>
+<p>Wickham, H. (2016). ggplot2: Elegant Graphics for Data Analysis. Springer. <a href="../biblioteca.html?ref=IRIS_R_ggplot2">ggplot2</a>.</p>
+<p>Lüdecke et al.&nbsp;(2021). performance: An R Package for Assessment, Comparison and Testing of Statistical Models. <a href="https://doi.org/10.21105/joss.03139">DOI</a>. <a href="../biblioteca.html?ref=IRIS_R_performance">Catálogo</a>.</p>
+<p>Lüdecke et al.&nbsp;(2021). see: An R Package for Visualizing Statistical Models. <a href="https://doi.org/10.21105/joss.03393">DOI</a>. <a href="../biblioteca.html?ref=IRIS_R_see">Catálogo</a>.</p>
+<p>Para citar a versão instalada, utilize <code>citation("nome_do_pacote")</code> ou <code>citation()</code> para o R.</p>
+<nav class="learn-next"><a href="diagnosticos-pressupostos.html">Continue aprendendo: Como avaliar os pressupostos dos modelos estatísticos? →</a></nav><section class="learn-footer"><img src="../identidade/logo_iris.svg" width="58" alt="Iris"><p class="learn-kicker" style="color:#526f91">EM BREVE · PLATAFORMA <i>IRIS</i></p><h2 class="anchored" data-anchor-id="referências-computacionais">Quer estar entre os primeiros a conhecer a <i>Iris</i>?</h2><p>Realize análises de dados científicos sem precisar programar e tenha acesso aos scripts reproduzíveis em R.</p><p>Participe do lançamento. Cadastro gratuito e sem compromisso.</p><a class="iris-button" href="../conheca-iris.html" target="_blank" rel="noopener noreferrer">Quero participar do lançamento →</a></section>
+</section>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<style>.iris-consent[hidden]{display:none!important}.iris-consent{position:fixed;bottom:1rem;right:1rem;z-index:9999;width:min(420px,calc(100% - 2rem));max-height:80vh;overflow:auto;background:#fff;color:#071D3C;border:1px solid #98BFCC;border-radius:12px;padding:1rem;box-shadow:0 4px 24px #071d3c33;font-size:.9rem}.iris-consent p{margin:.5rem 0}.iris-consent-actions{display:flex;gap:.75rem}.iris-consent-actions button{flex:1;background:#071D3C;color:white;border:1px solid #071D3C;border-radius:6px;padding:.55rem}.iris-consent-settings{background:transparent;color:inherit;border:0;text-decoration:underline;font-size:.85rem;padding:.5rem;display:block;margin:auto}</style>
+<script>(()=> {
+"use strict";
+const id="G-90KYHZPX35", key="iris.analytics.consent.v1";
+let active=false;
+const read=()=>{try{return localStorage.getItem(key)}catch{return null}};
+const save=v=>{try{localStorage.setItem(key,v)}catch{}};
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ window.gtag=function(){window.dataLayer.push(arguments)};
+ window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+ window.gtag("js",new Date());
+ const url=new URL(location.href);
+ for(const k of [...url.searchParams.keys()])if(!["utm_source","utm_medium","utm_campaign"].includes(k))url.searchParams.delete(k);
+ url.hash="";
+ window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:url.href});
+ const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.append(s);
+}
+function choose(v){
+ save(v);panel.hidden=true;
+ if(v==="yes"){window["ga-disable-"+id]=false;start()}
+ else {window["ga-disable-"+id]=true;if(active){window.gtag("consent","update",{analytics_storage:"denied"});for(const c of document.cookie.split(";")){const n=c.split("=")[0].trim();if(/^_ga(?:_|$)/.test(n)){for(const path of ["/","/biblioteca-iris/"])for(const domain of ["","; domain="+location.hostname])document.cookie=n+"=; Max-Age=0; path="+path+domain}}location.reload()}}
+}
+const panel=document.createElement("section");panel.className="iris-consent";panel.setAttribute("aria-label","Preferências de privacidade");panel.hidden=true;
+panel.innerHTML='<strong>Privacidade e cookies</strong><p>Com sua autorização, usamos o Google Analytics para entender os acessos e melhorar a biblioteca. A recusa não limita o acesso. Não usamos esta integração para publicidade. Você pode alterar sua escolha a qualquer momento.</p><p><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a></p><div class="iris-consent-actions"><button type="button" data-choice="no">Recusar</button><button type="button" data-choice="yes">Aceitar</button></div>';
+const settings=document.createElement("button");settings.type="button";settings.className="iris-consent-settings";settings.textContent="Preferências de cookies";settings.addEventListener("click",()=>{panel.hidden=!panel.hidden;if(!panel.hidden)panel.querySelector("button").focus()});
+document.body.append(panel);(document.querySelector("footer")||document.body).append(settings);
+panel.addEventListener("click",e=>{const v=e.target.dataset.choice;if(v){choose(v);settings.focus()}});
+const choice=read();if(choice==="yes")start();else if(choice!=="no")panel.hidden=false;
+document.addEventListener("click",e=>{if(!active||window["ga-disable-"+id])return;const a=e.target.closest?.("a[href]");if(!a)return;const u=new URL(a.href,location.href);if(u.origin===location.origin&&u.pathname.endsWith("/conheca-iris.html"))window.gtag("event","conhecer_iris");if(u.hostname==="forms.gle"&&u.pathname==="/2bnByKqguGA25pFb9")window.gtag("event","pre_lancamento_click")});
+})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/btf-solucoes\.github\.io\/biblioteca-iris\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Produzido por Manual do Cientista · Rigor científico · Aprendizagem · Autonomia <br><small>A Biblioteca Científica <i>Iris</i> realiza a curadoria de recursos científicos e educacionais disponíveis na internet. Não hospeda nem redistribui obras de terceiros, direcionando os usuários às fontes externas. Os direitos autorais dos materiais referenciados pertencem aos seus respectivos titulares.</small></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
