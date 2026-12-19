@@ -1,61 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/</loc>
-  </url>
-  <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/conheca-iris.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/escrita-cientifica.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/programacao-ciencia-aberta.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/ciencia-aberta.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/visualizacao.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/metodo-cientifico.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/fundamentos-estatistica.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/programacao-r.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/testes-estatisticos.html</loc>
   </url>
   <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/gestao-dados.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/boxplot.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/metodo-cientifico.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/tipos-de-graficos.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/programacao-ciencia-aberta.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/media-mediana-moda.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/modelos-estatisticos.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/independencia-amostral.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/programacao-r.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/teste-t-anova-glm.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/metodologia-cientifica.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/escolher-teste-estatistico.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/teste-t.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/banco-iris.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/valor-p.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/multivariadas.html</loc>
   </url>
   <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/biblioteca.html</loc>
@@ -64,90 +37,117 @@
     <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/repositorios.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/tutoriais.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/documentacao.html</loc>
   </url>
   <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/aulas.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/documentacao.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/livros.html</loc>
   </url>
   <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/artigos.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/livros.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/glm.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/divulgacao-cientifica.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/blogs.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/videoaulas-r.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/pacotes-r.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/criterios-editoriais.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/teste-t-anova-glm.html</loc>
   </url>
   <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/intervalo-confianca.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/correlacao-pearson-spearman.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/anova.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/hipotese-cientifica.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/analise-multivariada.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/pergunta-hipotese-predicao.html</loc>
   </url>
   <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/predicao-cientifica.html</loc>
   </url>
   <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/boxplot.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/independencia-amostral.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/anova.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/media-mediana-moda.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/sobre.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/valor-p.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/correlacao-pearson-spearman.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/analise-multivariada.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/escolher-teste-estatistico.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/hipotese-cientifica.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/tipos-de-graficos.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/teste-t.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/banco-iris.html</loc>
+  </url>
+  <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/pergunta-cientifica.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/glm.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/pacotes-r.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda/pergunta-hipotese-predicao.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/blogs.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/metodologia-cientifica.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/divulgacao-cientifica.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/planejamento-amostral.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/tutoriais.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/diagnosticos.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/materiais/videoaulas-r.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/modelos-estatisticos.html</loc>
-  </url>
-  <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/multivariadas.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/criterios-editoriais.html</loc>
   </url>
   <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/analises-estatisticas.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/testes-estatisticos.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/ciencia-aberta.html</loc>
   </url>
   <url>
     <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/analise-exploratoria.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/aprenda.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/diagnosticos.html</loc>
   </url>
   <url>
-    <loc>https://btf-solucoes.github.io/biblioteca-iris/sobre.html</loc>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/visualizacao.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/fundamentos-estatistica.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/escrita-cientifica.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/temas/planejamento-amostral.html</loc>
+  </url>
+  <url>
+    <loc>https://btf-solucoes.github.io/biblioteca-iris/</loc>
   </url>
 </urlset>
