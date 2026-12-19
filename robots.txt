@@ -1,1 +1,3 @@
-Sitemap: https://btf-solucoes.github.io/biblioteca-iris/sitemap.xml
+User-agent: *
+Allow: /
+Sitemap: https://biblioteca.manualdocientista.com/sitemap.xml
