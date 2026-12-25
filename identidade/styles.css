@@ -397,3 +397,6 @@ body:has(.learn-header) #title-block-header{display:none!important;}
  .learn-footer{padding:1.25rem}.learn-next a{display:inline-flex;align-items:center;min-height:44px}
 }
 @media(max-width:360px){.hero-inner,.home-content{width:calc(100% - 24px)}body:has([data-catalog]) #quarto-document-content{width:calc(100% - 24px)!important}.catalog-panel,.reference-card{padding:.75rem}}
+
+/* Contraste do logo Iris — opção 1 */
+.navbar, body:has(.hero) .hero, .hero { background: #2E3247 !important; }
