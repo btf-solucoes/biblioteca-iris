@@ -402,3 +402,12 @@ body:has(.learn-header) #title-block-header{display:none!important;}
 #quarto-header, #quarto-header nav.navbar, #quarto-header .navbar-container { background-color: #2E3247 !important; background-image: none !important; }
 body:has(.hero) .hero { background: #141D35 !important; }
 .learn-header { background: #171B32 !important; }
+
+/* Mesmo fundo circular da marca no site Iris. */
+#quarto-header .navbar-logo {
+  background-color: #f9fbfc;
+  border-radius: 50%;
+  box-sizing: border-box;
+  padding: 5px;
+  object-fit: contain;
+}
